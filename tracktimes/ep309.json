@@ -1,0 +1,472 @@
+{
+ "ep": 309,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Iovino",
+   "start": 0,
+   "times": [
+    0,
+    505,
+    665,
+    1145,
+    1425,
+    1745,
+    2065,
+    2465,
+    2745,
+    3105
+   ],
+   "ok": 10,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "House Victimz & Kaleido",
+     "Uthando (feat. Bonj)"
+    ],
+    [
+     45,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     85,
+     "DJ Trueno",
+     "Sexy Back X Satisfa ction X Destination Calabrie"
+    ],
+    [
+     125,
+     "lilo",
+     "67 song (LILO REMIX)"
+    ],
+    [
+     165,
+     "Shadi Kario",
+     "Pulse"
+    ],
+    [
+     205,
+     "Sunshine Express",
+     "Committed (Radio Edit)"
+    ],
+    [
+     245,
+     "Erre",
+     "Always the Same Eyes (Andres Luque Remix)"
+    ],
+    [
+     285,
+     "Shadi Kario",
+     "Pulse"
+    ],
+    [
+     325,
+     "Shadi Kario",
+     "Pulse"
+    ],
+    [
+     365,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     405,
+     "Kudbeu",
+     "Give Me Love"
+    ],
+    [
+     445,
+     "Dosem & Prok & Fitch",
+     "Doors"
+    ],
+    [
+     485,
+     "Dosem & Prok & Fitch",
+     "Doors"
+    ],
+    [
+     525,
+     "Tobias Gesumaria",
+     "Eternal Secrets"
+    ],
+    [
+     565,
+     "Tobias Gesumaria",
+     "Eternal Secrets"
+    ],
+    [
+     605,
+     "Tobias Gesumaria",
+     "Eternal Secrets"
+    ],
+    [
+     645,
+     "Tobias Gesumaria",
+     "Eternal Secrets"
+    ],
+    [
+     685,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     725,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     765,
+     "Maarka",
+     "Rectal Molly"
+    ],
+    [
+     805,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     845,
+     "Dj mbuso",
+     "Mamorena"
+    ],
+    [
+     885,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     925,
+     "Sellens",
+     "Back Down (Off Key Remix)"
+    ],
+    [
+     965,
+     "Nikko Culture",
+     "Careless Whisper"
+    ],
+    [
+     1005,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     1045,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     1085,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     1125,
+     "Mike Isai",
+     "Bridge (Zankee Gulati Remix)"
+    ],
+    [
+     1165,
+     "B.I.G (AR)",
+     "G.Spot"
+    ],
+    [
+     1205,
+     "B.I.G (AR)",
+     "G.Spot"
+    ],
+    [
+     1245,
+     "B.I.G (AR)",
+     "G.Spot"
+    ],
+    [
+     1285,
+     "B.I.G (AR)",
+     "G.Spot"
+    ],
+    [
+     1325,
+     "B.I.G (AR)",
+     "G.Spot"
+    ],
+    [
+     1365,
+     "B.I.G (AR)",
+     "G.Spot"
+    ],
+    [
+     1405,
+     "The Loop Brothers",
+     "Frequency"
+    ],
+    [
+     1445,
+     "Mayro",
+     "La Plancha"
+    ],
+    [
+     1485,
+     "Mayro",
+     "La Plancha"
+    ],
+    [
+     1525,
+     "PAX & Rui Da Silva",
+     "Touch Me (Pax & Rui Da Silva Extended Version)"
+    ],
+    [
+     1565,
+     "Mayro",
+     "La Plancha"
+    ],
+    [
+     1605,
+     "Mayro",
+     "La Plancha"
+    ],
+    [
+     1645,
+     "Mayro",
+     "La Plancha"
+    ],
+    [
+     1685,
+     "Mayro",
+     "La Plancha"
+    ],
+    [
+     1725,
+     "Walmanner",
+     "Living In Matrix"
+    ],
+    [
+     1765,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     1805,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     1845,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     1885,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     1925,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     1965,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     2005,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     2045,
+     "K Loveski & STEREO MUNK",
+     "Dosti (Mixed)"
+    ],
+    [
+     2085,
+     "Brian De Santis",
+     "Casarena (Iovino Remix)"
+    ],
+    [
+     2125,
+     "Brian De Santis",
+     "Casarena (Iovino Remix)"
+    ],
+    [
+     2165,
+     "matchy",
+     "Irreversible"
+    ],
+    [
+     2205,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     2245,
+     "Bob Ray",
+     "Odissey"
+    ],
+    [
+     2285,
+     "ARMASO",
+     "You Vs Yourself"
+    ],
+    [
+     2325,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     2365,
+     "Brian De Santis",
+     "Casarena (Iovino Remix)"
+    ],
+    [
+     2405,
+     "Brian De Santis",
+     "Casarena (Iovino Remix)"
+    ],
+    [
+     2445,
+     "Alex Preda",
+     "Heartbeat (Tom Zeta Remix)"
+    ],
+    [
+     2485,
+     "Tom Pavicich",
+     "Teleport (Iovino Remix) [Mixed]"
+    ],
+    [
+     2525,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     2565,
+     "Amonita",
+     "Under the Sun"
+    ],
+    [
+     2605,
+     "Mystery Friend",
+     "Robotico Sintetico"
+    ],
+    [
+     2645,
+     "Halishan",
+     "Pursuit"
+    ],
+    [
+     2685,
+     "Tom Pavicich",
+     "Teleport (Iovino Remix) [Mixed]"
+    ],
+    [
+     2725,
+     "Tom Pavicich",
+     "Teleport (Iovino Remix) [Mixed]"
+    ],
+    [
+     2765,
+     "Tom Pavicich & Iovino",
+     "Insight (Iovino Remix)"
+    ],
+    [
+     2805,
+     "Tom Pavicich & Iovino",
+     "Insight (Iovino Remix)"
+    ],
+    [
+     2845,
+     "Walmanner",
+     "Living In Matrix"
+    ],
+    [
+     2885,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     2925,
+     "Piano Feathers",
+     "Better Life"
+    ],
+    [
+     2965,
+     "Piano Feathers",
+     "Better Life"
+    ],
+    [
+     3005,
+     "Tom Pavicich & Iovino",
+     "Insight (Iovino Remix)"
+    ],
+    [
+     3045,
+     "Carl The Activist & Solo Thato",
+     "Lucid Dreams"
+    ],
+    [
+     3085,
+     "Tom Pavicich & Iovino",
+     "Insight (Iovino Remix)"
+    ],
+    [
+     3125,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3165,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3245,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3285,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3325,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3365,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3405,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3445,
+     "Iovino",
+     "Deep Jungle"
+    ],
+    [
+     3485,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3525,
+     "Frankie Knuckles",
+     "Your Love (Mixed)"
+    ],
+    [
+     3565,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 35.1
+}

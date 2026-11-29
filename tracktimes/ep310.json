@@ -1,0 +1,505 @@
+{
+ "ep": 310,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    705,
+    1025,
+    1185,
+    1465,
+    1745,
+    2025,
+    2305,
+    2585,
+    2945,
+    3225,
+    3585
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     45,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     85,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     125,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     165,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     205,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     245,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     285,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     325,
+     "Roy Rosenfeld",
+     "Get Loose"
+    ],
+    [
+     365,
+     "JUNO ( DE )",
+     "Heat"
+    ],
+    [
+     405,
+     "JUNO ( DE )",
+     "Heat"
+    ],
+    [
+     445,
+     "JUNO ( DE )",
+     "Heat"
+    ],
+    [
+     485,
+     "JUNO ( DE )",
+     "Heat"
+    ],
+    [
+     525,
+     "JUNO ( DE )",
+     "Heat"
+    ],
+    [
+     565,
+     "JUNO ( DE )",
+     "Heat"
+    ],
+    [
+     605,
+     "JUNO ( DE )",
+     "Heat"
+    ],
+    [
+     645,
+     "Electr3x",
+     "Alexis"
+    ],
+    [
+     685,
+     "Abhi",
+     "Rise Into The Mist"
+    ],
+    [
+     725,
+     "Aldebaran",
+     "Veila"
+    ],
+    [
+     765,
+     "EMMANUELLE",
+     "Italove"
+    ],
+    [
+     805,
+     "Aldebaran",
+     "Veila"
+    ],
+    [
+     845,
+     "Aldebaran",
+     "Veila"
+    ],
+    [
+     885,
+     "Aldebaran",
+     "Veila"
+    ],
+    [
+     925,
+     "Tim Cosmos",
+     "Coracao"
+    ],
+    [
+     965,
+     "Route 8",
+     "Relaxed"
+    ],
+    [
+     1005,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1045,
+     "Kaprin",
+     "Urban Pulse"
+    ],
+    [
+     1085,
+     "Kaprin",
+     "Urban Pulse"
+    ],
+    [
+     1125,
+     "R.A.W.",
+     "Unbe (Italy Mix)"
+    ],
+    [
+     1165,
+     "Kaprin",
+     "Urban Pulse"
+    ],
+    [
+     1205,
+     "DiMO (BG) & Pyramido",
+     "Armant"
+    ],
+    [
+     1245,
+     "DiMO (BG) & Pyramido",
+     "Armant"
+    ],
+    [
+     1285,
+     "DiMO (BG) & Pyramido",
+     "Armant"
+    ],
+    [
+     1325,
+     "DiMO (BG) & Pyramido",
+     "Armant"
+    ],
+    [
+     1365,
+     "DiMO (BG) & Pyramido",
+     "Armant"
+    ],
+    [
+     1405,
+     "DiMO (BG) & Pyramido",
+     "Armant"
+    ],
+    [
+     1485,
+     "Waltervelt",
+     "Destination 19"
+    ],
+    [
+     1525,
+     "Waltervelt",
+     "Destination 19"
+    ],
+    [
+     1565,
+     "Waltervelt",
+     "Destination 19"
+    ],
+    [
+     1605,
+     "Waltervelt",
+     "Destination 19"
+    ],
+    [
+     1645,
+     "Waltervelt",
+     "Destination 19"
+    ],
+    [
+     1685,
+     "Waltervelt",
+     "Destination 19"
+    ],
+    [
+     1725,
+     "Waltervelt",
+     "Destination 19"
+    ],
+    [
+     1765,
+     "Andrewboy & Raidon",
+     "Vortex (Extended Mix)"
+    ],
+    [
+     1805,
+     "Block & Crown",
+     "L.A.P."
+    ],
+    [
+     1845,
+     "Andrewboy & Raidon",
+     "Vortex (Extended Mix)"
+    ],
+    [
+     1885,
+     "Andrewboy & Raidon",
+     "Vortex (Extended Mix)"
+    ],
+    [
+     1925,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     1965,
+     "Andrewboy & Raidon",
+     "Vortex (Extended Mix)"
+    ],
+    [
+     2005,
+     "LEXX",
+     "Obsesion"
+    ],
+    [
+     2045,
+     "Tiefstone",
+     "Eclico"
+    ],
+    [
+     2085,
+     "Tiefstone",
+     "Eclico"
+    ],
+    [
+     2125,
+     "Tiefstone",
+     "Eclico"
+    ],
+    [
+     2165,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     2205,
+     "Mashter",
+     "Butterflies & Hanna Bee"
+    ],
+    [
+     2245,
+     "Tiefstone",
+     "Eclico"
+    ],
+    [
+     2285,
+     "Tiefstone",
+     "Eclico"
+    ],
+    [
+     2325,
+     "Croatia Squad",
+     "The Lost Culture"
+    ],
+    [
+     2365,
+     "Croatia Squad",
+     "The Lost Culture"
+    ],
+    [
+     2405,
+     "Croatia Squad",
+     "The Lost Culture"
+    ],
+    [
+     2445,
+     "Croatia Squad",
+     "The Lost Culture"
+    ],
+    [
+     2485,
+     "Croatia Squad",
+     "The Lost Culture"
+    ],
+    [
+     2525,
+     "Croatia Squad",
+     "The Lost Culture"
+    ],
+    [
+     2565,
+     "Croatia Squad",
+     "The Lost Culture"
+    ],
+    [
+     2605,
+     "Ryan Hill",
+     "Indigo"
+    ],
+    [
+     2645,
+     "Ryan Hill",
+     "Indigo"
+    ],
+    [
+     2685,
+     "Ryan Hill",
+     "Indigo"
+    ],
+    [
+     2725,
+     "JC Rosas",
+     "T949"
+    ],
+    [
+     2765,
+     "Ryan Hill",
+     "Indigo"
+    ],
+    [
+     2805,
+     "Dimitra Galani",
+     "To S' Agapo Bori (Dimi Phaze Remix)"
+    ],
+    [
+     2845,
+     "Ryan Hill",
+     "Indigo"
+    ],
+    [
+     2885,
+     "Ryan Hill",
+     "Indigo"
+    ],
+    [
+     2925,
+     "Dimitra Galani",
+     "To S' Agapo Bori (Dimi Phaze Remix)"
+    ],
+    [
+     2965,
+     "Cloz",
+     "Have a Good Trip"
+    ],
+    [
+     3005,
+     "Andrea Krux",
+     "Sinai"
+    ],
+    [
+     3045,
+     "Andrea Krux",
+     "Sinai"
+    ],
+    [
+     3085,
+     "Cloz",
+     "Have a Good Trip"
+    ],
+    [
+     3125,
+     "Andrea Krux",
+     "Sinai"
+    ],
+    [
+     3165,
+     "Cloz",
+     "Have a Good Trip"
+    ],
+    [
+     3205,
+     "DJ Pachi",
+     "Push Your Hand"
+    ],
+    [
+     3245,
+     "Darlyn Vlys & AFFKT",
+     "Axo"
+    ],
+    [
+     3285,
+     "Darlyn Vlys & AFFKT",
+     "Axo"
+    ],
+    [
+     3325,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     3365,
+     "Darlyn Vlys & AFFKT",
+     "Axo"
+    ],
+    [
+     3405,
+     "Darlyn Vlys & AFFKT",
+     "Axo"
+    ],
+    [
+     3445,
+     "Darlyn Vlys & AFFKT",
+     "Axo"
+    ],
+    [
+     3485,
+     "Darlyn Vlys & AFFKT",
+     "Axo"
+    ],
+    [
+     3525,
+     "Darlyn Vlys & AFFKT",
+     "Axo"
+    ],
+    [
+     3565,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     3605,
+     "Victor Ruiz",
+     "Rogue"
+    ],
+    [
+     3645,
+     "Victor Ruiz",
+     "Rogue"
+    ],
+    [
+     3685,
+     "Victor Ruiz",
+     "Rogue"
+    ],
+    [
+     3725,
+     "Victor Ruiz",
+     "Rogue"
+    ],
+    [
+     3765,
+     "Victor Ruiz",
+     "Rogue"
+    ],
+    [
+     3805,
+     "Alberto Costas",
+     "Utopía"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 42.0
+}
