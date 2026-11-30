@@ -1,0 +1,1135 @@
+{
+ "ep": 306,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    665,
+    1025,
+    1425,
+    1705,
+    2105,
+    2265,
+    2545,
+    2905,
+    3305,
+    3505,
+    3785,
+    4085,
+    4385,
+    4745
+   ],
+   "ok": 15,
+   "n": 16,
+   "escuchado": [
+    [
+     5,
+     "Julien Jabre",
+     "War (Eltonnick Reconstruction Remix)"
+    ],
+    [
+     45,
+     "Emrat",
+     "Sands"
+    ],
+    [
+     85,
+     "Emrat",
+     "Sands"
+    ],
+    [
+     125,
+     "Emrat",
+     "Sands"
+    ],
+    [
+     165,
+     "Solo Thato",
+     "Someday"
+    ],
+    [
+     205,
+     "Emrat",
+     "Sands"
+    ],
+    [
+     245,
+     "Emrat",
+     "Sands"
+    ],
+    [
+     285,
+     "Emrat",
+     "Sands"
+    ],
+    [
+     325,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     365,
+     "George Kraniotakis",
+     "Lost in the Silence"
+    ],
+    [
+     405,
+     "Sean & Dee",
+     "Game Of Thrones Theme (Reinterpretation Mix)"
+    ],
+    [
+     445,
+     "mredrollo",
+     "Sojourney"
+    ],
+    [
+     485,
+     "mredrollo",
+     "Sojourney"
+    ],
+    [
+     525,
+     "Borsky",
+     "How You Like It"
+    ],
+    [
+     565,
+     "mredrollo",
+     "Sojourney"
+    ],
+    [
+     605,
+     "mredrollo",
+     "Sojourney"
+    ],
+    [
+     645,
+     "Dj Dark & Banger Tunes",
+     "Cel mai fericit de pe pământ (Remix)"
+    ],
+    [
+     685,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     725,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     765,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     805,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     845,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     885,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     925,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     965,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     1005,
+     "Bush B4 Me",
+     "Sky & Sand"
+    ],
+    [
+     1045,
+     "Federico Epis",
+     "Restart"
+    ],
+    [
+     1085,
+     "Federico Epis",
+     "Restart"
+    ],
+    [
+     1125,
+     "Federico Epis",
+     "Restart"
+    ],
+    [
+     1165,
+     "Federico Epis",
+     "Restart"
+    ],
+    [
+     1205,
+     "Federico Epis",
+     "Restart"
+    ],
+    [
+     1245,
+     "Federico Epis",
+     "Restart"
+    ],
+    [
+     1285,
+     "Lith K",
+     "Meta Groove"
+    ],
+    [
+     1325,
+     "Federico Epis",
+     "Restart"
+    ],
+    [
+     1365,
+     "Djy oomruss, Peace-Phonik & Sambo Sq",
+     "Weird Sunday (feat. Dj Thokzin)"
+    ],
+    [
+     1405,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     1445,
+     "Rafa Polo",
+     "The Sands"
+    ],
+    [
+     1485,
+     "DJ Lance",
+     "After Hours (House Music Remix)"
+    ],
+    [
+     1525,
+     "Rafa Polo",
+     "The Sands"
+    ],
+    [
+     1565,
+     "Rafa Polo",
+     "The Sands"
+    ],
+    [
+     1605,
+     "Zairi Torrez",
+     "Progressive World (2Qimic Remix)"
+    ],
+    [
+     1645,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     1685,
+     "Cameron Jack",
+     "The Vision (Mixed)"
+    ],
+    [
+     1725,
+     "Daniel Testas & B.I.G (AR)",
+     "Skylands (B.I.G (AR) & Juan Barrera Remix)"
+    ],
+    [
+     1765,
+     "Daniel Testas & B.I.G (AR)",
+     "Skylands (B.I.G (AR) & Juan Barrera Remix)"
+    ],
+    [
+     1805,
+     "Daniel Testas & B.I.G (AR)",
+     "Skylands (B.I.G (AR) & Juan Barrera Remix)"
+    ],
+    [
+     1845,
+     "Daniel Testas & B.I.G (AR)",
+     "Skylands (B.I.G (AR) & Juan Barrera Remix)"
+    ],
+    [
+     1885,
+     "Daniel Testas & B.I.G (AR)",
+     "Skylands (B.I.G (AR) & Juan Barrera Remix)"
+    ],
+    [
+     1925,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1965,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2005,
+     "Hugo Mari",
+     "Unalloyed Pleasure"
+    ],
+    [
+     2045,
+     "Moshu & Mihai V",
+     "Shakedown & Boogie"
+    ],
+    [
+     2085,
+     "Danny Serrano",
+     "Subway"
+    ],
+    [
+     2125,
+     "Meskalino",
+     "Journey Through Myself"
+    ],
+    [
+     2165,
+     "Brain Out of Jar",
+     "Mood Boot"
+    ],
+    [
+     2205,
+     "Robin S.",
+     "Show Me Love (Mixed)"
+    ],
+    [
+     2245,
+     "R.A.W.",
+     "Unbe (Erick 'More' Mix)"
+    ],
+    [
+     2285,
+     "Progruss",
+     "Why Me"
+    ],
+    [
+     2325,
+     "Progruss",
+     "Why Me"
+    ],
+    [
+     2365,
+     "Progruss",
+     "Why Me"
+    ],
+    [
+     2405,
+     "Progruss",
+     "Why Me"
+    ],
+    [
+     2445,
+     "Progruss",
+     "Why Me"
+    ],
+    [
+     2485,
+     "Progruss",
+     "Why Me"
+    ],
+    [
+     2525,
+     "Shoumeck",
+     "Fusion 23"
+    ],
+    [
+     2565,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2605,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2645,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2685,
+     "Uzeyir Mehdizade",
+     "Yaxsi Olar"
+    ],
+    [
+     2725,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2765,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2805,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2845,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2885,
+     "Moullinex, GPU Panic, AWEN & Xinobi",
+     "The Wave (feat. MXGPU) [Sébastien Léger Remix]"
+    ],
+    [
+     2925,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2965,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     3005,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     3045,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     3085,
+     "Thortek",
+     "Acid Shadow"
+    ],
+    [
+     3125,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     3165,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     3205,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     3245,
+     "Tiga & Boys Noize",
+     "100 (Johnny Aux Remix)"
+    ],
+    [
+     3285,
+     "Sandy B",
+     "Make the World Go Round (Deep Dish Round the World Remix)"
+    ],
+    [
+     3325,
+     "Space Motion & Stylo",
+     "Apocalypse"
+    ],
+    [
+     3365,
+     "Hinotoriprojekt",
+     "Paris to Riviera Nights | Velvet Voyage"
+    ],
+    [
+     3405,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     3445,
+     "Space Motion & Stylo",
+     "Apocalypse"
+    ],
+    [
+     3485,
+     "Space Motion & Stylo",
+     "Apocalypse"
+    ],
+    [
+     3525,
+     "Cary Crank & Unseen.",
+     "Recurrent Nature"
+    ],
+    [
+     3565,
+     "Cary Crank & Unseen.",
+     "Recurrent Nature"
+    ],
+    [
+     3605,
+     "Rivo",
+     "Last Night"
+    ],
+    [
+     3645,
+     "Cary Crank & Unseen.",
+     "Recurrent Nature"
+    ],
+    [
+     3685,
+     "Rivo",
+     "Last Night"
+    ],
+    [
+     3725,
+     "Cary Crank & Unseen.",
+     "Recurrent Nature"
+    ],
+    [
+     3765,
+     "Cary Crank & Unseen.",
+     "Recurrent Nature"
+    ],
+    [
+     3805,
+     "Rudra",
+     "All at Once"
+    ],
+    [
+     3845,
+     "TEELCO",
+     "Groove Odyssey (Rudra Remix)"
+    ],
+    [
+     3885,
+     "TEELCO",
+     "Groove Odyssey (Rudra Remix)"
+    ],
+    [
+     3925,
+     "Rudra",
+     "All at Once"
+    ],
+    [
+     3965,
+     "TEELCO",
+     "Groove Odyssey (Rudra Remix)"
+    ],
+    [
+     4005,
+     "TEELCO",
+     "Groove Odyssey (Rudra Remix)"
+    ],
+    [
+     4045,
+     "TEELCO",
+     "Groove Odyssey (Rudra Remix)"
+    ],
+    [
+     4085,
+     "Kosheen",
+     "Hide U (Tinlicker Remix)"
+    ],
+    [
+     4125,
+     "Kosheen",
+     "Hide U (Tinlicker Remix)"
+    ],
+    [
+     4165,
+     "SweatyThaiFood",
+     "Who Are You"
+    ],
+    [
+     4205,
+     "pixelrouter",
+     "First Rays"
+    ],
+    [
+     4245,
+     "Kosheen",
+     "Hide U (Tinlicker Remix)"
+    ],
+    [
+     4285,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     4325,
+     "Stream Sailor",
+     "Silent Algorithm"
+    ],
+    [
+     4365,
+     "Mr ERDURAN",
+     "Analog Rain"
+    ],
+    [
+     4405,
+     "Röyksopp",
+     "Do It Again (feat. Robyn) [True Electric]"
+    ],
+    [
+     4445,
+     "Röyksopp & Robyn",
+     "Do It Again"
+    ],
+    [
+     4485,
+     "Röyksopp",
+     "Do It Again (feat. Robyn) [True Electric]"
+    ],
+    [
+     4525,
+     "Röyksopp",
+     "Do It Again (feat. Robyn) [True Electric]"
+    ],
+    [
+     4565,
+     "Röyksopp",
+     "Do It Again (feat. Robyn) [True Electric]"
+    ],
+    [
+     4605,
+     "Röyksopp",
+     "Do It Again (feat. Robyn) [True Electric]"
+    ],
+    [
+     4645,
+     "Emanate",
+     "At Night"
+    ],
+    [
+     4685,
+     "Mark Knight & Funkagenda",
+     "Man With the Red Face (JFK Club Mix)"
+    ],
+    [
+     4725,
+     "Axwell Λ Ingrosso, Axwell & Sebastian Ingrosso",
+     "More Than You Know (Mont Rouge Remix)"
+    ],
+    [
+     4765,
+     "Safaris",
+     "Beyond the Door (Extended Mix)"
+    ],
+    [
+     4805,
+     "Safaris",
+     "Beyond the Door (Extended Mix)"
+    ],
+    [
+     4845,
+     "Andrea Toma & Bongoloverz",
+     "Master Loop / Power of Music (feat. An-Tonic) [Mixed]"
+    ]
+   ]
+  },
+  {
+   "artist": "Elle J",
+   "start": 0,
+   "times": [
+    0,
+    545,
+    705,
+    1065,
+    1305,
+    1625,
+    1825,
+    2145,
+    2465,
+    2945,
+    3145,
+    3345
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     45,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     85,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     125,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     165,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     205,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     245,
+     "Namatjira",
+     "Abdominal"
+    ],
+    [
+     285,
+     "Da Luka & Electric Dada",
+     "Rubicon (Subandrio Remix)"
+    ],
+    [
+     325,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     365,
+     "Da Luka & Electric Dada",
+     "Rubicon (Forty Cats Intro Remix)"
+    ],
+    [
+     405,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     445,
+     "Solo Thato",
+     "Someday"
+    ],
+    [
+     485,
+     "Solo Thato",
+     "Someday"
+    ],
+    [
+     525,
+     "Solo Thato",
+     "Someday"
+    ],
+    [
+     565,
+     "Michael A",
+     "Missing Control"
+    ],
+    [
+     605,
+     "Nora En Pure",
+     "Spring Embers"
+    ],
+    [
+     645,
+     "Amine Edge & DANCE & Blaze (Kevin Hedge)",
+     "Lovelee Dae"
+    ],
+    [
+     685,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     725,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     765,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     805,
+     "LP",
+     "Girls Go Wild (Federico Scavo Remix)"
+    ],
+    [
+     845,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     885,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     925,
+     "Shouse",
+     "Won't Forget You (Eli & Fur Remix)"
+    ],
+    [
+     965,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     1005,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     1045,
+     "IG Beats",
+     "Chasing the Edge"
+    ],
+    [
+     1085,
+     "Maze 28 & Greta Meier",
+     "Acceptance (Mixed)"
+    ],
+    [
+     1125,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     1165,
+     "Maze 28 & Greta Meier",
+     "Acceptance (Mixed)"
+    ],
+    [
+     1205,
+     "Maze 28 & Greta Meier",
+     "Acceptance (Mixed)"
+    ],
+    [
+     1245,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     1285,
+     "Amine Edge & DANCE & Blaze (Kevin Hedge)",
+     "Lovelee Dae"
+    ],
+    [
+     1325,
+     "Moshic",
+     "Love Made Me Do It"
+    ],
+    [
+     1365,
+     "Moshic",
+     "Love Made Me Do It"
+    ],
+    [
+     1405,
+     "Anthony e Mario Productions",
+     "A' campagnola a modo mio (Base in SOL)"
+    ],
+    [
+     1445,
+     "Moshic",
+     "Love Made Me Do It"
+    ],
+    [
+     1485,
+     "Moshic",
+     "Love Made Me Do It"
+    ],
+    [
+     1525,
+     "Puresoul",
+     "Heaven Within Us (Euphoric Heart Remix)"
+    ],
+    [
+     1565,
+     "Moshic",
+     "Love Made Me Do It"
+    ],
+    [
+     1605,
+     "Moshic",
+     "Love Made Me Do It"
+    ],
+    [
+     1645,
+     "Aman Anand",
+     "Space Face"
+    ],
+    [
+     1685,
+     "Aman Anand",
+     "Space Face"
+    ],
+    [
+     1725,
+     "Aman Anand",
+     "Space Face"
+    ],
+    [
+     1765,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     1805,
+     "KREAM & Millean.",
+     "What You've Done To Me (feat. Bemendé) [Extended Mix]"
+    ],
+    [
+     1845,
+     "EANP & Juan Deminicis",
+     "The Other Side"
+    ],
+    [
+     1885,
+     "DALI",
+     "Gita (Maori Remix)"
+    ],
+    [
+     1925,
+     "EANP & Juan Deminicis",
+     "The Other Side"
+    ],
+    [
+     1965,
+     "EANP & Juan Deminicis",
+     "The Other Side"
+    ],
+    [
+     2005,
+     "EANP & Juan Deminicis",
+     "The Other Side"
+    ],
+    [
+     2045,
+     "EANP & Juan Deminicis",
+     "The Other Side"
+    ],
+    [
+     2085,
+     "EANP & Juan Deminicis",
+     "The Other Side"
+    ],
+    [
+     2125,
+     "EANP & Juan Deminicis",
+     "The Other Side"
+    ],
+    [
+     2165,
+     "LuluDiSantos",
+     "Multichrome Thoughtpulse on Europa"
+    ],
+    [
+     2205,
+     "Rooléh, Sam Curran & Harry Unsworth",
+     "Faith In Motion"
+    ],
+    [
+     2245,
+     "John Creamer & Stephane K",
+     "I Wish You Were Here (ULF003) [Paul Thomas Remix]"
+    ],
+    [
+     2285,
+     "John Creamer & Stephane K",
+     "I Wish You Were Here (ULF003) [Paul Thomas Remix]"
+    ],
+    [
+     2325,
+     "John Creamer & Stephane K",
+     "I Wish You Were Here (ULF003) [Paul Thomas Remix]"
+    ],
+    [
+     2365,
+     "Crazibiza & Laurent Simeca",
+     "Ain't No Sunshine (Radio Mix)"
+    ],
+    [
+     2405,
+     "Mousse T. & Hot 'n' Juicy",
+     "Horny ('98 Radio Edit)"
+    ],
+    [
+     2445,
+     "Gareth Stirling",
+     "Wallop"
+    ],
+    [
+     2485,
+     "K Loveski",
+     "Amuja (Unusual Soul Remix)"
+    ],
+    [
+     2525,
+     "K Loveski",
+     "Amuja (Unusual Soul Remix)"
+    ],
+    [
+     2565,
+     "Northern Project",
+     "Kashmir"
+    ],
+    [
+     2605,
+     "K Loveski",
+     "Amuja (Unusual Soul Remix)"
+    ],
+    [
+     2645,
+     "K Loveski",
+     "Amuja (Unusual Soul Remix)"
+    ],
+    [
+     2685,
+     "Maae",
+     "The Man"
+    ],
+    [
+     2725,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     2765,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     2805,
+     "Shouse",
+     "Love Tonight"
+    ],
+    [
+     2845,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     2885,
+     "Wanderson XVR",
+     "Clocks (Extended)"
+    ],
+    [
+     2925,
+     "Elderbrook",
+     "Numb (Elderbrook VIP)"
+    ],
+    [
+     2965,
+     "Redspace & Shell Robinson",
+     "Reflections (Julieta Kühnle Remix)"
+    ],
+    [
+     3005,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3045,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     3085,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     3125,
+     "Alek Human",
+     "BLACK MAMBA"
+    ],
+    [
+     3165,
+     "NuFects & Aman Anand",
+     "Botanika (Redspace Remix)"
+    ],
+    [
+     3205,
+     "NuFects & Aman Anand",
+     "Botanika (Redspace Remix)"
+    ],
+    [
+     3245,
+     "Guy Gerber",
+     "What To Do"
+    ],
+    [
+     3285,
+     "NuFects & Aman Anand",
+     "Botanika (Redspace Remix)"
+    ],
+    [
+     3325,
+     "Mysterious People, Kings Of Tomorrow & Sandy Rivera",
+     "Love Revolution (Mood II Swing Remix 2)"
+    ],
+    [
+     3365,
+     "Maze 28",
+     "Superbloom"
+    ],
+    [
+     3405,
+     "MEDUZA, Becky Hill & Goodboys",
+     "Lose Control"
+    ],
+    [
+     3445,
+     "Maze 28",
+     "Superbloom"
+    ],
+    [
+     3485,
+     "Maze 28",
+     "Superbloom"
+    ],
+    [
+     3525,
+     "Meduza",
+     "Lose Controlt (Amice Remix) (feat. Becky Hill & Goodboys)"
+    ],
+    [
+     3565,
+     "KorgStyle Life",
+     "Pretty Young Girl"
+    ],
+    [
+     3605,
+     "Dj Dark & Banger Tunes",
+     "Cel mai fericit de pe pământ (Remix)"
+    ],
+    [
+     3645,
+     "Maze 28",
+     "Superbloom"
+    ],
+    [
+     3685,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     3725,
+     "Chronical Deep",
+     "God's Play Piano"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 95.7
+}

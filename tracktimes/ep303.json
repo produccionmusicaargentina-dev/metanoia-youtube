@@ -1,0 +1,483 @@
+{
+ "ep": 303,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Noe Bortolussi",
+   "start": 0,
+   "times": [
+    0,
+    392,
+    785,
+    1145,
+    1425,
+    1945,
+    2145,
+    2505,
+    2865,
+    3345,
+    3625
+   ],
+   "ok": 10,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Лёша Свик",
+     "Дым (Lavrushkin & Eddie G Remix)"
+    ],
+    [
+     45,
+     "Chronical Deep",
+     "God's Play Piano"
+    ],
+    [
+     85,
+     "Seeb",
+     "Breathe (feat. Neev)"
+    ],
+    [
+     125,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     165,
+     "Hraach",
+     "Dle Yaman (116 Deep Mix)"
+    ],
+    [
+     205,
+     "Seeb",
+     "Breathe (feat. Neev)"
+    ],
+    [
+     245,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     285,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     325,
+     "Amount",
+     "Little Helper 370-2"
+    ],
+    [
+     365,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     405,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     445,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     485,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     525,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     565,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     765,
+     "CamelPhat & Elderbrook",
+     "Cola (Denis First Remix)"
+    ],
+    [
+     805,
+     "ELECGROUND",
+     "Intergalactic Monster (Juan Deminicis Remix)"
+    ],
+    [
+     845,
+     "ELECGROUND",
+     "Intergalactic Monster (Juan Deminicis Remix)"
+    ],
+    [
+     885,
+     "ELECGROUND",
+     "Intergalactic Monster (Juan Deminicis Remix)"
+    ],
+    [
+     925,
+     "Tjan Dera",
+     "Anti-Hero (Instrumental)"
+    ],
+    [
+     965,
+     "ELECGROUND",
+     "Intergalactic Monster (Juan Deminicis Remix)"
+    ],
+    [
+     1005,
+     "ELECGROUND",
+     "Intergalactic Monster (Juan Deminicis Remix)"
+    ],
+    [
+     1045,
+     "ELECGROUND",
+     "Intergalactic Monster (Juan Deminicis Remix)"
+    ],
+    [
+     1085,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1125,
+     "ELECGROUND",
+     "Intergalactic Monster (Juan Deminicis Remix)"
+    ],
+    [
+     1165,
+     "Michael & Levan, Stiven Rivic & Desaturate",
+     "Trauma (Cid Inc Remix)"
+    ],
+    [
+     1205,
+     "Michael & Levan, Stiven Rivic & Desaturate",
+     "Trauma (Cid Inc Remix)"
+    ],
+    [
+     1245,
+     "Michael & Levan, Stiven Rivic & Desaturate",
+     "Trauma (Cid Inc Remix)"
+    ],
+    [
+     1285,
+     "Michael & Levan, Stiven Rivic & Desaturate",
+     "Trauma (Cid Inc Remix)"
+    ],
+    [
+     1325,
+     "ROSE BEAT & Lipa DJ",
+     "La Mamá de la Mamá de la Mamá Tik Tok (Remix)"
+    ],
+    [
+     1365,
+     "Michael & Levan, Stiven Rivic & Desaturate",
+     "Trauma (Cid Inc Remix)"
+    ],
+    [
+     1405,
+     "Michael & Levan, Stiven Rivic & Desaturate",
+     "Trauma (Cid Inc Remix)"
+    ],
+    [
+     1445,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1485,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1525,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1565,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1605,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1645,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1685,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1725,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1765,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1805,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1845,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1885,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1925,
+     "Cloaked",
+     "Samasya"
+    ],
+    [
+     1965,
+     "Martin Di Sciascio",
+     "Dumb Reminders"
+    ],
+    [
+     2005,
+     "Martin Di Sciascio",
+     "Dumb Reminders"
+    ],
+    [
+     2045,
+     "Martin Di Sciascio",
+     "Dumb Reminders"
+    ],
+    [
+     2085,
+     "Martin Di Sciascio",
+     "Dumb Reminders"
+    ],
+    [
+     2125,
+     "Dee Pinside",
+     "Canceled II"
+    ],
+    [
+     2165,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2205,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2245,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2285,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2325,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2365,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2405,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2445,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2485,
+     "Stu McNally",
+     "Fascination Obsession (Björn Fogelberg Remix)"
+    ],
+    [
+     2525,
+     "Claudio Pali",
+     "Shaman's Journey"
+    ],
+    [
+     2565,
+     "Claudio Pali",
+     "Shaman's Journey"
+    ],
+    [
+     2605,
+     "Claudio Pali",
+     "Shaman's Journey"
+    ],
+    [
+     2645,
+     "F.Sonik",
+     "Simplon"
+    ],
+    [
+     2685,
+     "Claudio Pali",
+     "Shaman's Journey"
+    ],
+    [
+     2725,
+     "Claudio Pali",
+     "Shaman's Journey"
+    ],
+    [
+     2765,
+     "F.Sonik",
+     "Simplon"
+    ],
+    [
+     2805,
+     "Seeb",
+     "Breathe (feat. Neev)"
+    ],
+    [
+     2845,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2885,
+     "Evaki 14",
+     "Fourth Symphony"
+    ],
+    [
+     2925,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     2965,
+     "Evaki 14",
+     "Fourth Symphony"
+    ],
+    [
+     3005,
+     "Evaki 14",
+     "Fourth Symphony"
+    ],
+    [
+     3045,
+     "Block & Crown",
+     "Betty Davis"
+    ],
+    [
+     3085,
+     "House Victimz & Kaleido",
+     "Uthando (feat. Bonj)"
+    ],
+    [
+     3125,
+     "Evaki 14",
+     "Fourth Symphony"
+    ],
+    [
+     3165,
+     "Skrillex, Boys Noize & Ty Dolla $ign",
+     "Midnight Hour (Dub Mix)"
+    ],
+    [
+     3205,
+     "49ers",
+     "Touch Me"
+    ],
+    [
+     3245,
+     "Candy Knievel",
+     "Spiritual"
+    ],
+    [
+     3285,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     3325,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     3365,
+     "COQUEIT",
+     "Ancestors (F-Act Remix)"
+    ],
+    [
+     3405,
+     "COQUEIT",
+     "Ancestors (F-Act Remix)"
+    ],
+    [
+     3445,
+     "DJ Alex J",
+     "Get the Feeling"
+    ],
+    [
+     3485,
+     "Wehbba",
+     "Backlash"
+    ],
+    [
+     3525,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     3565,
+     "Sinner & James",
+     "On My Mind"
+    ],
+    [
+     3605,
+     "Dj IndiAstronaut",
+     "Funky Flounder Fantasy"
+    ],
+    [
+     3645,
+     "F-Act",
+     "Everything Is Clear"
+    ],
+    [
+     3685,
+     "Sinner & James",
+     "On My Mind"
+    ],
+    [
+     3725,
+     "Bombay Traffic",
+     "Soul Brother (Superlover Remix)"
+    ],
+    [
+     3765,
+     "Jonas Blue & Wh0",
+     "Girl 2.0"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 41.2
+}
