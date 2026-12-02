@@ -1,0 +1,498 @@
+{
+ "ep": 301,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Juan Arcucci",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    665,
+    1105,
+    1465,
+    1785,
+    2105,
+    2545,
+    2825,
+    3105,
+    3385
+   ],
+   "ok": 11,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Forty Cats",
+     "Forest Beast"
+    ],
+    [
+     45,
+     "Forty Cats",
+     "Forest Beast"
+    ],
+    [
+     85,
+     "Forty Cats",
+     "Forest Beast"
+    ],
+    [
+     125,
+     "Paride Saraceni",
+     "Cold Summer"
+    ],
+    [
+     165,
+     "Forty Cats",
+     "Forest Beast"
+    ],
+    [
+     205,
+     "Buray",
+     "İstersen (Mahmut Orhan Remix)"
+    ],
+    [
+     245,
+     "Forty Cats",
+     "Forest Beast"
+    ],
+    [
+     285,
+     "Kudbeu & Kana",
+     "One By One"
+    ],
+    [
+     325,
+     "Forty Cats",
+     "Forest Beast"
+    ],
+    [
+     365,
+     "Haft",
+     "Flow"
+    ],
+    [
+     405,
+     "Haft",
+     "Flow"
+    ],
+    [
+     445,
+     "CamelPhat & Elderbrook",
+     "Cola (Franky Rizardo Remix)"
+    ],
+    [
+     485,
+     "Haft",
+     "Flow"
+    ],
+    [
+     525,
+     "Starkato",
+     "Python"
+    ],
+    [
+     565,
+     "Haft",
+     "Flow"
+    ],
+    [
+     605,
+     "Haft",
+     "Flow"
+    ],
+    [
+     645,
+     "Block & Crown",
+     "Betty Davis"
+    ],
+    [
+     685,
+     "Haft",
+     "Cyrene"
+    ],
+    [
+     725,
+     "Haft",
+     "Cyrene"
+    ],
+    [
+     765,
+     "Haft",
+     "Cyrene"
+    ],
+    [
+     805,
+     "Small Town Kid",
+     "When the Feeling Is Gone"
+    ],
+    [
+     845,
+     "Haft",
+     "Cyrene"
+    ],
+    [
+     885,
+     "Haft",
+     "Cyrene"
+    ],
+    [
+     925,
+     "Andre Moret",
+     "MoV"
+    ],
+    [
+     965,
+     "Haft",
+     "Cyrene"
+    ],
+    [
+     1005,
+     "Gareth Stirling",
+     "Wallop"
+    ],
+    [
+     1045,
+     "kadocanz",
+     "ANXİETY KADOCANZ REMİX"
+    ],
+    [
+     1085,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     1125,
+     "Redspace & Shell Robinson",
+     "Reflections (Julieta Kühnle Remix)"
+    ],
+    [
+     1165,
+     "Redspace & Shell Robinson",
+     "Reflections (Julieta Kühnle Remix)"
+    ],
+    [
+     1205,
+     "Redspace & Shell Robinson",
+     "Reflections (Julieta Kühnle Remix)"
+    ],
+    [
+     1245,
+     "Redspace & Shell Robinson",
+     "Reflections (Julieta Kühnle Remix)"
+    ],
+    [
+     1285,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     1325,
+     "Redspace & Shell Robinson",
+     "Reflections (Julieta Kühnle Remix)"
+    ],
+    [
+     1365,
+     "Dua Lipa",
+     "New Rules (Knox House Of Soul Remix)"
+    ],
+    [
+     1405,
+     "Jam & Spoon",
+     "Right in the Night (The Pure Mix 01) [feat. Plavka] [Morttagua Remix]"
+    ],
+    [
+     1445,
+     "CamelPhat & Elderbrook",
+     "Cola (Mousse T.'s Glitterbox Mix)"
+    ],
+    [
+     1485,
+     "Marco Boarelli",
+     "The Moon (Martin Di Sciascio Remix)"
+    ],
+    [
+     1525,
+     "Alan Dixon, mOat & Tom Diesel",
+     "The Underground"
+    ],
+    [
+     1565,
+     "Marco Boarelli",
+     "The Moon (Martin Di Sciascio Remix)"
+    ],
+    [
+     1605,
+     "Marco Boarelli",
+     "The Moon (Martin Di Sciascio Remix)"
+    ],
+    [
+     1645,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     1685,
+     "Marco Boarelli",
+     "The Moon (Martin Di Sciascio Remix)"
+    ],
+    [
+     1725,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1765,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1805,
+     "Michael A",
+     "Those Days"
+    ],
+    [
+     1845,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     1885,
+     "Michael A",
+     "Those Days"
+    ],
+    [
+     1925,
+     "Michael A",
+     "Those Days"
+    ],
+    [
+     1965,
+     "Michael A",
+     "Those Days"
+    ],
+    [
+     2005,
+     "Michael A",
+     "Those Days"
+    ],
+    [
+     2045,
+     "Michael A",
+     "Those Days"
+    ],
+    [
+     2085,
+     "Michael A",
+     "Those Days"
+    ],
+    [
+     2125,
+     "DJ Zombi",
+     "Harmonized (Dmitry Molosh Remix)"
+    ],
+    [
+     2165,
+     "Alan Dixon, mOat & Tom Diesel",
+     "The Underground"
+    ],
+    [
+     2205,
+     "James Hype",
+     "7 Seconds (feat. Shamiya Battles) [Extended Mix]"
+    ],
+    [
+     2245,
+     "DJ Zombi",
+     "Harmonized (Dmitry Molosh Remix)"
+    ],
+    [
+     2285,
+     "Rosie Gaines",
+     "Closer Than Close (Mentor Remake)"
+    ],
+    [
+     2325,
+     "Buray",
+     "İstersen (Mahmut Orhan Remix)"
+    ],
+    [
+     2365,
+     "DJ Zombi",
+     "Harmonized (Dmitry Molosh Remix)"
+    ],
+    [
+     2405,
+     "DJ Zombi",
+     "Harmonized (Dmitry Molosh Remix)"
+    ],
+    [
+     2445,
+     "Rosie Gaines",
+     "Closer Than Close (Mentor Remake)"
+    ],
+    [
+     2485,
+     "DJ Zombi",
+     "Harmonized (Dmitry Molosh Remix)"
+    ],
+    [
+     2525,
+     "Foals",
+     "Late Night (Solomun Remix)"
+    ],
+    [
+     2565,
+     "Sabrina Rivas",
+     "Metal Machine (Soulmade (AR) Remix)"
+    ],
+    [
+     2605,
+     "Sabrina Rivas",
+     "Metal Machine (Soulmade (AR) Remix)"
+    ],
+    [
+     2645,
+     "Kudbeu & Kana",
+     "The Groove"
+    ],
+    [
+     2685,
+     "Sabrina Rivas",
+     "Metal Machine (Soulmade (AR) Remix)"
+    ],
+    [
+     2725,
+     "Sabrina Rivas",
+     "Metal Machine (Soulmade (AR) Remix)"
+    ],
+    [
+     2765,
+     "Sabrina Rivas",
+     "Metal Machine (Soulmade (AR) Remix)"
+    ],
+    [
+     2805,
+     "Sabrina Rivas",
+     "Metal Machine (Soulmade (AR) Remix)"
+    ],
+    [
+     2845,
+     "Facundo Sval & Dion Paola",
+     "Betelgeuse (Sabrina Rivas, Soulmade AR Remix)"
+    ],
+    [
+     2885,
+     "Facundo Sval & Dion Paola",
+     "Betelgeuse (Sabrina Rivas, Soulmade AR Remix)"
+    ],
+    [
+     2925,
+     "Facundo Sval & Dion Paola",
+     "Betelgeuse (Sabrina Rivas, Soulmade AR Remix)"
+    ],
+    [
+     2965,
+     "Samvel T",
+     "Sunrise"
+    ],
+    [
+     3005,
+     "Facundo Sval & Dion Paola",
+     "Betelgeuse (Sabrina Rivas, Soulmade AR Remix)"
+    ],
+    [
+     3045,
+     "Facundo Sval & Dion Paola",
+     "Betelgeuse (Sabrina Rivas, Soulmade AR Remix)"
+    ],
+    [
+     3085,
+     "Facundo Sval & Dion Paola",
+     "Betelgeuse (Sabrina Rivas, Soulmade AR Remix)"
+    ],
+    [
+     3125,
+     "Tomas Garcia",
+     "Hoth"
+    ],
+    [
+     3165,
+     "Rosie Gaines",
+     "Closer Than Close (Mentor Remake)"
+    ],
+    [
+     3205,
+     "Tomas Garcia",
+     "Hoth"
+    ],
+    [
+     3245,
+     "Tomas Garcia",
+     "Hoth"
+    ],
+    [
+     3285,
+     "Tomas Garcia",
+     "Hoth"
+    ],
+    [
+     3325,
+     "Tomas Garcia",
+     "Hoth"
+    ],
+    [
+     3365,
+     "Tomas Garcia",
+     "Hoth"
+    ],
+    [
+     3405,
+     "Kalima",
+     "Stripped"
+    ],
+    [
+     3445,
+     "Brunello & Hilel Lev",
+     "Apathy"
+    ],
+    [
+     3485,
+     "Kalima",
+     "Stripped"
+    ],
+    [
+     3525,
+     "Kalima",
+     "Stripped"
+    ],
+    [
+     3565,
+     "Kalima",
+     "Stripped"
+    ],
+    [
+     3605,
+     "Kalima",
+     "Stripped"
+    ],
+    [
+     3645,
+     "Kalima",
+     "Stripped"
+    ],
+    [
+     3685,
+     "Kalima",
+     "Stripped"
+    ],
+    [
+     3725,
+     "Kalima",
+     "Stripped"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 42.0
+}

@@ -1,0 +1,1008 @@
+{
+ "ep": 302,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    505,
+    785,
+    945,
+    1225,
+    1545,
+    1745,
+    2065,
+    2345,
+    2745,
+    3025,
+    3305,
+    3425,
+    3825,
+    3865
+   ],
+   "ok": 14,
+   "n": 15,
+   "escuchado": [
+    [
+     5,
+     "Saliva Commandos",
+     "Street Noise (David Morales Diridim Mix)"
+    ],
+    [
+     45,
+     "Gabe Kirsh",
+     "Track 2"
+    ],
+    [
+     85,
+     "Euge Bonifacio",
+     "Mi Refe"
+    ],
+    [
+     125,
+     "Feignite",
+     "Morning Sun"
+    ],
+    [
+     165,
+     "Feignite",
+     "Morning Sun"
+    ],
+    [
+     205,
+     "Sigala & MNEK",
+     "Radio"
+    ],
+    [
+     245,
+     "Feignite",
+     "Morning Sun"
+    ],
+    [
+     285,
+     "Gabe Kirsh",
+     "Track 2"
+    ],
+    [
+     325,
+     "Zairi Torrez",
+     "Progressive World (2Qimic Remix)"
+    ],
+    [
+     365,
+     "Cotton Claw",
+     "Drop"
+    ],
+    [
+     405,
+     "Starkato",
+     "Python"
+    ],
+    [
+     445,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     485,
+     "Kryder",
+     "Stay (Wym283)"
+    ],
+    [
+     525,
+     "Coli",
+     "Tonatiuh (El Quinto Sol)"
+    ],
+    [
+     565,
+     "Neptun 505",
+     "Structures and Shapes"
+    ],
+    [
+     605,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     645,
+     "Alberto Costas",
+     "Utopía"
+    ],
+    [
+     685,
+     "Ben Samuel",
+     "Toscana"
+    ],
+    [
+     725,
+     "Sarklaz",
+     "Last Dream"
+    ],
+    [
+     765,
+     "Daniel Madlung & Johannes Retschke",
+     "Foursday"
+    ],
+    [
+     805,
+     "Khainz & Aaron Suiss",
+     "Echo Chambers (feat. Rosina Bullen)"
+    ],
+    [
+     845,
+     "Khainz & Aaron Suiss",
+     "Echo Chambers (feat. Rosina Bullen)"
+    ],
+    [
+     885,
+     "Khainz & Aaron Suiss",
+     "Echo Chambers (feat. Rosina Bullen)"
+    ],
+    [
+     925,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     965,
+     "Estiva",
+     "Lonely Keys"
+    ],
+    [
+     1005,
+     "Mardi Pa Tripp",
+     "Aretem Komandan"
+    ],
+    [
+     1045,
+     "Rickrizzler",
+     "Roses (remix)"
+    ],
+    [
+     1085,
+     "Goose",
+     "Synrise"
+    ],
+    [
+     1125,
+     "Mardi Pa Tripp",
+     "Aretem Komandan"
+    ],
+    [
+     1165,
+     "Allen",
+     "Four Dimensional Existence"
+    ],
+    [
+     1205,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     1245,
+     "Miss Monique, GENESI & Carl Bee",
+     "Nomacita"
+    ],
+    [
+     1285,
+     "Miss Monique, GENESI & Carl Bee",
+     "Nomacita"
+    ],
+    [
+     1325,
+     "Miss Monique, GENESI & Carl Bee",
+     "Nomacita"
+    ],
+    [
+     1365,
+     "Miss Monique, GENESI & Carl Bee",
+     "Nomacita"
+    ],
+    [
+     1405,
+     "Miss Monique, GENESI & Carl Bee",
+     "Nomacita"
+    ],
+    [
+     1445,
+     "Miss Monique, GENESI & Carl Bee",
+     "Nomacita"
+    ],
+    [
+     1485,
+     "Miss Monique, GENESI & Carl Bee",
+     "Nomacita"
+    ],
+    [
+     1525,
+     "Som",
+     "Corrosion"
+    ],
+    [
+     1565,
+     "Oleg Espo, Josanu & King A.K.A. Sampleking",
+     "Apara Karuna Sindhumg"
+    ],
+    [
+     1605,
+     "Oleg Espo, Josanu & King A.K.A. Sampleking",
+     "Apara Karuna Sindhumg"
+    ],
+    [
+     1645,
+     "Swedish House Mafia",
+     "One (Your Name) [feat. Pharrell] [Lilian Bilotta & Mott Remix] [Mixed]"
+    ],
+    [
+     1685,
+     "Oleg Espo, Josanu & King A.K.A. Sampleking",
+     "Apara Karuna Sindhumg"
+    ],
+    [
+     1725,
+     "Oleg Espo, Josanu & King A.K.A. Sampleking",
+     "Apara Karuna Sindhumg"
+    ],
+    [
+     1765,
+     "Naag",
+     "Piyari (DJ Chus Remix)"
+    ],
+    [
+     1805,
+     "Naag",
+     "Piyari (DJ Chus Remix)"
+    ],
+    [
+     1845,
+     "Naag",
+     "Piyari (DJ Chus Remix)"
+    ],
+    [
+     1885,
+     "Naag",
+     "Piyari (DJ Chus Remix)"
+    ],
+    [
+     1925,
+     "Naag",
+     "Piyari (DJ Chus Remix)"
+    ],
+    [
+     1965,
+     "Naag",
+     "Piyari (DJ Chus Remix)"
+    ],
+    [
+     2005,
+     "Dr. Kucho!",
+     "Nexus (Danny Freakazoid Remix)"
+    ],
+    [
+     2045,
+     "Sister Maso",
+     "Erotic Holydays Packets"
+    ],
+    [
+     2085,
+     "Bagagee Viphex13 & Eric Seo",
+     "NMPZ"
+    ],
+    [
+     2125,
+     "Bagagee Viphex13 & Eric Seo",
+     "NMPZ"
+    ],
+    [
+     2165,
+     "Coeus",
+     "Visualise"
+    ],
+    [
+     2205,
+     "Irmãos Verdades",
+     "Amar-Te Assim"
+    ],
+    [
+     2245,
+     "Bagagee Viphex13 & Eric Seo",
+     "NMPZ"
+    ],
+    [
+     2285,
+     "Bagagee Viphex13 & Eric Seo",
+     "NMPZ"
+    ],
+    [
+     2325,
+     "Cybordelics",
+     "Adventures of Dama (feat. James Davis) [Bodo Felusch-Gimme a Beat Mix]"
+    ],
+    [
+     2365,
+     "Kolombo",
+     "Radiak"
+    ],
+    [
+     2405,
+     "Kolombo",
+     "Radiak"
+    ],
+    [
+     2445,
+     "Kolombo",
+     "Radiak"
+    ],
+    [
+     2485,
+     "Tilt",
+     "Your Love (Konektiv Reprise)"
+    ],
+    [
+     2525,
+     "Phil Monday",
+     "Apollo (Nico P Remix)"
+    ],
+    [
+     2565,
+     "Kolombo",
+     "Radiak"
+    ],
+    [
+     2605,
+     "Alat",
+     "Lakes Of The Dead (Extended Mix)"
+    ],
+    [
+     2645,
+     "Alat",
+     "Lakes Of The Dead (Extended Mix)"
+    ],
+    [
+     2685,
+     "Alat",
+     "Lakes Of The Dead (Extended Mix)"
+    ],
+    [
+     2725,
+     "Alat",
+     "Lakes Of The Dead (Extended Mix)"
+    ],
+    [
+     2765,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     2805,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     2845,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     2885,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     2925,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     2965,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     3005,
+     "Dorcas Kaja & Les Soeurs",
+     "Louons le"
+    ],
+    [
+     3045,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     3085,
+     "Amirali",
+     "Visionary Puff"
+    ],
+    [
+     3125,
+     "RÜFÜS DU SOL",
+     "Lately (Adam Ten & Mita Gami Remix)"
+    ],
+    [
+     3165,
+     "Nick Curly",
+     "Underground (Dennis Ferrer Remix) [Mixed]"
+    ],
+    [
+     3205,
+     "Dosem & Prok & Fitch",
+     "Whispers"
+    ],
+    [
+     3245,
+     "RÜFÜS DU SOL",
+     "Lately (Adam Ten & Mita Gami Remix)"
+    ],
+    [
+     3285,
+     "RÜFÜS DU SOL",
+     "Lately (Adam Ten & Mita Gami Remix)"
+    ],
+    [
+     3325,
+     "Pluto",
+     "Endcodiert"
+    ],
+    [
+     3365,
+     "Nick Curly",
+     "Underground (Dennis Ferrer Remix) [Mixed]"
+    ],
+    [
+     3405,
+     "Wuki",
+     "Edge of Seventeen"
+    ],
+    [
+     3445,
+     "Oliver Koletzki",
+     "Hypnotized (feat. Fran) [Oliver Koletzki 20yrs SVT Remix]"
+    ],
+    [
+     3485,
+     "Oliver Koletzki",
+     "Hypnotized (feat. Fran) [Oliver Koletzki 20yrs SVT Remix]"
+    ],
+    [
+     3525,
+     "Oliver Koletzki",
+     "Hypnotized (feat. Fran) [Oliver Koletzki 20yrs SVT Remix]"
+    ],
+    [
+     3565,
+     "Oliver Koletzki",
+     "Hypnotized (feat. Fran) [Oliver Koletzki 20yrs SVT Remix]"
+    ],
+    [
+     3605,
+     "Oliver Koletzki",
+     "Hypnotized (feat. Fran) [Oliver Koletzki 20yrs SVT Remix]"
+    ],
+    [
+     3645,
+     "Oliver Koletzki",
+     "Hypnotized (feat. Fran) [Oliver Koletzki 20yrs SVT Remix]"
+    ],
+    [
+     3685,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     3725,
+     "Mary Mesk",
+     "Command"
+    ],
+    [
+     3765,
+     "Topic & Becky G",
+     "Sorry Papi (Mixed)"
+    ],
+    [
+     3805,
+     "Villablanca",
+     "One (More Time RMX)"
+    ],
+    [
+     3845,
+     "Sonickraft",
+     "DeLorean"
+    ],
+    [
+     3885,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ],
+    [
+     3925,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ],
+    [
+     3965,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ],
+    [
+     4005,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ],
+    [
+     4045,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ],
+    [
+     4085,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ],
+    [
+     4125,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ],
+    [
+     4165,
+     "Vinnie Ace",
+     "Balalam (Radio Edit)"
+    ]
+   ]
+  },
+  {
+   "artist": "Audiologs",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    865,
+    1185,
+    1465,
+    1785,
+    2145,
+    2425,
+    2665,
+    3145,
+    3265
+   ],
+   "ok": 11,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "DJ Tom",
+     "TechnoPolis"
+    ],
+    [
+     45,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     85,
+     "Gusto",
+     "Disco's Revenge (Mole Hole Radio Edit)"
+    ],
+    [
+     125,
+     "Jain",
+     "Makeba (De Fault X Rassell Khan Remix)"
+    ],
+    [
+     165,
+     "Tiga & Boys Noize",
+     "100 (Johnny Aux Remix)"
+    ],
+    [
+     205,
+     "Slow Ted",
+     "Stuck in My Head"
+    ],
+    [
+     245,
+     "Slow Ted",
+     "Stuck in My Head"
+    ],
+    [
+     285,
+     "Grrrlcheez",
+     "Birds By A Stream White Noise"
+    ],
+    [
+     325,
+     "Auggie & Ivory (IT)",
+     "Promise"
+    ],
+    [
+     365,
+     "Guille Placencia & George Privatti",
+     "What a Bam"
+    ],
+    [
+     405,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     485,
+     "Greg Ochman",
+     "Naya"
+    ],
+    [
+     525,
+     "Liam Parker",
+     "Shimmering Echoes of the Night"
+    ],
+    [
+     565,
+     "Greg Ochman",
+     "Naya"
+    ],
+    [
+     605,
+     "Greg Ochman",
+     "Naya"
+    ],
+    [
+     645,
+     "Greg Ochman",
+     "Naya"
+    ],
+    [
+     685,
+     "Matthew Sona & HMWL",
+     "You Got It"
+    ],
+    [
+     725,
+     "Greg Ochman",
+     "Naya"
+    ],
+    [
+     765,
+     "Secchi",
+     "I Say Yeah (feat. Orlando Johnson) [Extended]"
+    ],
+    [
+     805,
+     "Greg Ochman",
+     "Naya"
+    ],
+    [
+     845,
+     "D'vine Brothers, Mr Shane SA & Dj Bakk3",
+     "Kuzolunga"
+    ],
+    [
+     885,
+     "BluePaper",
+     "Travelers"
+    ],
+    [
+     925,
+     "BluePaper",
+     "Travelers"
+    ],
+    [
+     965,
+     "BluePaper",
+     "Travelers"
+    ],
+    [
+     1005,
+     "BluePaper",
+     "Travelers"
+    ],
+    [
+     1045,
+     "BluePaper",
+     "Travelers"
+    ],
+    [
+     1085,
+     "Joey Harmless",
+     "So Shady"
+    ],
+    [
+     1125,
+     "Hraach",
+     "Dle Yaman (116 Deep Mix)"
+    ],
+    [
+     1165,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     1205,
+     "Matter & Alex O'Rion",
+     "Moksha"
+    ],
+    [
+     1245,
+     "Matter & Alex O'Rion",
+     "Moksha"
+    ],
+    [
+     1285,
+     "Matter & Alex O'Rion",
+     "Moksha"
+    ],
+    [
+     1325,
+     "FRANCIS JAMES",
+     "Red Moon"
+    ],
+    [
+     1365,
+     "Matter & Alex O'Rion",
+     "Moksha"
+    ],
+    [
+     1405,
+     "Matter & Alex O'Rion",
+     "Moksha"
+    ],
+    [
+     1445,
+     "Dave Storm",
+     "Happy Endz (Deep Inc Remix)"
+    ],
+    [
+     1485,
+     "Zankee Gulati",
+     "Magnetic Island"
+    ],
+    [
+     1525,
+     "Zankee Gulati",
+     "Magnetic Island"
+    ],
+    [
+     1565,
+     "Zankee Gulati",
+     "Magnetic Island"
+    ],
+    [
+     1605,
+     "moonbooter",
+     "sequenzer 9 (dark night studio mix)"
+    ],
+    [
+     1645,
+     "Zankee Gulati",
+     "Magnetic Island"
+    ],
+    [
+     1685,
+     "Zankee Gulati",
+     "Magnetic Island"
+    ],
+    [
+     1725,
+     "Zankee Gulati",
+     "Magnetic Island"
+    ],
+    [
+     1765,
+     "Zankee Gulati",
+     "Magnetic Island"
+    ],
+    [
+     1805,
+     "Forty Cats",
+     "Savant (Anton Make Remix)"
+    ],
+    [
+     1845,
+     "Forty Cats",
+     "Savant (Anton Make Remix)"
+    ],
+    [
+     1885,
+     "Forty Cats",
+     "Savant (Anton Make Remix)"
+    ],
+    [
+     1925,
+     "Forty Cats",
+     "Savant (Anton Make Remix)"
+    ],
+    [
+     1965,
+     "Abandoned Ego",
+     "Endless Moment"
+    ],
+    [
+     2005,
+     "Alejandro Castelli",
+     "Peru"
+    ],
+    [
+     2045,
+     "Forty Cats",
+     "Savant (Anton Make Remix)"
+    ],
+    [
+     2085,
+     "Lissat & Richard Grey",
+     "Funky People (Original Mix)"
+    ],
+    [
+     2125,
+     "Kerri Chandler",
+     "Atmosphere (The Lost Dubs)"
+    ],
+    [
+     2165,
+     "NOIYSE PROJECT & Bachir Salloum",
+     "Vivid Imagination"
+    ],
+    [
+     2205,
+     "NOIYSE PROJECT & Bachir Salloum",
+     "Vivid Imagination"
+    ],
+    [
+     2245,
+     "NOIYSE PROJECT & Bachir Salloum",
+     "Vivid Imagination"
+    ],
+    [
+     2285,
+     "Biscits",
+     "From the Start (Sonny Fodera Remix)"
+    ],
+    [
+     2325,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     2365,
+     "Eli & Fur",
+     "Parfume (Dosem Remix - Edit)"
+    ],
+    [
+     2405,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     2445,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     2485,
+     "Federico Monachesi",
+     "Unusual Suspects (Berni Turletti Remix)"
+    ],
+    [
+     2525,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     2565,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     2605,
+     "Tomas Garcia",
+     "Lunar"
+    ],
+    [
+     2645,
+     "Daniel Neuland & Sahra Bass",
+     "Bretterling"
+    ],
+    [
+     2685,
+     "Rauschhaus & The Wash",
+     "Trainwreck (Supacooks Remix)"
+    ],
+    [
+     2725,
+     "Rauschhaus & The Wash",
+     "Trainwreck (Supacooks Remix)"
+    ],
+    [
+     2765,
+     "Rauschhaus & The Wash",
+     "Trainwreck (Supacooks Remix)"
+    ],
+    [
+     2805,
+     "Rauschhaus & The Wash",
+     "Trainwreck (Supacooks Remix)"
+    ],
+    [
+     2845,
+     "Rauschhaus & The Wash",
+     "Trainwreck (Supacooks Remix)"
+    ],
+    [
+     2885,
+     "Rauschhaus & The Wash",
+     "Trainwreck (Supacooks Remix)"
+    ],
+    [
+     2925,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     2965,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     3005,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     3045,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     3085,
+     "Nils Hoffmann",
+     "Far Behind (feat. Panama)"
+    ],
+    [
+     3125,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     3165,
+     "Will DeKeizer",
+     "Sound of Neptune"
+    ],
+    [
+     3205,
+     "Will DeKeizer",
+     "Sound of Neptune"
+    ],
+    [
+     3245,
+     "Stephan Crown & EiZer G",
+     "Bouncing"
+    ],
+    [
+     3285,
+     "Matter",
+     "Wombat Forest"
+    ],
+    [
+     3325,
+     "Matter",
+     "Wombat Forest"
+    ],
+    [
+     3405,
+     "Matter",
+     "Wombat Forest"
+    ],
+    [
+     3445,
+     "Kurt Baggaley",
+     "Winterland (Petar Dundov Edition)"
+    ],
+    [
+     3485,
+     "Matter",
+     "Wombat Forest"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 91.6
+}
