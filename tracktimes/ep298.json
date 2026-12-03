@@ -1,0 +1,1040 @@
+{
+ "ep": 298,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    705,
+    905,
+    1225,
+    1585,
+    1825,
+    2025,
+    2385,
+    2665,
+    2945,
+    3225,
+    3425,
+    3705,
+    4065,
+    4296
+   ],
+   "ok": 14,
+   "n": 16,
+   "escuchado": [
+    [
+     5,
+     "Christian Nainggolan",
+     "Nachtraucher"
+    ],
+    [
+     45,
+     "Christian Nainggolan",
+     "Nachtraucher"
+    ],
+    [
+     85,
+     "Dr Ziw",
+     "By the Mountain, in the Fields"
+    ],
+    [
+     125,
+     "Christian Nainggolan",
+     "Nachtraucher"
+    ],
+    [
+     165,
+     "Christian Nainggolan",
+     "Nachtraucher"
+    ],
+    [
+     205,
+     "Christian Nainggolan",
+     "Nachtraucher"
+    ],
+    [
+     245,
+     "Christian Nainggolan",
+     "Nachtraucher"
+    ],
+    [
+     285,
+     "CALICHE TALY",
+     "Calma del Jardín"
+    ],
+    [
+     325,
+     "FOrΣvΣrT",
+     "Utopian Freedom"
+    ],
+    [
+     365,
+     "As Smooth As",
+     "Gulyabani Blues"
+    ],
+    [
+     405,
+     "As Smooth As",
+     "Gulyabani Blues"
+    ],
+    [
+     445,
+     "Dalmasy",
+     "Just Breaks"
+    ],
+    [
+     485,
+     "As Smooth As",
+     "Gulyabani Blues"
+    ],
+    [
+     525,
+     "As Smooth As",
+     "Gulyabani Blues"
+    ],
+    [
+     565,
+     "As Smooth As",
+     "Gulyabani Blues"
+    ],
+    [
+     605,
+     "As Smooth As",
+     "Gulyabani Blues"
+    ],
+    [
+     645,
+     "As Smooth As",
+     "Gulyabani Blues"
+    ],
+    [
+     685,
+     "Aquatone & Lyrik Shoxen",
+     "Real Love"
+    ],
+    [
+     725,
+     "Tim Sali",
+     "Quicksand (Weizman Remix)"
+    ],
+    [
+     765,
+     "Ngomsz De Prod",
+     "Ha Dyela"
+    ],
+    [
+     805,
+     "Amelie Larkin",
+     "Sunsine Energy"
+    ],
+    [
+     845,
+     "Sunshine Express",
+     "Committed (Radio Edit)"
+    ],
+    [
+     885,
+     "Funky Qla & Argento Dust",
+     "Bang Bang"
+    ],
+    [
+     925,
+     "Urem & NUAH",
+     "Reality Check"
+    ],
+    [
+     965,
+     "Urem & NUAH",
+     "Reality Check"
+    ],
+    [
+     1005,
+     "Urem & NUAH",
+     "Reality Check"
+    ],
+    [
+     1045,
+     "Urem & NUAH",
+     "Reality Check"
+    ],
+    [
+     1085,
+     "Urem & NUAH",
+     "Reality Check"
+    ],
+    [
+     1125,
+     "Club Diaspora",
+     "Amethiste (Instrumental)"
+    ],
+    [
+     1165,
+     "Urem & NUAH",
+     "Reality Check"
+    ],
+    [
+     1205,
+     "Urem & NUAH",
+     "Reality Check"
+    ],
+    [
+     1245,
+     "Pim Secle & Orchid",
+     "Zivot (Technobeton Remix)"
+    ],
+    [
+     1285,
+     "Pim Secle & Orchid",
+     "Zivot (Technobeton Remix)"
+    ],
+    [
+     1325,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     1365,
+     "Pim Secle & Orchid",
+     "Zivot (Technobeton Remix)"
+    ],
+    [
+     1405,
+     "Pim Secle & Orchid",
+     "Zivot (Technobeton Remix)"
+    ],
+    [
+     1445,
+     "Pim Secle & Orchid",
+     "Zivot (Technobeton Remix)"
+    ],
+    [
+     1485,
+     "Pim Secle & Orchid",
+     "Zivot (Technobeton Remix)"
+    ],
+    [
+     1525,
+     "Malaps Deep",
+     "Kwamashu Riddim"
+    ],
+    [
+     1565,
+     "Pim Secle & Orchid",
+     "Zivot (Technobeton Remix)"
+    ],
+    [
+     1605,
+     "Darlyn Vlys",
+     "Bladed (feat. Alice de St Victor)"
+    ],
+    [
+     1645,
+     "Darlyn Vlys",
+     "Bladed (feat. Alice de St Victor)"
+    ],
+    [
+     1685,
+     "Darlyn Vlys",
+     "Bladed (feat. Alice de St Victor)"
+    ],
+    [
+     1725,
+     "Darlyn Vlys",
+     "Bladed (feat. Alice de St Victor)"
+    ],
+    [
+     1765,
+     "Darlyn Vlys",
+     "Bladed (feat. Alice de St Victor)"
+    ],
+    [
+     1805,
+     "Darlyn Vlys",
+     "Bladed (feat. Alice de St Victor)"
+    ],
+    [
+     1845,
+     "INGA",
+     "Kleiner Mann"
+    ],
+    [
+     1885,
+     "INGA",
+     "Kleiner Mann"
+    ],
+    [
+     1925,
+     "INGA",
+     "Kleiner Mann"
+    ],
+    [
+     1965,
+     "INGA",
+     "Kleiner Mann"
+    ],
+    [
+     2005,
+     "INGA",
+     "Kleiner Mann"
+    ],
+    [
+     2045,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2085,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2125,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2165,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2205,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2245,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2285,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2325,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2365,
+     "Simple Symmetry",
+     "Enkidu (Adam Port's Tulum by Night Edit)"
+    ],
+    [
+     2405,
+     "Speaking Minds & Amarcord",
+     "Cosmic Friday (Fort Romeau's Humanoid Mix)"
+    ],
+    [
+     2445,
+     "Speaking Minds & Amarcord",
+     "Cosmic Friday (Fort Romeau's Humanoid Mix)"
+    ],
+    [
+     2485,
+     "G. Sound",
+     "Resources"
+    ],
+    [
+     2525,
+     "Speaking Minds & Amarcord",
+     "Cosmic Friday (Fort Romeau's Humanoid Mix)"
+    ],
+    [
+     2565,
+     "Speaking Minds & Amarcord",
+     "Cosmic Friday (Fort Romeau's Humanoid Mix)"
+    ],
+    [
+     2605,
+     "Speaking Minds & Amarcord",
+     "Cosmic Friday (Fort Romeau's Humanoid Mix)"
+    ],
+    [
+     2645,
+     "Speaking Minds & Amarcord",
+     "Cosmic Friday (Fort Romeau's Humanoid Mix)"
+    ],
+    [
+     2685,
+     "Space Food & Groove Shack",
+     "Alice"
+    ],
+    [
+     2725,
+     "Space Food & Groove Shack",
+     "Alice"
+    ],
+    [
+     2765,
+     "Space Food & Groove Shack",
+     "Alice"
+    ],
+    [
+     2805,
+     "Space Food & Groove Shack",
+     "Alice"
+    ],
+    [
+     2845,
+     "BEAT ETERNAL",
+     "Sacred loops"
+    ],
+    [
+     2885,
+     "Space Food & Groove Shack",
+     "Alice"
+    ],
+    [
+     2965,
+     "Ary Sya",
+     "5 Am"
+    ],
+    [
+     3005,
+     "Ary Sya",
+     "5 Am"
+    ],
+    [
+     3045,
+     "Ary Sya",
+     "5 Am"
+    ],
+    [
+     3085,
+     "Ary Sya",
+     "5 Am"
+    ],
+    [
+     3125,
+     "Khalil Harrison, Tyler ICU & Untitled Audio",
+     "Jealousy (feat. Leemckrazy, Ceeka RSA, Kidflo & Kotto) [KIDFLO & Kotto Remix]"
+    ],
+    [
+     3165,
+     "Ary Sya",
+     "5 Am"
+    ],
+    [
+     3205,
+     "Ary Sya",
+     "5 Am"
+    ],
+    [
+     3245,
+     "Ros T & Church Street Shuffle",
+     "Dancing by the Loch"
+    ],
+    [
+     3285,
+     "Spark of Darkness",
+     "Blackout Disco"
+    ],
+    [
+     3325,
+     "Ros T & Church Street Shuffle",
+     "Dancing by the Loch"
+    ],
+    [
+     3405,
+     "Ros T & Church Street Shuffle",
+     "Dancing by the Loch"
+    ],
+    [
+     3445,
+     "Snirco & Millero",
+     "Sweet Moment"
+    ],
+    [
+     3485,
+     "Snirco & Millero",
+     "Sweet Moment"
+    ],
+    [
+     3525,
+     "Snirco & Millero",
+     "Sweet Moment"
+    ],
+    [
+     3565,
+     "Snirco & Millero",
+     "Sweet Moment"
+    ],
+    [
+     3605,
+     "Snirco & Millero",
+     "Sweet Moment"
+    ],
+    [
+     3645,
+     "Snirco & Millero",
+     "Sweet Moment"
+    ],
+    [
+     3685,
+     "Snirco & Millero",
+     "Sweet Moment"
+    ],
+    [
+     3725,
+     "Dee Montero",
+     "Retina"
+    ],
+    [
+     3765,
+     "Dee Montero",
+     "Retina"
+    ],
+    [
+     3805,
+     "Dee Montero",
+     "Retina"
+    ],
+    [
+     3845,
+     "Dee Montero",
+     "Retina"
+    ],
+    [
+     3885,
+     "Dee Montero",
+     "Retina"
+    ],
+    [
+     3925,
+     "Dee Montero",
+     "Retina"
+    ],
+    [
+     3965,
+     "Dee Montero",
+     "Retina"
+    ],
+    [
+     4005,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     4045,
+     "Cenzial Studio",
+     "Retrograde Motion"
+    ],
+    [
+     4085,
+     "BAUD",
+     "Sturdy"
+    ],
+    [
+     4125,
+     "BAUD",
+     "Sturdy"
+    ],
+    [
+     4165,
+     "David Amo, Julio Navas & Mar-T",
+     "People from Ibiza (Main Floor Mix)"
+    ],
+    [
+     4205,
+     "Fiorious",
+     "I'm Not Defeated (Catz 'n Dogz Extended Pride Mix) [Mixed]"
+    ],
+    [
+     4245,
+     "Ben Techy",
+     "Like Flies"
+    ],
+    [
+     4285,
+     "Daniel Adame",
+     "Flowers (Remix)"
+    ],
+    [
+     4325,
+     "Ilario Naples",
+     "The Mount of King (Original Mix)"
+    ],
+    [
+     4405,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     4445,
+     "FM Attack",
+     "Memorex"
+    ],
+    [
+     4485,
+     "Ilario Naples",
+     "The Mount of King (Original Mix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Nebu Mitte",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    665,
+    1105,
+    1425,
+    1705,
+    1905,
+    2225,
+    2505,
+    2865,
+    3065,
+    3393
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     45,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     85,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     125,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     165,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     205,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     245,
+     "Abhijeet Srivastava & Shayra Apoorva",
+     "Rehbara"
+    ],
+    [
+     285,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     325,
+     "Emanuel Satie",
+     "Dreaming (Of the Love We Never Had)"
+    ],
+    [
+     365,
+     "Audio Junkies",
+     "Urbanica"
+    ],
+    [
+     405,
+     "Ultra Naté & Roland Clark",
+     "The First Time Free (Claptone Remix)"
+    ],
+    [
+     445,
+     "Audio Junkies",
+     "Urbanica"
+    ],
+    [
+     485,
+     "Audio Junkies",
+     "Urbanica"
+    ],
+    [
+     525,
+     "Audio Junkies",
+     "Urbanica"
+    ],
+    [
+     565,
+     "Audio Junkies",
+     "Urbanica"
+    ],
+    [
+     605,
+     "Maae",
+     "The Man"
+    ],
+    [
+     645,
+     "Audio Junkies",
+     "Urbanica"
+    ],
+    [
+     685,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     725,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     765,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     805,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     845,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     885,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     925,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     965,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     1005,
+     "Jardin Du Son, Anton Khabbaz & Dylan Lee",
+     "DiDi"
+    ],
+    [
+     1045,
+     "Foals",
+     "Late Night (Solomun Remix)"
+    ],
+    [
+     1085,
+     "Shavonne",
+     "So, Tell Me, Tell Me (Vocal Mix)"
+    ],
+    [
+     1125,
+     "Khen",
+     "Inner Growl"
+    ],
+    [
+     1165,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1205,
+     "Bringols",
+     "Endless Summer (The Generik Vocal Cut Mix)"
+    ],
+    [
+     1245,
+     "Khen",
+     "Inner Growl"
+    ],
+    [
+     1285,
+     "Khen",
+     "Inner Growl"
+    ],
+    [
+     1325,
+     "Khen",
+     "Inner Growl"
+    ],
+    [
+     1365,
+     "Khen",
+     "Inner Growl"
+    ],
+    [
+     1405,
+     "Khen",
+     "Inner Growl"
+    ],
+    [
+     1445,
+     "Auggië & Nathan Radovic",
+     "Inside My Head"
+    ],
+    [
+     1485,
+     "Auggië & Nathan Radovic",
+     "Inside My Head"
+    ],
+    [
+     1525,
+     "Auggië & Nathan Radovic",
+     "Inside My Head"
+    ],
+    [
+     1565,
+     "Auggië & Nathan Radovic",
+     "Inside My Head"
+    ],
+    [
+     1605,
+     "Auggië & Nathan Radovic",
+     "Inside My Head"
+    ],
+    [
+     1645,
+     "Auggië & Nathan Radovic",
+     "Inside My Head"
+    ],
+    [
+     1685,
+     "Auggië & Nathan Radovic",
+     "Inside My Head"
+    ],
+    [
+     1725,
+     "ĀEMYGDALA",
+     "Familiar Traits"
+    ],
+    [
+     1765,
+     "ĀEMYGDALA",
+     "Familiar Traits"
+    ],
+    [
+     1805,
+     "Victor Umana",
+     "Eternal Descent"
+    ],
+    [
+     1845,
+     "ĀEMYGDALA",
+     "Familiar Traits"
+    ],
+    [
+     1885,
+     "ĀEMYGDALA",
+     "Familiar Traits"
+    ],
+    [
+     1925,
+     "Roy Rosenfeld",
+     "Nana"
+    ],
+    [
+     1965,
+     "Einzelkind",
+     "Ride On (Original)"
+    ],
+    [
+     2005,
+     "Asproiu",
+     "Under the Influence"
+    ],
+    [
+     2045,
+     "DJ Dark Flow",
+     "Fight: Chapters 13-15"
+    ],
+    [
+     2085,
+     "Van der Saint",
+     "My Lesson"
+    ],
+    [
+     2125,
+     "Roy Rosenfeld",
+     "Nana"
+    ],
+    [
+     2165,
+     "Dyniath",
+     "Magnificent"
+    ],
+    [
+     2205,
+     "Roy Rosenfeld",
+     "Nana"
+    ],
+    [
+     2245,
+     "Fabricio Mosoni",
+     "Parametrica"
+    ],
+    [
+     2285,
+     "Fabricio Mosoni",
+     "Parametrica"
+    ],
+    [
+     2325,
+     "Fabricio Mosoni",
+     "Parametrica"
+    ],
+    [
+     2365,
+     "Fabricio Mosoni",
+     "Parametrica"
+    ],
+    [
+     2405,
+     "Fabricio Mosoni",
+     "Parametrica"
+    ],
+    [
+     2445,
+     "Fabricio Mosoni",
+     "Parametrica"
+    ],
+    [
+     2485,
+     "Fabricio Mosoni",
+     "Parametrica"
+    ],
+    [
+     2525,
+     "Guy J",
+     "Karma"
+    ],
+    [
+     2565,
+     "Antoine Clamaran & Agua Sin Gas",
+     "Comin'"
+    ],
+    [
+     2605,
+     "John Styler",
+     "Adm"
+    ],
+    [
+     2645,
+     "V A",
+     "Doppia (Radio Vrs.)"
+    ],
+    [
+     2685,
+     "Guy J",
+     "Karma"
+    ],
+    [
+     2725,
+     "John Styler",
+     "Adm"
+    ],
+    [
+     2765,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     2805,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     2845,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     2885,
+     "SKALA",
+     "Eclipse"
+    ],
+    [
+     2925,
+     "SKALA",
+     "Eclipse"
+    ],
+    [
+     2965,
+     "SKALA",
+     "Eclipse"
+    ],
+    [
+     3005,
+     "SKALA",
+     "Eclipse"
+    ],
+    [
+     3045,
+     "SKALA",
+     "Eclipse"
+    ],
+    [
+     3085,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3125,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3165,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3205,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3245,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3285,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3325,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3365,
+     "Secret Factory",
+     "Voices Of Bah"
+    ],
+    [
+     3405,
+     "Marcos Salas",
+     "Obreros"
+    ],
+    [
+     3485,
+     "Sayocean",
+     "Anchors"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 101.4
+}

@@ -1,0 +1,1084 @@
+{
+ "ep": 299,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Eugenio Sanchez Moreno",
+   "start": 0,
+   "times": [
+    0,
+    745,
+    1105,
+    1465,
+    1825,
+    2185,
+    2605,
+    3025,
+    3245,
+    3465,
+    3785,
+    4105,
+    4385,
+    4945,
+    5225,
+    5572,
+    5918,
+    6265,
+    6465,
+    6745,
+    7105,
+    7545,
+    8025,
+    8385,
+    8585,
+    8985,
+    9612
+   ],
+   "ok": 20,
+   "n": 27,
+   "escuchado": [
+    [
+     5,
+     "Harry Styles",
+     "Pop"
+    ],
+    [
+     45,
+     "Larry Serl",
+     "Cloud9"
+    ],
+    [
+     85,
+     "SANI AHMAD",
+     "Director Generall Of apc Campaing"
+    ],
+    [
+     125,
+     "Ivanushki International",
+     "Реви"
+    ],
+    [
+     165,
+     "Nura M. Inuwa",
+     "Taurarin Hadashimo"
+    ],
+    [
+     205,
+     "Nura M. Inuwa",
+     "Taurarin Hadashimo"
+    ],
+    [
+     245,
+     "Duncan Mighty",
+     "Manuchim-Soh"
+    ],
+    [
+     285,
+     "Alan Waka",
+     "Kawalwainiya"
+    ],
+    [
+     325,
+     "Maywave",
+     "Renegade (Piano Mix)"
+    ],
+    [
+     365,
+     "Artic White, D'nox & Kamilo Sanclemente",
+     "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+    ],
+    [
+     405,
+     "Mark Allen Shepherd",
+     "Himmelfahrt"
+    ],
+    [
+     445,
+     "Miikka Leinonen",
+     "Exordium"
+    ],
+    [
+     485,
+     "King Monada",
+     "Malwedhe"
+    ],
+    [
+     525,
+     "Three Drives On a Vinyl",
+     "Greece 2000 (Mixed)"
+    ],
+    [
+     565,
+     "Moussa Yaro",
+     "Ke nake kira (feat. Rakiya Moussa)"
+    ],
+    [
+     605,
+     "Adorable_Anarchy",
+     "Out the Door"
+    ],
+    [
+     645,
+     "Lil' Louis & The World",
+     "Club Lonely"
+    ],
+    [
+     685,
+     "Chris Forten & Christofer Chavarria",
+     "Japan"
+    ],
+    [
+     765,
+     "Björk",
+     "Family"
+    ],
+    [
+     805,
+     "Björk",
+     "Family"
+    ],
+    [
+     845,
+     "Björk",
+     "Family"
+    ],
+    [
+     885,
+     "Björk",
+     "Family"
+    ],
+    [
+     965,
+     "Björk",
+     "Family"
+    ],
+    [
+     1005,
+     "Björk",
+     "Family"
+    ],
+    [
+     1045,
+     "Björk",
+     "Family"
+    ],
+    [
+     1085,
+     "Björk",
+     "Family"
+    ],
+    [
+     1125,
+     "Björk",
+     "Family"
+    ],
+    [
+     1165,
+     "Björk",
+     "Family"
+    ],
+    [
+     1605,
+     "Josef Lupo",
+     "Lumiere (Josef Lupo's \"Always 12\" Mix)"
+    ],
+    [
+     1645,
+     "Stephan Crown & EiZer G",
+     "Bouncing"
+    ],
+    [
+     1725,
+     "Sukár Petro",
+     "A Legjobb Szülinapi Dal"
+    ],
+    [
+     1805,
+     "HMWL & Constantin Nasiri",
+     "Children (feat. Miltiades Pistof)"
+    ],
+    [
+     1845,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     1885,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     1925,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     1965,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     2005,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     2045,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     2085,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2125,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     2165,
+     "Fran Garay & Desert Dope",
+     "Orange Zuko (Dub Mix)"
+    ],
+    [
+     2205,
+     "Eugenio Sanchez Moreno",
+     "Goodbye"
+    ],
+    [
+     2245,
+     "David Broaders",
+     "Deliverance (Máximo Lasso Remix)"
+    ],
+    [
+     2285,
+     "Eugenio Sanchez Moreno",
+     "Goodbye"
+    ],
+    [
+     2325,
+     "Eugenio Sanchez Moreno",
+     "Goodbye"
+    ],
+    [
+     2365,
+     "Dimas Mixon",
+     "Cosmos To Rave"
+    ],
+    [
+     2405,
+     "Eugenio Sanchez Moreno",
+     "Goodbye"
+    ],
+    [
+     2445,
+     "Eugenio Sanchez Moreno",
+     "Goodbye"
+    ],
+    [
+     2485,
+     "Eugenio Sanchez Moreno",
+     "Goodbye"
+    ],
+    [
+     2525,
+     "Dimas Mixon",
+     "Cosmos To Rave"
+    ],
+    [
+     2645,
+     "Shamans",
+     "Transport"
+    ],
+    [
+     2725,
+     "Patrick Cowley",
+     "Goin' Home"
+    ],
+    [
+     2765,
+     "Channel Twelve",
+     "The Whale"
+    ],
+    [
+     2805,
+     "Tensile North",
+     "Desert Night"
+    ],
+    [
+     2925,
+     "colorsx",
+     "my love"
+    ],
+    [
+     2965,
+     "D.General & Artwork Sounds",
+     "Say Yeah"
+    ],
+    [
+     3005,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     3045,
+     "Leo Bellaera",
+     "Distorted Feelings"
+    ],
+    [
+     3085,
+     "Leo Bellaera",
+     "Distorted Feelings"
+    ],
+    [
+     3125,
+     "MEDUZA, Becky Hill & Goodboys",
+     "Lose Control"
+    ],
+    [
+     3165,
+     "Agustin Chandia",
+     "Returns 90S"
+    ],
+    [
+     3485,
+     "Gustavo Cerati",
+     "Vívo (Remix)"
+    ],
+    [
+     3525,
+     "Gustavo Cerati",
+     "Vívo"
+    ],
+    [
+     3565,
+     "Gustavo Cerati",
+     "Vívo (Remix)"
+    ],
+    [
+     3605,
+     "Gustavo Cerati",
+     "Vívo"
+    ],
+    [
+     3645,
+     "Gustavo Cerati",
+     "Vívo (Remix)"
+    ],
+    [
+     3685,
+     "Gustavo Cerati",
+     "Vívo"
+    ],
+    [
+     3725,
+     "Gustavo Cerati",
+     "Vívo"
+    ],
+    [
+     3765,
+     "Gustavo Cerati",
+     "Vívo (Remix)"
+    ],
+    [
+     3805,
+     "Eugenio Sanchez Moreno",
+     "Forever Loved"
+    ],
+    [
+     3845,
+     "Eugenio Sanchez Moreno",
+     "Forever Loved"
+    ],
+    [
+     3885,
+     "Eugenio Sanchez Moreno",
+     "Forever Loved"
+    ],
+    [
+     3925,
+     "Eugenio Sanchez Moreno",
+     "Forever Loved"
+    ],
+    [
+     3965,
+     "Eugenio Sanchez Moreno",
+     "Forever Loved"
+    ],
+    [
+     4005,
+     "Eugenio Sanchez Moreno",
+     "Forever Loved"
+    ],
+    [
+     4045,
+     "Eugenio Sanchez Moreno",
+     "Forever Loved"
+    ],
+    [
+     4125,
+     "Cubicolor",
+     "No Dancers (Adam Port Remix)"
+    ],
+    [
+     4165,
+     "Cubicolor",
+     "No Dancers (Adam Port Remix)"
+    ],
+    [
+     4205,
+     "Cubicolor",
+     "No Dancers (Adam Port Remix)"
+    ],
+    [
+     4245,
+     "King A.K.A. Sampleking",
+     "Si Ai (Extended Mix)"
+    ],
+    [
+     4285,
+     "Cubicolor",
+     "No Dancers (Adam Port Remix)"
+    ],
+    [
+     4325,
+     "Serge Devant",
+     "Addicted (feat. Hadley)"
+    ],
+    [
+     4365,
+     "Artic White, D'nox & Kamilo Sanclemente",
+     "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+    ],
+    [
+     4405,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4445,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4485,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4525,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4565,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     4605,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4645,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4685,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4725,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4765,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4805,
+     "Dosem & Prok & Fitch",
+     "Doors"
+    ],
+    [
+     4845,
+     "Emotional Tourist",
+     "Umbre la RÄsÄrit"
+    ],
+    [
+     4965,
+     "Björk",
+     "All Is Full of Love (Video Edit)"
+    ],
+    [
+     5005,
+     "Björk",
+     "All Is Full of Love (Video Edit)"
+    ],
+    [
+     5045,
+     "Björk",
+     "All Is Full of Love (Video Edit)"
+    ],
+    [
+     5085,
+     "Björk",
+     "All Is Full of Love (Video Edit)"
+    ],
+    [
+     5125,
+     "Björk",
+     "All Is Full of Love (Video Edit)"
+    ],
+    [
+     5165,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     5205,
+     "Novak",
+     "Frenchy"
+    ],
+    [
+     5245,
+     "Alan Schultz",
+     "Don't Feel Like My Generation"
+    ],
+    [
+     5285,
+     "Muzik By Oz",
+     "Rave On"
+    ],
+    [
+     5325,
+     "Alan Schultz",
+     "Don't Feel Like My Generation"
+    ],
+    [
+     5365,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     5405,
+     "Alan Schultz",
+     "Don't Feel Like My Generation"
+    ],
+    [
+     5445,
+     "Лёша Свик",
+     "Дым (Lavrushkin & Eddie G Remix)"
+    ],
+    [
+     5485,
+     "PAX & Rui Da Silva",
+     "Touch Me (Pax & Rui Da Silva Extended Version)"
+    ],
+    [
+     5525,
+     "Paquito Salazar",
+     "Malfunction"
+    ],
+    [
+     5565,
+     "John Styler",
+     "Adm"
+    ],
+    [
+     5605,
+     "DJ Vini",
+     "Innerbloom - Afro House (Extended Mix)"
+    ],
+    [
+     5685,
+     "Ron Carroll",
+     "Get with Him (Ron Carroll's Spirit Filled Mix)"
+    ],
+    [
+     5725,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     5765,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     5845,
+     "DJ LAWY",
+     "LOVE IT (VIBE)"
+    ],
+    [
+     5885,
+     "Ron Carroll",
+     "Get with Him (Ron Carroll's Spirit Filled Mix)"
+    ],
+    [
+     5925,
+     "Max Styler & Kyle Walker",
+     "Give It Up"
+    ],
+    [
+     6205,
+     "SoundBlaze",
+     "Low Gravity Field"
+    ],
+    [
+     6245,
+     "Bad Intentions",
+     "Monster (Radio Edit)"
+    ],
+    [
+     6285,
+     "Mateo Balsa",
+     "Old Call"
+    ],
+    [
+     6325,
+     "Mateo Balsa",
+     "Old Call"
+    ],
+    [
+     6365,
+     "Mateo Balsa",
+     "Old Call"
+    ],
+    [
+     6405,
+     "Mateo Balsa",
+     "Old Call"
+    ],
+    [
+     6445,
+     "Mateo Balsa",
+     "Old Call"
+    ],
+    [
+     6485,
+     "Laurent Garnier",
+     "Multiple Tributes (to multiple people, for multiple reasons)"
+    ],
+    [
+     6525,
+     "Laurent Garnier",
+     "Multiple Tributes (to multiple people, for multiple reasons)"
+    ],
+    [
+     6565,
+     "Laurent Garnier",
+     "Multiple Tributes (to multiple people, for multiple reasons)"
+    ],
+    [
+     6605,
+     "Laurent Garnier",
+     "Multiple Tributes (to multiple people, for multiple reasons)"
+    ],
+    [
+     6645,
+     "Laurent Garnier",
+     "Multiple Tributes (to multiple people, for multiple reasons)"
+    ],
+    [
+     6685,
+     "Laurent Garnier",
+     "Multiple Tributes (to multiple people, for multiple reasons)"
+    ],
+    [
+     6725,
+     "Laurent Garnier",
+     "Multiple Tributes (to multiple people, for multiple reasons)"
+    ],
+    [
+     6765,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     6805,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     6845,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     6885,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     6925,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     6965,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     7005,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     7045,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     7085,
+     "Nicolas Benedetti & VegaZ SL",
+     "Timeless (Licha Ignacio Remix)"
+    ],
+    [
+     7125,
+     "Eugenio Sanchez Moreno",
+     "In My Land"
+    ],
+    [
+     7165,
+     "Eugenio Sanchez Moreno",
+     "In My Land"
+    ],
+    [
+     7205,
+     "Erre",
+     "Always the Same Eyes (Andres Luque Remix)"
+    ],
+    [
+     7245,
+     "Gozart",
+     "Subway Commute"
+    ],
+    [
+     7285,
+     "Mono Elegante",
+     "Nexus"
+    ],
+    [
+     7325,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     7365,
+     "Eugenio Sanchez Moreno",
+     "In My Land"
+    ],
+    [
+     7405,
+     "Eugenio Sanchez Moreno",
+     "In My Land"
+    ],
+    [
+     7445,
+     "Eugenio Sanchez Moreno",
+     "In My Land"
+    ],
+    [
+     7485,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     7525,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     7565,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7605,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7645,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7685,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7725,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7765,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7805,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7845,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7885,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7925,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     7965,
+     "Guy J",
+     "Pathos"
+    ],
+    [
+     8045,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8085,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8125,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8165,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8205,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8245,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8285,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8325,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8365,
+     "Phon.o",
+     "Whi5tleblower"
+    ],
+    [
+     8405,
+     "Tal Fussman",
+     "Freedom Defines House"
+    ],
+    [
+     8445,
+     "Tal Fussman",
+     "Freedom Defines House"
+    ],
+    [
+     8485,
+     "Tal Fussman",
+     "Freedom Defines House"
+    ],
+    [
+     8525,
+     "Tal Fussman",
+     "Freedom Defines House"
+    ],
+    [
+     8565,
+     "Tal Fussman",
+     "Freedom Defines House"
+    ],
+    [
+     8605,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8645,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8685,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8725,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8765,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8805,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8845,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8885,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8925,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     8965,
+     "Hernán Cattáneo & Mercurio",
+     "San Francisco"
+    ],
+    [
+     9005,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9045,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9085,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9125,
+     "Samim",
+     "Heater (Tube & Berger Remix)"
+    ],
+    [
+     9165,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9205,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     9245,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9285,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9325,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9365,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9405,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9445,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9485,
+     "Guy J & Henry Saiz",
+     "Meridian (Pryda Remix)"
+    ],
+    [
+     9565,
+     "Faded Armor",
+     "Change of Scenery"
+    ],
+    [
+     9605,
+     "Faded Armor",
+     "Change of Scenery"
+    ],
+    [
+     9645,
+     "GEØVHÄN",
+     "Italo Dreams"
+    ],
+    [
+     9685,
+     "Minas Connect, Sylvius Forest, Cafe De Anatolia, Arthur Davidson & Mixon Spencer",
+     "Plastik Blues (feat. Soukma) [Arthur Davidson & Mixon Spencer Remix]"
+    ],
+    [
+     9725,
+     "OCULA",
+     "Awakening"
+    ],
+    [
+     9925,
+     "Faded Armor",
+     "Change of Scenery"
+    ],
+    [
+     9965,
+     "Taglo",
+     "Tribute"
+    ],
+    [
+     10045,
+     "Faded Armor",
+     "Change of Scenery"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 131.9
+}
