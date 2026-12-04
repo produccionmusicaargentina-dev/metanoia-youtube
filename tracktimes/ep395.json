@@ -1,0 +1,774 @@
+{
+ "ep": 395,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Belu Alma b2b Andy Newland",
+   "start": 0,
+   "times": [
+    0,
+    145,
+    545,
+    865,
+    1265,
+    1425,
+    1825,
+    2105,
+    2465,
+    2705,
+    3185,
+    3465,
+    3705,
+    4105,
+    4385,
+    4785,
+    5125,
+    5465,
+    5805,
+    6145,
+    6505,
+    6852
+   ],
+   "ok": 18,
+   "n": 22
+  }
+ ],
+ "escuchado": [
+  [
+   5,
+   "Big Al & Alessio Serra",
+   "You're a Miracle"
+  ],
+  [
+   45,
+   "Big Al & Alessio Serra",
+   "You're a Miracle"
+  ],
+  [
+   85,
+   "Big Al & Alessio Serra",
+   "You're a Miracle"
+  ],
+  [
+   125,
+   "Big Al & Alessio Serra",
+   "You're a Miracle"
+  ],
+  [
+   165,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   245,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   285,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   325,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   365,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   405,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   445,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   485,
+   "resilient & Maktub In The Clouds",
+   "Moravian (Maktub In The Clouds Remix)"
+  ],
+  [
+   525,
+   "Pawsitive Soul",
+   "Oscar_mbo_x_jazzworx_vuka_pawsitive rare touch(bootleg)"
+  ],
+  [
+   565,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   605,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   645,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   685,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   725,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   765,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   805,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   845,
+   "Missfeat",
+   "The World Before (Niko Garcia Remix)"
+  ],
+  [
+   885,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   925,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   965,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   1005,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   1045,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   1085,
+   "Kelvin Momo",
+   "Moonlight"
+  ],
+  [
+   1125,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   1165,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   1205,
+   "Eli Nissan",
+   "God Between Us"
+  ],
+  [
+   1245,
+   "Khumbu_Keyz",
+   "Mantra"
+  ],
+  [
+   1285,
+   "Jorge Font & M-Sol DEEP",
+   "Believe"
+  ],
+  [
+   1325,
+   "Jorge Font & M-Sol DEEP",
+   "Believe"
+  ],
+  [
+   1365,
+   "Jorge Font & M-Sol DEEP",
+   "Believe"
+  ],
+  [
+   1405,
+   "Jorge Font & M-Sol DEEP",
+   "Believe"
+  ],
+  [
+   1445,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1485,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1525,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1565,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1605,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1645,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1685,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1725,
+   "Darles Flow & M-Sol DEEP",
+   "Gravity Waves"
+  ],
+  [
+   1845,
+   "Hernán Cattáneo & Soundexile",
+   "Eris (Future Mix)"
+  ],
+  [
+   1925,
+   "Presence",
+   "Better Day (Bookworm Dub Mix)"
+  ],
+  [
+   2005,
+   "Hernán Cattáneo & Soundexile",
+   "Eris (Future Mix)"
+  ],
+  [
+   2045,
+   "Hernán Cattáneo & Soundexile",
+   "Eris (Future Mix)"
+  ],
+  [
+   2085,
+   "Dance Monkey & Universatility Group",
+   "playing for time"
+  ],
+  [
+   2125,
+   "Jamie Stevens & M.O.S.",
+   "Tell You Later (feat. Wilma (AU)) [M.O.S. Remix]"
+  ],
+  [
+   2165,
+   "MK",
+   "Always (feat. Alana) [Route 94 Remix]"
+  ],
+  [
+   2205,
+   "Raw",
+   "Unbe (Erick 'More' Mix)"
+  ],
+  [
+   2245,
+   "Jamie Stevens & M.O.S.",
+   "Tell You Later (feat. Wilma (AU)) [M.O.S. Remix]"
+  ],
+  [
+   2285,
+   "Jamie Stevens & M.O.S.",
+   "Tell You Later (feat. Wilma (AU)) [M.O.S. Remix]"
+  ],
+  [
+   2325,
+   "Solee",
+   "Shanti"
+  ],
+  [
+   2365,
+   "Dantiez Saunderson",
+   "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+  ],
+  [
+   2405,
+   "Jero Nougues",
+   "Get Over It"
+  ],
+  [
+   2445,
+   "Candy Knievel",
+   "Spiritual"
+  ],
+  [
+   2485,
+   "Juan Deminicis",
+   "Attention"
+  ],
+  [
+   2525,
+   "Kudbeu & Kana",
+   "One By One"
+  ],
+  [
+   2565,
+   "Juan Deminicis",
+   "Attention"
+  ],
+  [
+   2605,
+   "Juan Deminicis",
+   "Attention"
+  ],
+  [
+   2645,
+   "Juan Deminicis",
+   "Attention"
+  ],
+  [
+   2685,
+   "Juan Deminicis",
+   "Attention"
+  ],
+  [
+   2725,
+   "Doriaan",
+   "Hairpin"
+  ],
+  [
+   2765,
+   "Dawn Deep",
+   "BAIANA (DAWN DEEP REVISION)"
+  ],
+  [
+   2805,
+   "Presence",
+   "Better Day (Bookworm Dub Mix)"
+  ],
+  [
+   2845,
+   "Doriaan",
+   "Hairpin"
+  ],
+  [
+   2885,
+   "Doriaan",
+   "Hairpin"
+  ],
+  [
+   2925,
+   "Presence",
+   "Better Day (Bookworm Dub Mix)"
+  ],
+  [
+   2965,
+   "Doriaan",
+   "Hairpin"
+  ],
+  [
+   3005,
+   "Doriaan",
+   "Hairpin"
+  ],
+  [
+   3045,
+   "Doriaan",
+   "Hairpin"
+  ],
+  [
+   3085,
+   "Doriaan",
+   "Hairpin"
+  ],
+  [
+   3205,
+   "Gorge",
+   "Osane"
+  ],
+  [
+   3245,
+   "Gorge",
+   "Osane"
+  ],
+  [
+   3285,
+   "Gorge",
+   "Osane"
+  ],
+  [
+   3325,
+   "Gorge",
+   "Osane"
+  ],
+  [
+   3365,
+   "Gorge",
+   "Osane"
+  ],
+  [
+   3405,
+   "Gorge",
+   "Osane"
+  ],
+  [
+   3445,
+   "Jon szach presents liquid pulse",
+   "Gravity sleep"
+  ],
+  [
+   3485,
+   "Ellroy",
+   "Zanzibar"
+  ],
+  [
+   3525,
+   "Ellroy",
+   "Zanzibar"
+  ],
+  [
+   3565,
+   "Ellroy",
+   "Zanzibar"
+  ],
+  [
+   3605,
+   "Ellroy",
+   "Zanzibar"
+  ],
+  [
+   3645,
+   "Ellroy",
+   "Zanzibar"
+  ],
+  [
+   3685,
+   "Ellroy",
+   "Zanzibar"
+  ],
+  [
+   3725,
+   "Soul Relay",
+   "High Noon"
+  ],
+  [
+   3765,
+   "Ezel",
+   "You Got Worked (feat. Mateo Senolia) [Casamena Stripped Remix]"
+  ],
+  [
+   3805,
+   "Kudbeu",
+   "Lost Chant"
+  ],
+  [
+   3845,
+   "Rhythm&Soul",
+   "1998"
+  ],
+  [
+   3885,
+   "Rhythm&Soul",
+   "1998"
+  ],
+  [
+   3925,
+   "Soul Relay",
+   "High Noon"
+  ],
+  [
+   3965,
+   "Soul Relay",
+   "High Noon"
+  ],
+  [
+   4005,
+   "Soul Relay",
+   "High Noon"
+  ],
+  [
+   4045,
+   "THKGI",
+   "Congratulations"
+  ],
+  [
+   4125,
+   "Klyde",
+   "Blush in the Breeze"
+  ],
+  [
+   4245,
+   "Klyde",
+   "Blush in the Breeze"
+  ],
+  [
+   4325,
+   "Klyde",
+   "Blush in the Breeze"
+  ],
+  [
+   4365,
+   "Klyde",
+   "Blush in the Breeze"
+  ],
+  [
+   4405,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4445,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4485,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4525,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4565,
+   "SoullShvker, Solo Thato & Classified Junior",
+   "Dance Pluck"
+  ],
+  [
+   4605,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4645,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4685,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4725,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4765,
+   "Nikola Jovanovic",
+   "Absentia"
+  ],
+  [
+   4805,
+   "Gai Barone, Tiefstone & Callecat",
+   "Boundaries (Callecat Remix)"
+  ],
+  [
+   4845,
+   "Gai Barone, Tiefstone & Callecat",
+   "Boundaries (Callecat Remix)"
+  ],
+  [
+   4885,
+   "Gai Barone, Tiefstone & Callecat",
+   "Boundaries (Callecat Remix)"
+  ],
+  [
+   4925,
+   "Gai Barone, Tiefstone & Callecat",
+   "Boundaries (Callecat Remix)"
+  ],
+  [
+   4965,
+   "Funky Qla, Zeh McGeba & Zee Nxumalo",
+   "Mamezala"
+  ],
+  [
+   5005,
+   "Gai Barone, Tiefstone & Callecat",
+   "Boundaries (Callecat Remix)"
+  ],
+  [
+   5045,
+   "Hatthakon Thaothong",
+   "Starlight Arcade: Dreamwave Journey"
+  ],
+  [
+   5085,
+   "Gai Barone, Tiefstone & Callecat",
+   "Boundaries (Callecat Remix)"
+  ],
+  [
+   5125,
+   "Gai Barone, Tiefstone & Callecat",
+   "Boundaries (Callecat Intro Breaks Remix)"
+  ],
+  [
+   5205,
+   "Chichester Genz",
+   "Fable"
+  ],
+  [
+   5325,
+   "Magnetic Zero",
+   "Pulse of the City"
+  ],
+  [
+   5445,
+   "Sidekick",
+   "Deep Fear (Glauko & Neil Amarey Afro Extended Remix)"
+  ],
+  [
+   5485,
+   "Pando G",
+   "Glory To The Machine (Pando 93 Mix)"
+  ],
+  [
+   5845,
+   "Levon",
+   "Dat House"
+  ],
+  [
+   5885,
+   "Levon",
+   "Dat House"
+  ],
+  [
+   5925,
+   "Levon",
+   "Dat House"
+  ],
+  [
+   5965,
+   "Levon",
+   "Dat House"
+  ],
+  [
+   6005,
+   "Sexroom",
+   "Timmy Turner (Bass Boosted)"
+  ],
+  [
+   6045,
+   "H&R Project",
+   "House Riddm"
+  ],
+  [
+   6165,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6245,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6285,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6325,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6365,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6405,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6445,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6485,
+   "Solomun",
+   "Never Sleep Again (Keinemusik Remix)"
+  ],
+  [
+   6525,
+   "Frezz & Greg Tomaz",
+   "Phantom Beat (Greg Tomaz Remix)"
+  ],
+  [
+   6565,
+   "Frezz & Greg Tomaz",
+   "Phantom Beat (Greg Tomaz Remix)"
+  ],
+  [
+   6605,
+   "Frezz & Greg Tomaz",
+   "Phantom Beat (Greg Tomaz Remix)"
+  ],
+  [
+   6645,
+   "Frezz & Greg Tomaz",
+   "Phantom Beat (Greg Tomaz Remix)"
+  ],
+  [
+   6685,
+   "Frezz & Greg Tomaz",
+   "Phantom Beat (Greg Tomaz Remix)"
+  ],
+  [
+   6725,
+   "Frezz & Greg Tomaz",
+   "Phantom Beat (Greg Tomaz Remix)"
+  ],
+  [
+   6765,
+   "Frezz & Greg Tomaz",
+   "Phantom Beat (Greg Tomaz Remix)"
+  ],
+  [
+   6965,
+   "Omur Aykan",
+   "Silence"
+  ],
+  [
+   7045,
+   "Logjiask",
+   "Starlight Voltage"
+  ],
+  [
+   7125,
+   "Arcane Diva",
+   "Cooling Obsidian"
+  ],
+  [
+   7165,
+   "Yusnaby",
+   "Despierto en Ti"
+  ]
+ ],
+ "minutos_proceso": 86.0
+}

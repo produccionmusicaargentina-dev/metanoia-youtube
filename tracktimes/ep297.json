@@ -1,0 +1,447 @@
+{
+ "ep": 297,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Alain M",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    745,
+    1065,
+    1425,
+    1745,
+    2205,
+    2665,
+    2985,
+    3265
+   ],
+   "ok": 9,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     45,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     85,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     125,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     165,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     205,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     245,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     285,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     325,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     365,
+     "Facundo Nadra",
+     "Última Esperanza"
+    ],
+    [
+     405,
+     "Dzo 729",
+     "Ba Xolele (feat. Guyu Pane & Young Stunna) [729 Street Vocal]"
+    ],
+    [
+     485,
+     "Facundo Nadra",
+     "Todos a Sus Puestos"
+    ],
+    [
+     525,
+     "Facundo Nadra",
+     "Todos a Sus Puestos"
+    ],
+    [
+     565,
+     "Facundo Nadra",
+     "Todos a Sus Puestos"
+    ],
+    [
+     605,
+     "Facundo Nadra",
+     "Todos a Sus Puestos"
+    ],
+    [
+     645,
+     "Nicolas Rada",
+     "Arlanda"
+    ],
+    [
+     725,
+     "Imida Pres. Ice Clouds",
+     "A Bit Slower"
+    ],
+    [
+     765,
+     "Facundo Nadra",
+     "El Nombre De La Luz"
+    ],
+    [
+     805,
+     "Facundo Nadra",
+     "El Nombre De La Luz"
+    ],
+    [
+     845,
+     "Facundo Nadra",
+     "El Nombre De La Luz"
+    ],
+    [
+     885,
+     "Facundo Nadra",
+     "El Nombre De La Luz"
+    ],
+    [
+     925,
+     "Facundo Nadra",
+     "El Nombre De La Luz"
+    ],
+    [
+     965,
+     "Facundo Nadra",
+     "El Nombre De La Luz"
+    ],
+    [
+     1005,
+     "Giorgio Moroder",
+     "I Wanna Rock You (DJ Linus Remix)"
+    ],
+    [
+     1045,
+     "Facundo Nadra",
+     "El Nombre De La Luz"
+    ],
+    [
+     1085,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1125,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1165,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1205,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1245,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1285,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1325,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1365,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1405,
+     "Executive Producer & Augustine Wrong",
+     "Maquette (Pole Folder Remix)"
+    ],
+    [
+     1445,
+     "Jean Caillou",
+     "Eclipse"
+    ],
+    [
+     1485,
+     "Jean Caillou",
+     "Eclipse"
+    ],
+    [
+     1525,
+     "Jean Caillou",
+     "Eclipse"
+    ],
+    [
+     1565,
+     "DJ Maphorisa & Xduppy",
+     "Love You 4eva (feat. PHILA DLOZI, MaWhoo & Thatohatsi)"
+    ],
+    [
+     1605,
+     "Jean Caillou",
+     "Eclipse"
+    ],
+    [
+     1645,
+     "Jean Caillou",
+     "Eclipse"
+    ],
+    [
+     1685,
+     "Jean Caillou",
+     "Eclipse"
+    ],
+    [
+     1725,
+     "Jean Caillou",
+     "Eclipse"
+    ],
+    [
+     1765,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     1805,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     1845,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     1885,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     1925,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     1965,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     2005,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     2045,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     2085,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     2125,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     2165,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     2205,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     2245,
+     "J-Boy Records",
+     "303_Keys_-_Project_23_official_music"
+    ],
+    [
+     2325,
+     "Rosie Gaines",
+     "Closer Than Close (Mentor Remake)"
+    ],
+    [
+     2405,
+     "Marcus Firby",
+     "Summer Days"
+    ],
+    [
+     2445,
+     "Darque & Da Capo",
+     "Yauna (feat. Idd Aziz)"
+    ],
+    [
+     2525,
+     "GonSu",
+     "Beni Al (Ta Ki Seni Görene Kadar) [Extended Mix]"
+    ],
+    [
+     2605,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     2645,
+     "Shouse",
+     "Love Tonight"
+    ],
+    [
+     2685,
+     "Mattias Herrera & Francisco Basso",
+     "Echoes of My Land"
+    ],
+    [
+     2725,
+     "Mattias Herrera & Francisco Basso",
+     "Echoes of My Land"
+    ],
+    [
+     2765,
+     "Mattias Herrera & Francisco Basso",
+     "Echoes of My Land"
+    ],
+    [
+     2805,
+     "Mattias Herrera & Francisco Basso",
+     "Echoes of My Land"
+    ],
+    [
+     2845,
+     "Droid-10, DeeNostalgic & MNSSOUNDS",
+     "Think Twice (Idyllic Android Mix)"
+    ],
+    [
+     2885,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     2925,
+     "Dosem",
+     "All Locations (Edit)"
+    ],
+    [
+     2965,
+     "Candy Knievel",
+     "Spiritual"
+    ],
+    [
+     3005,
+     "Fabreeka",
+     "Logan"
+    ],
+    [
+     3045,
+     "Mick Man & Nvcho",
+     "Amandla Wam"
+    ],
+    [
+     3085,
+     "Chili House",
+     "Seaside Rhythms"
+    ],
+    [
+     3125,
+     "Fabreeka",
+     "Logan"
+    ],
+    [
+     3165,
+     "Fabreeka",
+     "Logan"
+    ],
+    [
+     3205,
+     "Fabreeka",
+     "Logan"
+    ],
+    [
+     3245,
+     "Wish & Fonda Rae",
+     "Touch Me (All Night Long)"
+    ],
+    [
+     3285,
+     "Nicolas Soria",
+     "Asteroid (Viktop Remix)"
+    ],
+    [
+     3325,
+     "Da Vynalist",
+     "Made by Africa"
+    ],
+    [
+     3365,
+     "Nicolas Soria",
+     "Asteroid (Viktop Remix)"
+    ],
+    [
+     3405,
+     "Nicolas Soria",
+     "Asteroid (Viktop Remix)"
+    ],
+    [
+     3445,
+     "Kudbeu & Kana",
+     "Bubblin'"
+    ],
+    [
+     3485,
+     "Oscar & Deep",
+     "After Love"
+    ],
+    [
+     3525,
+     "Nicolas Soria",
+     "Asteroid (Viktop Remix)"
+    ],
+    [
+     3565,
+     "Four Zero",
+     "The Visitor"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 41.1
+}
