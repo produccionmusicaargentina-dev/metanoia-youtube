@@ -1,0 +1,610 @@
+{
+ "ep": 296,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Erick Scobar",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    665,
+    1145,
+    1665,
+    1865,
+    2265,
+    2625,
+    3025,
+    3345,
+    3785,
+    4185,
+    4465
+   ],
+   "ok": 12,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     45,
+     "oskar med k & Haley Joelle",
+     "i think i'm addicted"
+    ],
+    [
+     85,
+     "T_erry",
+     "Montana"
+    ],
+    [
+     125,
+     "The Jargons & ZuluMafia",
+     "Sinday"
+    ],
+    [
+     165,
+     "Solo Thato & Artwork Sounds",
+     "Grace (Holding on)"
+    ],
+    [
+     205,
+     "Clara Hill Meets Atjazz, Clara Hill, Atjazz & Aquatone",
+     "Nowhere (I Can Go) [Aquatone Dub]"
+    ],
+    [
+     245,
+     "Pando G",
+     "Glory To The Machine (Pando 93 Mix)"
+    ],
+    [
+     365,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     405,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     445,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     485,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     525,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     565,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     605,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     645,
+     "Nikko Mavridis",
+     "Nebraska (Marchesan Remix)"
+    ],
+    [
+     685,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     725,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     765,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     805,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     845,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     885,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     925,
+     "Soa Mattrix",
+     "Why (feat. Sir Trill)"
+    ],
+    [
+     965,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     1005,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     1045,
+     "Benja Molina",
+     "Mauna Loa"
+    ],
+    [
+     1125,
+     "Dawn Deep",
+     "BAIANA (DAWN DEEP REVISION)"
+    ],
+    [
+     1165,
+     "MoodFreak & Campaner (BR)",
+     "Borderline"
+    ],
+    [
+     1205,
+     "MoodFreak & Campaner (BR)",
+     "Borderline"
+    ],
+    [
+     1245,
+     "MoodFreak & Campaner (BR)",
+     "Borderline"
+    ],
+    [
+     1285,
+     "Ezel",
+     "You Got Worked (feat. Mateo Senolia) [Casamena Stripped Remix]"
+    ],
+    [
+     1325,
+     "MoodFreak & Campaner (BR)",
+     "Borderline"
+    ],
+    [
+     1365,
+     "MoodFreak & Campaner (BR)",
+     "Borderline"
+    ],
+    [
+     1405,
+     "MoodFreak & Campaner (BR)",
+     "Borderline"
+    ],
+    [
+     1445,
+     "MoodFreak & Campaner (BR)",
+     "Borderline"
+    ],
+    [
+     1485,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     1525,
+     "D'vine Brothers, Mr Shane SA & Dj Bakk3",
+     "Kuzolunga"
+    ],
+    [
+     1565,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     1605,
+     "Blaze & Bicep",
+     "Lovelee Dae (Bicep Remix)"
+    ],
+    [
+     1645,
+     "Calvin Harris & Sam Smith",
+     "Promises (Sonny Fodera Disco Mix)"
+    ],
+    [
+     1685,
+     "Fran Garay",
+     "Thunder"
+    ],
+    [
+     1725,
+     "Fran Garay",
+     "Thunder"
+    ],
+    [
+     1765,
+     "Young Stunna & SLY",
+     "UMUHLE (feat. Mthunzi, Thatohatsi, Tracy & Kabza De Small)"
+    ],
+    [
+     1805,
+     "Fran Garay",
+     "Thunder"
+    ],
+    [
+     1845,
+     "Nick Holder",
+     "Summer Daze"
+    ],
+    [
+     1885,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     1925,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     1965,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     2005,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     2045,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     2085,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     2125,
+     "TuriaArt",
+     "Cheerful Acid"
+    ],
+    [
+     2165,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     2205,
+     "Agustin Delsoglio",
+     "Predator (Mixed)"
+    ],
+    [
+     2245,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     2285,
+     "Bondarev & Anton Borin (RU)",
+     "Samadhi (Roger Martinez Remix)"
+    ],
+    [
+     2365,
+     "Bondarev & Anton Borin (RU)",
+     "Samadhi (Roger Martinez Remix)"
+    ],
+    [
+     2405,
+     "Bondarev & Anton Borin (RU)",
+     "Samadhi (Roger Martinez Remix)"
+    ],
+    [
+     2445,
+     "Bondarev & Anton Borin (RU)",
+     "Samadhi (Roger Martinez Remix)"
+    ],
+    [
+     2485,
+     "Bondarev & Anton Borin (RU)",
+     "Samadhi (Roger Martinez Remix)"
+    ],
+    [
+     2525,
+     "Bondarev & Anton Borin (RU)",
+     "Samadhi (Roger Martinez Remix)"
+    ],
+    [
+     2565,
+     "Bondarev & Anton Borin (RU)",
+     "Samadhi (Roger Martinez Remix)"
+    ],
+    [
+     2605,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     2645,
+     "Redspace & Shell Robinson",
+     "Reflections"
+    ],
+    [
+     2685,
+     "Redspace & Shell Robinson",
+     "Reflections"
+    ],
+    [
+     2725,
+     "Redspace & Shell Robinson",
+     "Reflections"
+    ],
+    [
+     2765,
+     "Redspace & Shell Robinson",
+     "Reflections"
+    ],
+    [
+     2805,
+     "FM Attack",
+     "Memorex"
+    ],
+    [
+     2845,
+     "Redspace & Shell Robinson",
+     "Reflections"
+    ],
+    [
+     2885,
+     "Redspace & Shell Robinson",
+     "Reflections"
+    ],
+    [
+     3005,
+     "Ezel",
+     "You Got Worked (feat. Mateo Senolia) [Casamena Stripped Remix]"
+    ],
+    [
+     3045,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3085,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3125,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3165,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3205,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3245,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3285,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3325,
+     "Sabrina Rivas",
+     "Depth (Mixed)"
+    ],
+    [
+     3365,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3405,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3445,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3485,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3525,
+     "Dj Afonso de Vic",
+     "Shake It"
+    ],
+    [
+     3565,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3605,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3645,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3685,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3725,
+     "Juan Buitrago",
+     "Anja"
+    ],
+    [
+     3765,
+     "Lena Raine & Minecraft",
+     "otherside"
+    ],
+    [
+     3805,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     3845,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     3885,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     3925,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     3965,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     4005,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     4045,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     4085,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     4125,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     4165,
+     "Gux Jimenez & Alfonso Padilla",
+     "AI Evolution"
+    ],
+    [
+     4205,
+     "K Loveski & Sinan Arsan",
+     "IDdicted (TONACO & Matt Oliver Remix)"
+    ],
+    [
+     4245,
+     "K Loveski & Sinan Arsan",
+     "IDdicted (TONACO & Matt Oliver Remix)"
+    ],
+    [
+     4285,
+     "K Loveski & Sinan Arsan",
+     "IDdicted (TONACO & Matt Oliver Remix)"
+    ],
+    [
+     4325,
+     "K Loveski & Sinan Arsan",
+     "IDdicted (TONACO & Matt Oliver Remix)"
+    ],
+    [
+     4365,
+     "K Loveski & Sinan Arsan",
+     "IDdicted (TONACO & Matt Oliver Remix)"
+    ],
+    [
+     4405,
+     "K Loveski & Sinan Arsan",
+     "IDdicted (TONACO & Matt Oliver Remix)"
+    ],
+    [
+     4445,
+     "K Loveski & Sinan Arsan",
+     "IDdicted (TONACO & Matt Oliver Remix)"
+    ],
+    [
+     4485,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4525,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4565,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4605,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4645,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4685,
+     "Bandēs",
+     "Supernova"
+    ],
+    [
+     4725,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4765,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4805,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ],
+    [
+     4845,
+     "STEREO MUNK, Evegrem & Dublew",
+     "Parallel Worlds"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 59.8
+}

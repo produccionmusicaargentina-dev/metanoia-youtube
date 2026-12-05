@@ -1,0 +1,449 @@
+{
+ "ep": 295,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Lutzy",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    705,
+    1065,
+    1465,
+    1745,
+    1985,
+    2225,
+    2585,
+    2785,
+    3145,
+    3425
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     85,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     125,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     165,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     205,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     245,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     285,
+     "PQ Sophia Liu",
+     "I Got You A Gift"
+    ],
+    [
+     325,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     365,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     405,
+     "Moja xx & Faites leur des disques",
+     "Balade nocturne"
+    ],
+    [
+     445,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     485,
+     "Carlos A",
+     "Soma"
+    ],
+    [
+     525,
+     "Carlos A",
+     "Soma"
+    ],
+    [
+     565,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     605,
+     "Zobocopy",
+     "Grow Down"
+    ],
+    [
+     645,
+     "Carlos A",
+     "Soma"
+    ],
+    [
+     685,
+     "Max Averbach",
+     "Altered States"
+    ],
+    [
+     725,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     765,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     805,
+     "Mobb Deep & Nick Morgan",
+     "Shook Ones, Pt. III"
+    ],
+    [
+     845,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     885,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     925,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     965,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     1005,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     1045,
+     "Evegrem & Leandro Murua",
+     "Spectral Rhythm"
+    ],
+    [
+     1085,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1125,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1165,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1205,
+     "SparroX",
+     "I'm Not Crazy"
+    ],
+    [
+     1245,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1285,
+     "Eurythmics",
+     "Sweet Dreams (Are Made of This)"
+    ],
+    [
+     1325,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1365,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1405,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1445,
+     "Evegrem",
+     "Wild"
+    ],
+    [
+     1485,
+     "Boston 168",
+     "Le Voyage"
+    ],
+    [
+     1525,
+     "Boston 168",
+     "Le Voyage"
+    ],
+    [
+     1565,
+     "Boston 168",
+     "Le Voyage"
+    ],
+    [
+     1605,
+     "Boston 168",
+     "Le Voyage"
+    ],
+    [
+     1645,
+     "Boston 168",
+     "Le Voyage"
+    ],
+    [
+     1685,
+     "Boston 168",
+     "Le Voyage"
+    ],
+    [
+     1725,
+     "Boston 168",
+     "Le Voyage"
+    ],
+    [
+     1765,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre (Deorbiting Remix)"
+    ],
+    [
+     1805,
+     "Alex H.",
+     "Auf Wiedersehen"
+    ],
+    [
+     1845,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre (Deorbiting Remix)"
+    ],
+    [
+     1885,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre (Deorbiting Remix)"
+    ],
+    [
+     1925,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre"
+    ],
+    [
+     1965,
+     "JazzRak & Rafique",
+     "Believe in God"
+    ],
+    [
+     2005,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre"
+    ],
+    [
+     2045,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre"
+    ],
+    [
+     2085,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre"
+    ],
+    [
+     2125,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre"
+    ],
+    [
+     2165,
+     "Moja xx & Faites leur des disques",
+     "Laine de verre"
+    ],
+    [
+     2205,
+     "Babylene",
+     "My Man (Original Mix)"
+    ],
+    [
+     2245,
+     "Bajjo",
+     "Melody Pain"
+    ],
+    [
+     2285,
+     "Babylene",
+     "My Man (Original Mix)"
+    ],
+    [
+     2325,
+     "Bajjo",
+     "Melody Pain"
+    ],
+    [
+     2365,
+     "Bajjo",
+     "Melody Pain"
+    ],
+    [
+     2405,
+     "Bajjo",
+     "Melody Pain"
+    ],
+    [
+     2445,
+     "Bajjo",
+     "Melody Pain"
+    ],
+    [
+     2485,
+     "Jean Vayat, Saint Code & Two Are",
+     "Feelings (Two Are Radio Edit)"
+    ],
+    [
+     2525,
+     "Jukebox Heroes",
+     "Morning Light"
+    ],
+    [
+     2565,
+     "Delta Octagon",
+     "Sushi"
+    ],
+    [
+     2605,
+     "Herztöne",
+     "Only Now"
+    ],
+    [
+     2645,
+     "Jukebox Heroes",
+     "Morning Light"
+    ],
+    [
+     2685,
+     "Jukebox Heroes",
+     "Morning Light"
+    ],
+    [
+     2765,
+     "Lane 8",
+     "Loving You (feat. Lulu James) [Solee Remix]"
+    ],
+    [
+     2805,
+     "Rodri Beltran & A-97",
+     "Mystical Visions"
+    ],
+    [
+     2845,
+     "Alan Dixon",
+     "La Danza"
+    ],
+    [
+     2885,
+     "Rodri Beltran & A-97",
+     "Mystical Visions"
+    ],
+    [
+     2925,
+     "Rodri Beltran & A-97",
+     "Mystical Visions"
+    ],
+    [
+     2965,
+     "Dee Cee",
+     "It's True (feat. Koki Riba)"
+    ],
+    [
+     3165,
+     "VRuno & Vincent Marlice",
+     "Busy Body"
+    ],
+    [
+     3205,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3245,
+     "VRuno & Vincent Marlice",
+     "Busy Body"
+    ],
+    [
+     3285,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     3405,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     3445,
+     "Bajjo",
+     "Catharsis"
+    ],
+    [
+     3485,
+     "Bajjo",
+     "Catharsis"
+    ],
+    [
+     3525,
+     "Bajjo",
+     "Catharsis"
+    ],
+    [
+     3565,
+     "Interplanetary Criminal",
+     "Sideman"
+    ],
+    [
+     3605,
+     "Bajjo",
+     "Catharsis"
+    ],
+    [
+     3645,
+     "Bajjo",
+     "Catharsis"
+    ],
+    [
+     3685,
+     "Bajjo",
+     "Catharsis"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.0
+}
