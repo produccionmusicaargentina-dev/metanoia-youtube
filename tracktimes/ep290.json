@@ -1,0 +1,440 @@
+{
+ "ep": 290,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Rocio Laurenza",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    678,
+    972,
+    1265,
+    1585,
+    1865,
+    2025,
+    2265,
+    2545,
+    2825,
+    3145,
+    3385
+   ],
+   "ok": 10,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     45,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     85,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     125,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     165,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     205,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     245,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     285,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     325,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     365,
+     "Damien Almira",
+     "Miss Ride"
+    ],
+    [
+     405,
+     "Giuliano Rodrigues",
+     "Hypnosis"
+    ],
+    [
+     445,
+     "Giuliano Rodrigues",
+     "Hypnosis"
+    ],
+    [
+     485,
+     "Solimano",
+     "Learjet (Barem Remix)"
+    ],
+    [
+     525,
+     "ToShuk",
+     "Leaving Feelings (Alex Vidal Remix)"
+    ],
+    [
+     565,
+     "Giuliano Rodrigues",
+     "Hypnosis"
+    ],
+    [
+     605,
+     "Giuliano Rodrigues",
+     "Hypnosis"
+    ],
+    [
+     645,
+     "Giuliano Rodrigues",
+     "Hypnosis"
+    ],
+    [
+     965,
+     "Max Chapman & Georgie Marshall",
+     "Listen"
+    ],
+    [
+     1005,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     1045,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     1125,
+     "Marc Werner",
+     "Omar"
+    ],
+    [
+     1165,
+     "Sellens",
+     "Back Down (Off Key Remix)"
+    ],
+    [
+     1205,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     1245,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     1285,
+     "Jamie Fielding",
+     "Groupies Stomp"
+    ],
+    [
+     1325,
+     "Jamie Fielding",
+     "Groupies Stomp"
+    ],
+    [
+     1365,
+     "Xirali-3",
+     "Bad Guy (Remix)"
+    ],
+    [
+     1445,
+     "Jamie Fielding",
+     "Groupies Stomp"
+    ],
+    [
+     1485,
+     "Jamie Fielding",
+     "Groupies Stomp"
+    ],
+    [
+     1565,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     1605,
+     "Joe Vanditti & White Off",
+     "One Foot In"
+    ],
+    [
+     1645,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     1685,
+     "Joe Vanditti & White Off",
+     "One Foot In"
+    ],
+    [
+     1725,
+     "Joe Vanditti & White Off",
+     "One Foot In"
+    ],
+    [
+     1765,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     1805,
+     "KREAM & Millean.",
+     "What You've Done To Me (feat. Bemendé) [Extended Mix]"
+    ],
+    [
+     1845,
+     "Art Alfie",
+     "Hideouts"
+    ],
+    [
+     1885,
+     "Kink & Raredub",
+     "Time to Change (Marcel Dettmann Reconstruction)"
+    ],
+    [
+     1925,
+     "Kink & Raredub",
+     "Time to Change (Marcel Dettmann Reconstruction)"
+    ],
+    [
+     1965,
+     "Kink & Raredub",
+     "Time to Change (Marcel Dettmann Reconstruction)"
+    ],
+    [
+     2005,
+     "Kink & Raredub",
+     "Time to Change (Marcel Dettmann Reconstruction)"
+    ],
+    [
+     2045,
+     "Fabricio Mosoni",
+     "Lucila"
+    ],
+    [
+     2085,
+     "Fabricio Mosoni",
+     "Lucila"
+    ],
+    [
+     2125,
+     "Fabricio Mosoni",
+     "Lucila"
+    ],
+    [
+     2165,
+     "Fabricio Mosoni",
+     "Lucila"
+    ],
+    [
+     2205,
+     "Fabricio Mosoni",
+     "Lucila"
+    ],
+    [
+     2245,
+     "Fabricio Mosoni",
+     "Lucila"
+    ],
+    [
+     2285,
+     "VOLTAIRE",
+     "E.G"
+    ],
+    [
+     2325,
+     "VOLTAIRE",
+     "E.G"
+    ],
+    [
+     2365,
+     "VOLTAIRE",
+     "E.G"
+    ],
+    [
+     2405,
+     "VOLTAIRE",
+     "E.G"
+    ],
+    [
+     2445,
+     "VOLTAIRE",
+     "E.G"
+    ],
+    [
+     2485,
+     "VOLTAIRE",
+     "E.G"
+    ],
+    [
+     2525,
+     "VOLTAIRE",
+     "E.G"
+    ],
+    [
+     2565,
+     "Chris Fortier & Neil Kolo",
+     "All I Got (Chris Fortier 20yr Remix)"
+    ],
+    [
+     2605,
+     "AVISION",
+     "Big Shot (Paco Osuna Remix)"
+    ],
+    [
+     2645,
+     "Jansons & Senzala",
+     "JNZ"
+    ],
+    [
+     2685,
+     "Todd Terje",
+     "Inspector Norse"
+    ],
+    [
+     2725,
+     "Tv.Out",
+     "0303Am"
+    ],
+    [
+     2765,
+     "Nick Curly",
+     "Underground (Dennis Ferrer Remix) [Mixed]"
+    ],
+    [
+     2845,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     2885,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     2925,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     2965,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     3005,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     3045,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     3085,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     3125,
+     "Deepbass",
+     "Jura"
+    ],
+    [
+     3165,
+     "Minas",
+     "Roses and Thorns"
+    ],
+    [
+     3205,
+     "Minas",
+     "Roses and Thorns"
+    ],
+    [
+     3245,
+     "Minas",
+     "Roses and Thorns"
+    ],
+    [
+     3285,
+     "Minas",
+     "Roses and Thorns"
+    ],
+    [
+     3325,
+     "Minas",
+     "Roses and Thorns"
+    ],
+    [
+     3365,
+     "Minas",
+     "Roses and Thorns"
+    ],
+    [
+     3405,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ],
+    [
+     3445,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ],
+    [
+     3485,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ],
+    [
+     3525,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ],
+    [
+     3565,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ],
+    [
+     3605,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ],
+    [
+     3645,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ],
+    [
+     3685,
+     "Eelke Kleijn",
+     "Dopamine Theory"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.4
+}

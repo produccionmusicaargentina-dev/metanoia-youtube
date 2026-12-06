@@ -1,0 +1,511 @@
+{
+ "ep": 293,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    585,
+    865
+   ],
+   "ok": 4,
+   "n": 4,
+   "escuchado": [
+    [
+     5,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     45,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     85,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     125,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     165,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     205,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     245,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     285,
+     "Broken Hill & The Drake Brothers",
+     "Alterdisco"
+    ],
+    [
+     325,
+     "NOBE",
+     "Hey!"
+    ],
+    [
+     365,
+     "NOBE",
+     "Hey!"
+    ],
+    [
+     405,
+     "NOBE",
+     "Hey!"
+    ],
+    [
+     445,
+     "NOBE",
+     "Hey!"
+    ],
+    [
+     485,
+     "NOBE",
+     "Hey!"
+    ],
+    [
+     525,
+     "NOBE",
+     "Hey!"
+    ],
+    [
+     565,
+     "NOBE",
+     "Hey!"
+    ],
+    [
+     605,
+     "Javi Torres & Ruben Hernandez Trumpet",
+     "Nonstop"
+    ],
+    [
+     645,
+     "Tonino",
+     "Non Stop"
+    ],
+    [
+     685,
+     "Gezin",
+     "NonStop"
+    ],
+    [
+     725,
+     "Gezin",
+     "NonStop"
+    ],
+    [
+     765,
+     "Tonino",
+     "Non Stop"
+    ],
+    [
+     805,
+     "Gezin",
+     "NonStop"
+    ],
+    [
+     845,
+     "Gezin",
+     "NonStop"
+    ],
+    [
+     885,
+     "Innellea & Afnan Prince",
+     "Effort of Change"
+    ],
+    [
+     925,
+     "Innellea & Afnan Prince",
+     "Effort of Change"
+    ],
+    [
+     965,
+     "Innellea & Afnan Prince",
+     "Effort of Change"
+    ],
+    [
+     1005,
+     "Innellea & Afnan Prince",
+     "Effort of Change"
+    ],
+    [
+     1045,
+     "Innellea & Afnan Prince",
+     "Effort of Change"
+    ],
+    [
+     1085,
+     "Audio Junkies",
+     "Square Waves"
+    ],
+    [
+     1125,
+     "Pacho & Pepo",
+     "Sound Check One"
+    ],
+    [
+     1165,
+     "Audio Junkies",
+     "Square Waves"
+    ],
+    [
+     1205,
+     "Audio Junkies",
+     "Square Waves"
+    ],
+    [
+     1245,
+     "Audio Junkies",
+     "Square Waves"
+    ],
+    [
+     1285,
+     "Audio Junkies",
+     "Square Waves"
+    ],
+    [
+     1325,
+     "Audio Junkies",
+     "Square Waves"
+    ],
+    [
+     1365,
+     "TMPLE",
+     "Black Cat"
+    ],
+    [
+     1405,
+     "Sunbios & Nobe",
+     "L'affecta"
+    ],
+    [
+     1445,
+     "Fisher",
+     "Losing It"
+    ],
+    [
+     1485,
+     "Sunbios & Nobe",
+     "L'affecta"
+    ],
+    [
+     1525,
+     "Sunbios & Nobe",
+     "L'affecta"
+    ],
+    [
+     1565,
+     "Sunbios & Nobe",
+     "L'affecta"
+    ],
+    [
+     1605,
+     "Eli & Fur",
+     "Parfume (Dosem Remix - Edit)"
+    ],
+    [
+     1645,
+     "Sunbios & Nobe",
+     "L'affecta"
+    ],
+    [
+     1685,
+     "Teho & Romain Garcia",
+     "Day Off (Felix Raphael Remix)"
+    ],
+    [
+     1725,
+     "Teho & Romain Garcia",
+     "Day Off (Felix Raphael Remix)"
+    ],
+    [
+     1765,
+     "Teho & Romain Garcia",
+     "Day Off (Felix Raphael Remix)"
+    ],
+    [
+     1805,
+     "Teho & Romain Garcia",
+     "Day Off (Felix Raphael Remix)"
+    ],
+    [
+     1845,
+     "Anturage & Jon.K",
+     "Arsty"
+    ],
+    [
+     1885,
+     "Anturage & Jon.K",
+     "Arsty"
+    ],
+    [
+     1925,
+     "Anturage & Jon.K",
+     "Arsty"
+    ],
+    [
+     1965,
+     "Anturage & Jon.K",
+     "Arsty"
+    ],
+    [
+     2005,
+     "Anturage & Jon.K",
+     "Arsty"
+    ],
+    [
+     2045,
+     "Anturage & Jon.K",
+     "Arsty"
+    ],
+    [
+     2085,
+     "Anturage & Jon.K",
+     "Arsty"
+    ],
+    [
+     2125,
+     "Leandro Cisbani",
+     "Error 404"
+    ],
+    [
+     2165,
+     "Leandro Cisbani",
+     "Error 404"
+    ],
+    [
+     2205,
+     "Leandro Cisbani",
+     "Error 404"
+    ],
+    [
+     2245,
+     "Ed Brumwell",
+     "Calling You (Extended Mix)"
+    ],
+    [
+     2285,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2325,
+     "Mike Dunn",
+     "If I Can't Get Down"
+    ],
+    [
+     2365,
+     "Leandro Cisbani",
+     "Error 404"
+    ],
+    [
+     2405,
+     "Leandro Cisbani",
+     "Error 404"
+    ],
+    [
+     2445,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2485,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2525,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2565,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2605,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2645,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2685,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2725,
+     "Findike",
+     "Kanchipuram"
+    ],
+    [
+     2765,
+     "Marc DePulse",
+     "Capo (Mixed by Marc Depulse)"
+    ],
+    [
+     2805,
+     "Marc DePulse",
+     "Capo (Mixed by Marc Depulse)"
+    ],
+    [
+     2845,
+     "MGMT",
+     "Kids"
+    ],
+    [
+     2885,
+     "Marc DePulse",
+     "Capo (Mixed by Marc Depulse)"
+    ],
+    [
+     2925,
+     "Marc DePulse",
+     "Capo (Mixed by Marc Depulse)"
+    ],
+    [
+     2965,
+     "Marc DePulse",
+     "Capo (Mixed by Marc Depulse)"
+    ],
+    [
+     3005,
+     "Safaris",
+     "Sunrise (Extended Mix)"
+    ],
+    [
+     3045,
+     "Safaris",
+     "Sunrise (Extended Mix)"
+    ],
+    [
+     3085,
+     "Safaris",
+     "Sunrise (Extended Mix)"
+    ],
+    [
+     3125,
+     "Safaris",
+     "Sunrise (Extended Mix)"
+    ],
+    [
+     3165,
+     "Safaris",
+     "Sunrise (Extended Mix)"
+    ],
+    [
+     3205,
+     "Tackone",
+     "Overworld"
+    ],
+    [
+     3245,
+     "Weekend Heroes & Silvio Soul",
+     "Mind Soul"
+    ],
+    [
+     3285,
+     "Weekend Heroes & Silvio Soul",
+     "Mind Soul"
+    ],
+    [
+     3325,
+     "Weekend Heroes & Silvio Soul",
+     "Mind Soul"
+    ],
+    [
+     3365,
+     "Weekend Heroes & Silvio Soul",
+     "Mind Soul"
+    ],
+    [
+     3405,
+     "Weekend Heroes & Silvio Soul",
+     "Mind Soul"
+    ],
+    [
+     3445,
+     "Anturage, Alar & DENSH",
+     "Famosa"
+    ],
+    [
+     3485,
+     "Anturage, Alar & DENSH",
+     "Famosa"
+    ],
+    [
+     3525,
+     "Anturage, Alar & DENSH",
+     "Famosa"
+    ],
+    [
+     3565,
+     "Anturage, Alar & DENSH",
+     "Famosa"
+    ],
+    [
+     3605,
+     "Anturage, Alar & DENSH",
+     "Famosa"
+    ],
+    [
+     3645,
+     "Anturage, Alar & DENSH",
+     "Famosa"
+    ],
+    [
+     3685,
+     "Anturage, Alar & DENSH",
+     "Famosa"
+    ],
+    [
+     3725,
+     "MEDUZA, HAYLA, Kevin de Vries & SLVR",
+     "Another World (Kevin de Vries & SLVR Remix)"
+    ],
+    [
+     3765,
+     "MEDUZA, HAYLA, Kevin de Vries & SLVR",
+     "Another World (Kevin de Vries & SLVR Remix)"
+    ],
+    [
+     3805,
+     "MEDUZA, HAYLA, Kevin de Vries & SLVR",
+     "Another World (Kevin de Vries & SLVR Remix)"
+    ],
+    [
+     3845,
+     "MEDUZA, HAYLA, Kevin de Vries & SLVR",
+     "Another World (Kevin de Vries & SLVR Remix)"
+    ],
+    [
+     3885,
+     "MEDUZA, HAYLA, Kevin de Vries & SLVR",
+     "Another World (Kevin de Vries & SLVR Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.6
+}
