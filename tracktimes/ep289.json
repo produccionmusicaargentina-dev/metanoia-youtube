@@ -1,0 +1,451 @@
+{
+ "ep": 289,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    585,
+    785,
+    1105,
+    1305,
+    1505,
+    1785,
+    2105,
+    2185,
+    2585,
+    2865,
+    3145,
+    3425
+   ],
+   "ok": 14,
+   "n": 14,
+   "escuchado": [
+    [
+     85,
+     "human_aventura",
+     "Concorde"
+    ],
+    [
+     125,
+     "human_aventura",
+     "Concorde"
+    ],
+    [
+     165,
+     "human_aventura",
+     "Concorde"
+    ],
+    [
+     205,
+     "Connie",
+     "Funky Little Beat"
+    ],
+    [
+     245,
+     "Alexandro Korzh",
+     "Night Life"
+    ],
+    [
+     285,
+     "human_aventura",
+     "Concorde"
+    ],
+    [
+     325,
+     "Fabio Vanore",
+     "Voodoo Ray (feat. Abrão) [Cooper Saver Remix]"
+    ],
+    [
+     365,
+     "Spiller & Sophie Ellis-Bextor",
+     "Groovejet (If This Ain't Love) [Purple Disco Machine & Lorenz Rhode Remix]"
+    ],
+    [
+     405,
+     "Fabio Vanore",
+     "Voodoo Ray (feat. Abrão) [Cooper Saver Remix]"
+    ],
+    [
+     445,
+     "Fabio Vanore",
+     "Voodoo Ray (feat. Abrão) [Cooper Saver Remix]"
+    ],
+    [
+     565,
+     "Fabio Vanore",
+     "Voodoo Ray (feat. Abrão) [Cooper Saver Remix]"
+    ],
+    [
+     605,
+     "Mmyylo",
+     "The Curve"
+    ],
+    [
+     645,
+     "Mmyylo",
+     "The Curve"
+    ],
+    [
+     685,
+     "Mmyylo",
+     "The Curve"
+    ],
+    [
+     725,
+     "Mmyylo",
+     "The Curve"
+    ],
+    [
+     765,
+     "Mmyylo",
+     "The Curve"
+    ],
+    [
+     805,
+     "Marvio (AR)",
+     "Closer to you (Oliver Koletzki Remix)"
+    ],
+    [
+     885,
+     "Haffenfold",
+     "Stop The World"
+    ],
+    [
+     925,
+     "Neon Cult",
+     "High Flyer"
+    ],
+    [
+     965,
+     "Marvio (AR)",
+     "Closer to you (Oliver Koletzki Remix)"
+    ],
+    [
+     1005,
+     "Marvio (AR)",
+     "Closer to you (Oliver Koletzki Remix)"
+    ],
+    [
+     1045,
+     "Marvio (AR)",
+     "Closer to you (Oliver Koletzki Remix)"
+    ],
+    [
+     1085,
+     "Cloud One",
+     "Atmosphere Strut"
+    ],
+    [
+     1125,
+     "Maschine",
+     "Memories"
+    ],
+    [
+     1165,
+     "Maschine",
+     "Memories"
+    ],
+    [
+     1205,
+     "Cloud One",
+     "Atmosphere Strut"
+    ],
+    [
+     1245,
+     "Maschine",
+     "Memories"
+    ],
+    [
+     1285,
+     "MOSAK Dj",
+     "Total Hallucination"
+    ],
+    [
+     1325,
+     "Yoram",
+     "Sculptor"
+    ],
+    [
+     1365,
+     "Yoram",
+     "Sculptor"
+    ],
+    [
+     1405,
+     "Alain Grasselli",
+     "Sonnenschiff"
+    ],
+    [
+     1445,
+     "ShadowOfTheLaw",
+     "Pay Attention Please"
+    ],
+    [
+     1485,
+     "Stereoclip",
+     "Sunset Drive"
+    ],
+    [
+     1525,
+     "Woo York",
+     "Broken Inside (feat. DJ Preach)"
+    ],
+    [
+     1565,
+     "Woo York",
+     "Broken Inside (feat. DJ Preach)"
+    ],
+    [
+     1605,
+     "Woo York",
+     "Broken Inside (feat. DJ Preach)"
+    ],
+    [
+     1645,
+     "Woo York",
+     "Broken Inside (feat. DJ Preach)"
+    ],
+    [
+     1685,
+     "Woo York",
+     "Broken Inside (feat. DJ Preach)"
+    ],
+    [
+     1725,
+     "Woo York",
+     "Broken Inside (feat. DJ Preach)"
+    ],
+    [
+     1805,
+     "Solee",
+     "Shanti"
+    ],
+    [
+     1845,
+     "Solee",
+     "Shanti"
+    ],
+    [
+     1885,
+     "Solee",
+     "Shanti (Cyantist Extended Remix)"
+    ],
+    [
+     1925,
+     "Solee",
+     "Shanti"
+    ],
+    [
+     1965,
+     "Solee",
+     "Shanti (Cyantist Extended Remix)"
+    ],
+    [
+     2005,
+     "Solee",
+     "Shanti (Cyantist Extended Remix)"
+    ],
+    [
+     2045,
+     "Solee",
+     "Shanti (Cyantist Extended Remix)"
+    ],
+    [
+     2085,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     2125,
+     "Sunman",
+     "Bedtime Rhythme"
+    ],
+    [
+     2165,
+     "Sunman",
+     "Bedtime Rhythme"
+    ],
+    [
+     2205,
+     "Starpath",
+     "Inside Job"
+    ],
+    [
+     2245,
+     "Adele",
+     "Set Fire to the Rain (Thomas Gold Remix)"
+    ],
+    [
+     2285,
+     "Starpath",
+     "Inside Job"
+    ],
+    [
+     2325,
+     "Fiorious",
+     "I'm Not Defeated (Catz 'n Dogz Extended Pride Mix) [Mixed]"
+    ],
+    [
+     2365,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     2405,
+     "Dj Gigi Faiera",
+     "This is the magic sound"
+    ],
+    [
+     2445,
+     "Starpath",
+     "Inside Job"
+    ],
+    [
+     2485,
+     "Starpath",
+     "Inside Job"
+    ],
+    [
+     2525,
+     "Starpath",
+     "Inside Job"
+    ],
+    [
+     2565,
+     "Ninetoes",
+     "Little Beat Thing"
+    ],
+    [
+     2605,
+     "IDQ",
+     "Harmo (Andrew Meller Remix)"
+    ],
+    [
+     2685,
+     "IDQ",
+     "Harmo (Andrew Meller Remix)"
+    ],
+    [
+     2725,
+     "David Guetta",
+     "Without You (feat. Usher)"
+    ],
+    [
+     2765,
+     "Piotr Zylbert",
+     "Popcorn (EuroDance)"
+    ],
+    [
+     2805,
+     "Golden Boy with Miss Kittin",
+     "Rippin Kittin"
+    ],
+    [
+     2845,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     2885,
+     "Italo Deviance",
+     "Purple Galaxy"
+    ],
+    [
+     2925,
+     "Amour Propre",
+     "Blurred Signal"
+    ],
+    [
+     2965,
+     "Italo Deviance",
+     "Purple Galaxy"
+    ],
+    [
+     3005,
+     "Amour Propre",
+     "Blurred Signal"
+    ],
+    [
+     3045,
+     "Italo Deviance",
+     "Purple Galaxy"
+    ],
+    [
+     3085,
+     "Italo Deviance",
+     "Purple Galaxy"
+    ],
+    [
+     3125,
+     "Amour Propre",
+     "Blurred Signal"
+    ],
+    [
+     3165,
+     "Dark Heart",
+     "Everybody (feat. Amarha)"
+    ],
+    [
+     3205,
+     "BLR & POOK",
+     "Taj (Extended Mix)"
+    ],
+    [
+     3245,
+     "Dark Heart",
+     "Everybody (feat. Amarha)"
+    ],
+    [
+     3285,
+     "Dark Heart",
+     "Everybody (feat. Amarha)"
+    ],
+    [
+     3325,
+     "Dark Heart",
+     "Everybody (feat. Amarha)"
+    ],
+    [
+     3365,
+     "George Ezra",
+     "Budapest (Blondee & hagen Remix)"
+    ],
+    [
+     3405,
+     "Amour Propre",
+     "Blurred Signal"
+    ],
+    [
+     3445,
+     "Satiyar",
+     "SpaceShip"
+    ],
+    [
+     3485,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     3525,
+     "Satiyar",
+     "SpaceShip"
+    ],
+    [
+     3565,
+     "Prophecy",
+     "Odyssey"
+    ],
+    [
+     3605,
+     "Satiyar",
+     "SpaceShip"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 58.8
+}

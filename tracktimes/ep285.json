@@ -1,0 +1,920 @@
+{
+ "ep": 285,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    825,
+    985,
+    1305,
+    1545,
+    1705,
+    2065,
+    2345,
+    2625,
+    2945,
+    3225,
+    3545
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Tagavaka",
+     "Sanctuary"
+    ],
+    [
+     45,
+     "Tagavaka",
+     "Sanctuary"
+    ],
+    [
+     85,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     125,
+     "Tagavaka",
+     "Sanctuary"
+    ],
+    [
+     165,
+     "Tagavaka",
+     "Sanctuary"
+    ],
+    [
+     205,
+     "Tagavaka",
+     "Sanctuary"
+    ],
+    [
+     245,
+     "Frederik Perrault",
+     "Follow JacK"
+    ],
+    [
+     285,
+     "Tagavaka",
+     "Sanctuary"
+    ],
+    [
+     325,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     365,
+     "Mario OP & Cafe De Anatolia",
+     "No Where"
+    ],
+    [
+     405,
+     "Andrea Toma & Bongoloverz",
+     "Master Loop / Power of Music (feat. An-Tonic) [Mixed]"
+    ],
+    [
+     445,
+     "Mario OP & Cafe De Anatolia",
+     "No Where"
+    ],
+    [
+     485,
+     "Mario OP & Cafe De Anatolia",
+     "No Where"
+    ],
+    [
+     525,
+     "Bedouin, Luch & Karl Williams",
+     "The Only One (Radio Edit)"
+    ],
+    [
+     565,
+     "Davide Mazzilli",
+     "The Beat"
+    ],
+    [
+     605,
+     "Lissat & Jackers Revenge",
+     "Dancing Queen (Mixed)"
+    ],
+    [
+     645,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     685,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     725,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     765,
+     "Ronald Christoph",
+     "Take Off, Baby! (feat. Orlando)"
+    ],
+    [
+     845,
+     "Persik",
+     "Desert Lane"
+    ],
+    [
+     925,
+     "Persik",
+     "Desert Lane"
+    ],
+    [
+     965,
+     "Tony Romera, ASDEK & Karina Ramage",
+     "All I Know"
+    ],
+    [
+     1005,
+     "Amir Telem",
+     "Machina"
+    ],
+    [
+     1045,
+     "Amir Telem",
+     "Machina"
+    ],
+    [
+     1085,
+     "Daniel Vilchez",
+     "Creatures"
+    ],
+    [
+     1125,
+     "Amir Telem",
+     "Machina"
+    ],
+    [
+     1165,
+     "Amir Telem",
+     "Machina"
+    ],
+    [
+     1205,
+     "Calvin Harris & Sam Smith",
+     "Promises (Sonny Fodera Remix)"
+    ],
+    [
+     1285,
+     "Cameron Jack",
+     "The Vision (Mixed)"
+    ],
+    [
+     1325,
+     "Juan Sapia",
+     "A Small Kind of Revival"
+    ],
+    [
+     1365,
+     "Juan Sapia",
+     "A Small Kind of Revival"
+    ],
+    [
+     1405,
+     "Juan Sapia",
+     "A Small Kind of Revival"
+    ],
+    [
+     1445,
+     "Andme & Bastian",
+     "Step Out"
+    ],
+    [
+     1565,
+     "Dizharmonia",
+     "Osanna"
+    ],
+    [
+     1605,
+     "Dizharmonia",
+     "Osanna (Sezer Uysal Remix)"
+    ],
+    [
+     1685,
+     "Dizharmonia",
+     "Osanna (Sezer Uysal Remix)"
+    ],
+    [
+     1725,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     1765,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     1805,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     1845,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     1885,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     1925,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     1965,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     2005,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     2045,
+     "Karpovich, RSTQ & Bonnie Spacey",
+     "This Time Will Go"
+    ],
+    [
+     2085,
+     "Oscar L & D-Formation",
+     "DUSK TILL DAWN"
+    ],
+    [
+     2125,
+     "Oscar L & D-Formation",
+     "DUSK TILL DAWN"
+    ],
+    [
+     2165,
+     "Oscar L & D-Formation",
+     "DUSK TILL DAWN"
+    ],
+    [
+     2205,
+     "Oscar L & D-Formation",
+     "DUSK TILL DAWN"
+    ],
+    [
+     2285,
+     "Oscar L & D-Formation",
+     "DUSK TILL DAWN"
+    ],
+    [
+     2325,
+     "Oscar L & D-Formation",
+     "DUSK TILL DAWN"
+    ],
+    [
+     2365,
+     "Safaris",
+     "Return (Extended Mix)"
+    ],
+    [
+     2405,
+     "Mario Pompeiani",
+     "La Rondine"
+    ],
+    [
+     2445,
+     "Safaris",
+     "Return (Extended Mix)"
+    ],
+    [
+     2485,
+     "Bark'ela",
+     "V.K.B"
+    ],
+    [
+     2525,
+     "Kellen Parkz",
+     "Love & Decay (One Less Of Them's Secret Love Revision)"
+    ],
+    [
+     2565,
+     "Safaris",
+     "Return (Extended Mix)"
+    ],
+    [
+     2605,
+     "Safaris",
+     "Return (Extended Mix)"
+    ],
+    [
+     2645,
+     "Andrewboy & Shane 54",
+     "Heist Film"
+    ],
+    [
+     2725,
+     "ChrNdra",
+     "Vere Affectus"
+    ],
+    [
+     2765,
+     "Andrewboy & Shane 54",
+     "Heist Film"
+    ],
+    [
+     2845,
+     "Andrewboy & Shane 54",
+     "Heist Film"
+    ],
+    [
+     2885,
+     "Andrewboy & Shane 54",
+     "Heist Film"
+    ],
+    [
+     2925,
+     "Andrewboy & Shane 54",
+     "Heist Film"
+    ],
+    [
+     2965,
+     "Touch The Sound",
+     "Divine Design"
+    ],
+    [
+     3005,
+     "Touch The Sound",
+     "Divine Design"
+    ],
+    [
+     3045,
+     "Touch The Sound",
+     "Divine Design"
+    ],
+    [
+     3085,
+     "Touch The Sound",
+     "Divine Design"
+    ],
+    [
+     3125,
+     "Touch The Sound",
+     "Divine Design"
+    ],
+    [
+     3165,
+     "Touch The Sound",
+     "Divine Design"
+    ],
+    [
+     3205,
+     "Touch The Sound",
+     "Divine Design"
+    ],
+    [
+     3245,
+     "Van Der Bert & Lazerley",
+     "Requiem in C Minor"
+    ],
+    [
+     3285,
+     "Monolink",
+     "Laura (ARGY & Omnya Remix)"
+    ],
+    [
+     3325,
+     "Van Der Bert & Lazerley",
+     "Requiem in C Minor"
+    ],
+    [
+     3365,
+     "Van Der Bert & Lazerley",
+     "Requiem in C Minor"
+    ],
+    [
+     3405,
+     "Van Der Bert & Lazerley",
+     "Requiem in C Minor"
+    ],
+    [
+     3445,
+     "Van Der Bert & Lazerley",
+     "Requiem in C Minor"
+    ],
+    [
+     3485,
+     "Trace, Disla & Danis",
+     "Flashing Lights"
+    ],
+    [
+     3525,
+     "GhostMasters",
+     "In Your Arms Tonight (Extended Mix)"
+    ],
+    [
+     3565,
+     "Silver Panda & Nica Loren",
+     "Good Times"
+    ],
+    [
+     3605,
+     "Silver Panda & Nica Loren",
+     "Good Times"
+    ],
+    [
+     3645,
+     "Silver Panda & Nica Loren",
+     "Good Times"
+    ],
+    [
+     3725,
+     "Silver Panda & Nica Loren",
+     "Good Times"
+    ]
+   ]
+  },
+  {
+   "artist": "Erit Lux",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    865,
+    1345,
+    1625,
+    2025,
+    2345,
+    2865,
+    3105,
+    3465
+   ],
+   "ok": 10,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     45,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     85,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     125,
+     "Adam Ten & Rafael",
+     "Beat Goes On"
+    ],
+    [
+     165,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     205,
+     "Alok & SOMETHING ELSE",
+     "I Wonder If You Know"
+    ],
+    [
+     285,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     325,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     365,
+     "Ricardo Angeles & Keparys",
+     "Veiled Fugue (Extended Mix)"
+    ],
+    [
+     405,
+     "Ricardo Angeles & Keparys",
+     "Veiled Fugue (Extended Mix)"
+    ],
+    [
+     445,
+     "Ricardo Angeles & Keparys",
+     "Veiled Fugue (Extended Mix)"
+    ],
+    [
+     485,
+     "Paul Losev",
+     "Sóna (Jakhira Remix)"
+    ],
+    [
+     525,
+     "Paul Losev",
+     "Sóna (Jakhira Remix)"
+    ],
+    [
+     565,
+     "CamelPhat",
+     "Spektrum (feat. Ali Love)"
+    ],
+    [
+     605,
+     "BAYKER & GHEIST",
+     "Howl"
+    ],
+    [
+     645,
+     "Paul Losev",
+     "Sóna (Jakhira Remix)"
+    ],
+    [
+     685,
+     "Paul Losev",
+     "Sóna (Jakhira Remix)"
+    ],
+    [
+     725,
+     "Paul Losev",
+     "Sóna (Jakhira Remix)"
+    ],
+    [
+     765,
+     "Birdy",
+     "Keeping Your Head Up"
+    ],
+    [
+     805,
+     "Jon E Cash",
+     "Cash Rambo"
+    ],
+    [
+     845,
+     "CamelPhat",
+     "Spektrum (feat. Ali Love)"
+    ],
+    [
+     885,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     925,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     965,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     1005,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     1045,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     1085,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     1125,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     1165,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     1205,
+     "Eli Nissan",
+     "Miami"
+    ],
+    [
+     1285,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     1325,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     1365,
+     "Robert L",
+     "Fireflies"
+    ],
+    [
+     1405,
+     "Jazz On The Latin Side All Stars, Francisco Aguabella, Marvin \"Smitty\" Smith & Danilo Lozano",
+     "Amanacer"
+    ],
+    [
+     1445,
+     "Thomas Gallois",
+     "Later"
+    ],
+    [
+     1485,
+     "Drone In Ibiza",
+     "Losing My Religion"
+    ],
+    [
+     1525,
+     "Drone In Ibiza",
+     "Losing My Religion"
+    ],
+    [
+     1565,
+     "Oscar Vazquez",
+     "Audiophile (John Axiom Remix)"
+    ],
+    [
+     1645,
+     "Devaloka",
+     "Tracery (Marcos Rivas Remix)"
+    ],
+    [
+     1685,
+     "Devaloka",
+     "Tracery (Marcos Rivas Remix)"
+    ],
+    [
+     1725,
+     "Devaloka",
+     "Tracery (Marcos Rivas Remix)"
+    ],
+    [
+     1765,
+     "Devaloka",
+     "Tracery (Marcos Rivas Remix)"
+    ],
+    [
+     1805,
+     "Devaloka",
+     "Tracery (Marcos Rivas Remix)"
+    ],
+    [
+     1845,
+     "Devaloka",
+     "Tracery (Marcos Rivas Remix)"
+    ],
+    [
+     1925,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1965,
+     "Slow Hearts",
+     "Eyepads (Tim Green Remix)"
+    ],
+    [
+     2005,
+     "Slow Hearts",
+     "Eyepads (Tim Green Remix)"
+    ],
+    [
+     2045,
+     "Donz & Sounds Of Sirin",
+     "Anael"
+    ],
+    [
+     2085,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     2125,
+     "Ofra Haza",
+     "Im Nin'Alu (English Mix Edit)"
+    ],
+    [
+     2165,
+     "Donz & Sounds Of Sirin",
+     "Anael"
+    ],
+    [
+     2205,
+     "Donz & Sounds Of Sirin",
+     "Anael"
+    ],
+    [
+     2245,
+     "Donz & Sounds Of Sirin",
+     "Anael"
+    ],
+    [
+     2285,
+     "Ofra Haza",
+     "אם ננעלו (Im Nin'alu)"
+    ],
+    [
+     2325,
+     "Slow Hearts",
+     "Eyepads (Tim Green Remix)"
+    ],
+    [
+     2365,
+     "PROFF & Volen Sentir",
+     "The Rumble (Edit)"
+    ],
+    [
+     2405,
+     "PROFF & Volen Sentir",
+     "The Rumble (Edit)"
+    ],
+    [
+     2445,
+     "PROFF & Volen Sentir",
+     "The Rumble (Edit)"
+    ],
+    [
+     2485,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2525,
+     "PROFF & Volen Sentir",
+     "The Rumble (Edit)"
+    ],
+    [
+     2565,
+     "PROFF & Volen Sentir",
+     "The Rumble (Edit)"
+    ],
+    [
+     2605,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     2645,
+     "Elderbrook",
+     "Numb (Elderbrook VIP)"
+    ],
+    [
+     2685,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     2725,
+     "Dosem",
+     "All Locations (Edit)"
+    ],
+    [
+     2765,
+     "Kudbeu & Kana",
+     "Bubblin'"
+    ],
+    [
+     2805,
+     "R.A.W.",
+     "Unbe (Italy Mix)"
+    ],
+    [
+     2845,
+     "Alan Dixon",
+     "La Danza"
+    ],
+    [
+     2885,
+     "Ranta & Miroshin",
+     "Scramble (Extended Mix)"
+    ],
+    [
+     2925,
+     "Bombay Traffic",
+     "Soul Brother (Superlover Remix)"
+    ],
+    [
+     2965,
+     "Hernan Macario",
+     "Illusion"
+    ],
+    [
+     3005,
+     "Gabe Kirsh",
+     "Track 2"
+    ],
+    [
+     3045,
+     "Bombay Traffic",
+     "Soul Brother (Superlover Remix)"
+    ],
+    [
+     3085,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     3125,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3165,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3205,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3245,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3285,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3325,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3365,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3405,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3445,
+     "Valer den Bit",
+     "Otkritka"
+    ],
+    [
+     3485,
+     "Bedo Hassan",
+     "Slime you out (Radio Edit)"
+    ],
+    [
+     3525,
+     "Bedo Hassan",
+     "Slime you out (Radio Edit)"
+    ],
+    [
+     3565,
+     "Carmine palmieri",
+     "FOGUENTA"
+    ],
+    [
+     3605,
+     "Bringols",
+     "Endless Summer (The Generik Vocal Cut Mix)"
+    ],
+    [
+     3645,
+     "Carmine palmieri",
+     "FOGUENTA"
+    ],
+    [
+     3685,
+     "Bedo Hassan",
+     "Slime you out (Radio Edit)"
+    ],
+    [
+     3725,
+     "Drake",
+     "Slime You Out (feat. SZA)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 122.4
+}
