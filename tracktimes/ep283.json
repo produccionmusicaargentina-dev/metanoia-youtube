@@ -1,0 +1,958 @@
+{
+ "ep": 283,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Marcos Calegari",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    725,
+    985,
+    1305,
+    1625,
+    2185,
+    2455,
+    2725,
+    2995,
+    3265
+   ],
+   "ok": 6,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Kamilo Sanclemente",
+     "Orb"
+    ],
+    [
+     45,
+     "Serge Pavkin",
+     "Prime Time"
+    ],
+    [
+     85,
+     "Kamilo Sanclemente",
+     "Orb"
+    ],
+    [
+     165,
+     "Kamilo Sanclemente",
+     "Orb"
+    ],
+    [
+     205,
+     "Kamilo Sanclemente",
+     "Orb (Haft Remix)"
+    ],
+    [
+     245,
+     "Kamilo Sanclemente",
+     "Orb"
+    ],
+    [
+     285,
+     "Kamilo Sanclemente",
+     "Orb"
+    ],
+    [
+     325,
+     "Bongi Dube",
+     "Go Around (Insane Malwela Return Mix)"
+    ],
+    [
+     365,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     405,
+     "Robin S.",
+     "Show Me Love (Original)"
+    ],
+    [
+     445,
+     "Madness Ba",
+     "Anywhere"
+    ],
+    [
+     485,
+     "Nikola Jovanovic",
+     "Deep Down"
+    ],
+    [
+     525,
+     "Ghostbusterz",
+     "Summer Nights"
+    ],
+    [
+     565,
+     "Nikola Jovanovic",
+     "Oblivion"
+    ],
+    [
+     605,
+     "Madness Ba",
+     "Anywhere"
+    ],
+    [
+     645,
+     "Nikola Jovanovic",
+     "Oblivion"
+    ],
+    [
+     685,
+     "Frankey & Sandrino",
+     "Acamar"
+    ],
+    [
+     1005,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1045,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1085,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1125,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1165,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1205,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1245,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1285,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1325,
+     "Relic Background",
+     "Moon (Nicolas Rada Remix)"
+    ],
+    [
+     1365,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     1405,
+     "Kudbeu & Kana",
+     "One By One"
+    ],
+    [
+     1525,
+     "Danniel Odell",
+     "Dirty To me"
+    ],
+    [
+     1605,
+     "Echeo Radio",
+     "Progressive Deep House, Chillout Lounge V26"
+    ],
+    [
+     1645,
+     "Kamilo Sanclemente",
+     "Sunset Love"
+    ],
+    [
+     1685,
+     "Kamilo Sanclemente",
+     "Sunset Love"
+    ],
+    [
+     1725,
+     "Kamilo Sanclemente",
+     "Sunset Love"
+    ],
+    [
+     1765,
+     "Kamilo Sanclemente",
+     "Sunset Love"
+    ],
+    [
+     1805,
+     "Kamilo Sanclemente",
+     "Sunset Love"
+    ],
+    [
+     1845,
+     "Kamilo Sanclemente",
+     "Sunset Love"
+    ],
+    [
+     1885,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     1925,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     1965,
+     "Sounom & Sagou",
+     "Everyday Moments (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2005,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     2045,
+     "Kamilo Sanclemente",
+     "Sunset Love"
+    ],
+    [
+     2085,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     2125,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2165,
+     "DJ LAWY",
+     "LOVE IT (VIBE)"
+    ],
+    [
+     2205,
+     "BiG AL & BiGz",
+     "Andalucia (Dave Pad Remix)"
+    ],
+    [
+     2245,
+     "BiG AL & BiGz",
+     "Andalucia (Dave Pad Remix)"
+    ],
+    [
+     2285,
+     "BiG AL & BiGz",
+     "Andalucia (Dave Pad Remix)"
+    ],
+    [
+     2325,
+     "Destiny Boy",
+     "Fia (Fuji Version) [feat. Davido]"
+    ],
+    [
+     2365,
+     "BiG AL & BiGz",
+     "Andalucia (Dave Pad Remix)"
+    ],
+    [
+     2405,
+     "Kudbeu",
+     "Lost Chant"
+    ],
+    [
+     2725,
+     "Maae",
+     "The Man"
+    ],
+    [
+     2765,
+     "Maae",
+     "The Man"
+    ],
+    [
+     2805,
+     "Anthony Bobé",
+     "CHARIZARD (Freestyle)"
+    ],
+    [
+     2845,
+     "Israel Toledo",
+     "Departing V.1 (Angel Alanis Remix)"
+    ],
+    [
+     2885,
+     "Röyksopp & Fever Ray",
+     "What Else Is There? (DJ Tennis Remix)"
+    ],
+    [
+     2965,
+     "Cromia",
+     "Dusky Echoes"
+    ],
+    [
+     3005,
+     "Stacy Kidd",
+     "Let It Blow (feat. Tiffany Jenkins) [Afro Jazz 2 Remix]"
+    ],
+    [
+     3045,
+     "Robyn",
+     "Dancing On My Own (Rex the Dog Remix)"
+    ],
+    [
+     3085,
+     "Simon Doty",
+     "Vision of Confluence (Sevendoors Remix)"
+    ],
+    [
+     3165,
+     "LumoCore",
+     "Stronger Than Yesterday"
+    ],
+    [
+     3205,
+     "Simon Doty",
+     "Vision of Confluence (Sevendoors Remix)"
+    ],
+    [
+     3245,
+     "DJAlina",
+     "Deep in the groove"
+    ],
+    [
+     3285,
+     "Kamilo Sanclemente",
+     "Fragma (GORKIZ Remix)"
+    ],
+    [
+     3325,
+     "Kamilo Sanclemente",
+     "Fragma (GORKIZ Remix)"
+    ],
+    [
+     3365,
+     "Crookers",
+     "Il Buono"
+    ],
+    [
+     3405,
+     "Kamilo Sanclemente",
+     "Fragma (GORKIZ Remix)"
+    ],
+    [
+     3445,
+     "Kamilo Sanclemente",
+     "Fragma (DJ Ruby Remix)"
+    ],
+    [
+     3485,
+     "Kamilo Sanclemente",
+     "Fragma (GORKIZ Remix)"
+    ],
+    [
+     3525,
+     "Aiwaska",
+     "Tengri"
+    ],
+    [
+     3565,
+     "Kamilo Sanclemente",
+     "Fragma (GORKIZ Remix)"
+    ],
+    [
+     3605,
+     "Victor Vera",
+     "Pressure (Daniel Sbert Remix)"
+    ]
+   ]
+  },
+  {
+   "artist": "India",
+   "start": 0,
+   "times": [
+    0,
+    185,
+    465,
+    745,
+    985,
+    1305,
+    1585,
+    1985,
+    2385,
+    2665,
+    3025,
+    3225,
+    3505,
+    3805,
+    4105
+   ],
+   "ok": 12,
+   "n": 15,
+   "escuchado": [
+    [
+     5,
+     "Unknown Artist ‎",
+     "Materie Prima (Nanel002)"
+    ],
+    [
+     45,
+     "Shouse & Eurythmics",
+     "Love Tonight / Sweet Dreams (Are Made of This) [Grenno Remix] [Mixed]"
+    ],
+    [
+     85,
+     "Novak",
+     "Frenchy"
+    ],
+    [
+     125,
+     "Fancy",
+     "Flames of Love (Extended Version)"
+    ],
+    [
+     165,
+     "MOLLA & Elka",
+     "Vashini (Extended Mix)"
+    ],
+    [
+     205,
+     "Andi & Alex",
+     "Secret Weapon"
+    ],
+    [
+     245,
+     "Andi & Alex",
+     "Secret Weapon"
+    ],
+    [
+     285,
+     "Andi & Alex",
+     "Secret Weapon"
+    ],
+    [
+     325,
+     "CamelPhat & ARTBAT",
+     "For a Feeling (feat. RHODES) [Dark Matter Edit]"
+    ],
+    [
+     365,
+     "Weekend Heroes",
+     "Sub Zero"
+    ],
+    [
+     405,
+     "CamelPhat & ARTBAT",
+     "For a Feeling (feat. RHODES) [Dark Matter Edit]"
+    ],
+    [
+     445,
+     "Weekend Heroes",
+     "Sub Zero"
+    ],
+    [
+     485,
+     "Sidekick",
+     "Deep Fear (Glauko & Neil Amarey Afro Extended Remix)"
+    ],
+    [
+     525,
+     "Abdulsamed Kahraman",
+     "Oms Tare"
+    ],
+    [
+     565,
+     "Abdulsamed Kahraman",
+     "Oms Tare"
+    ],
+    [
+     605,
+     "Abdulsamed Kahraman",
+     "Oms Tare"
+    ],
+    [
+     645,
+     "Abdulsamed Kahraman",
+     "Oms Tare"
+    ],
+    [
+     685,
+     "Abdulsamed Kahraman",
+     "Oms Tare"
+    ],
+    [
+     725,
+     "Abdulsamed Kahraman",
+     "Oms Tare"
+    ],
+    [
+     765,
+     "Fideles & N1RVAAN",
+     "Jai"
+    ],
+    [
+     805,
+     "Fideles & N1RVAAN",
+     "Jai"
+    ],
+    [
+     845,
+     "Fideles & N1RVAAN",
+     "Jai"
+    ],
+    [
+     885,
+     "Fideles & N1RVAAN",
+     "Jai"
+    ],
+    [
+     925,
+     "Fideles & N1RVAAN",
+     "Jai"
+    ],
+    [
+     965,
+     "Fideles & N1RVAAN",
+     "Jai"
+    ],
+    [
+     1005,
+     "Township Rebellion & Victor Pilava",
+     "Bohemia"
+    ],
+    [
+     1045,
+     "Township Rebellion & Victor Pilava",
+     "Bohemia"
+    ],
+    [
+     1085,
+     "Township Rebellion & Victor Pilava",
+     "Bohemia"
+    ],
+    [
+     1125,
+     "Township Rebellion & Victor Pilava",
+     "Bohemia"
+    ],
+    [
+     1165,
+     "Township Rebellion & Victor Pilava",
+     "Bohemia"
+    ],
+    [
+     1205,
+     "Township Rebellion & Victor Pilava",
+     "Bohemia"
+    ],
+    [
+     1245,
+     "Oxia",
+     "Domino"
+    ],
+    [
+     1285,
+     "Pitbull",
+     "Fireball (feat. John Ryan)"
+    ],
+    [
+     1325,
+     "India",
+     "Hidrogeno"
+    ],
+    [
+     1365,
+     "Rex Stax & Cafe De Anatolia",
+     "Ya Leel"
+    ],
+    [
+     1405,
+     "India",
+     "Hidrogeno"
+    ],
+    [
+     1445,
+     "India",
+     "Hidrogeno"
+    ],
+    [
+     1485,
+     "India",
+     "Hidrogeno"
+    ],
+    [
+     1525,
+     "India",
+     "Hidrogeno"
+    ],
+    [
+     1565,
+     "India",
+     "Hidrogeno"
+    ],
+    [
+     1605,
+     "India (VE)",
+     "Fuego"
+    ],
+    [
+     1645,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1685,
+     "ATLXS",
+     "PASSO BEM SOLTO (MEDUZA REMIX)"
+    ],
+    [
+     1725,
+     "DARIUS SAGE",
+     "Windows"
+    ],
+    [
+     1765,
+     "India (VE)",
+     "Fuego"
+    ],
+    [
+     1805,
+     "Cherry",
+     "Buka"
+    ],
+    [
+     1845,
+     "India (VE)",
+     "Fuego"
+    ],
+    [
+     1885,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     1925,
+     "India (VE)",
+     "Fuego"
+    ],
+    [
+     1965,
+     "Pierre Stephan",
+     "Turbo Horizon"
+    ],
+    [
+     2005,
+     "India",
+     "Warning"
+    ],
+    [
+     2045,
+     "David Amo, Julio Navas & Mar-T",
+     "People from Ibiza (Main Floor Mix)"
+    ],
+    [
+     2085,
+     "India",
+     "Warning"
+    ],
+    [
+     2125,
+     "India",
+     "Warning"
+    ],
+    [
+     2165,
+     "India",
+     "Warning"
+    ],
+    [
+     2205,
+     "India",
+     "Warning"
+    ],
+    [
+     2245,
+     "India",
+     "Warning"
+    ],
+    [
+     2285,
+     "India",
+     "Warning"
+    ],
+    [
+     2325,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2365,
+     "Daniel Vilchez",
+     "Glith"
+    ],
+    [
+     2405,
+     "India (VE)",
+     "Agua"
+    ],
+    [
+     2445,
+     "Marc Reissnecker",
+     "Frederik"
+    ],
+    [
+     2485,
+     "Eloy Saavedra & Tony Futura",
+     "Hope"
+    ],
+    [
+     2525,
+     "India (VE)",
+     "Agua"
+    ],
+    [
+     2565,
+     "India (VE)",
+     "Agua"
+    ],
+    [
+     2605,
+     "Daniel Vilchez",
+     "Glith"
+    ],
+    [
+     2645,
+     "India (VE)",
+     "Agua"
+    ],
+    [
+     2685,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     2725,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     2765,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     2805,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     2845,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     2885,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     2925,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     2965,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     3005,
+     "W O R L D S & Outlawz",
+     "Ruthless"
+    ],
+    [
+     3045,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     3085,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     3125,
+     "Angy Kore",
+     "My Case"
+    ],
+    [
+     3165,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     3205,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     3245,
+     "19:26",
+     "Siren Echoes"
+    ],
+    [
+     3285,
+     "19:26",
+     "Siren Echoes"
+    ],
+    [
+     3325,
+     "19:26",
+     "Siren Echoes"
+    ],
+    [
+     3365,
+     "19:26",
+     "Siren Echoes"
+    ],
+    [
+     3405,
+     "Songly Music",
+     "Lifeline"
+    ],
+    [
+     3445,
+     "19:26",
+     "Siren Echoes"
+    ],
+    [
+     3485,
+     "19:26",
+     "Siren Echoes"
+    ],
+    [
+     3525,
+     "India",
+     "Nympha"
+    ],
+    [
+     3565,
+     "India",
+     "Nympha"
+    ],
+    [
+     3605,
+     "Pablo Say",
+     "Crescendo"
+    ],
+    [
+     3645,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     3685,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     3725,
+     "India",
+     "Nympha"
+    ],
+    [
+     3765,
+     "Phil Monday",
+     "Apollo (Nico P Remix)"
+    ],
+    [
+     3805,
+     "Osunlade",
+     "Envision (Argy Vocal Mix)"
+    ],
+    [
+     3845,
+     "Alex H.",
+     "Auf Wiedersehen"
+    ],
+    [
+     3885,
+     "Dj Twise",
+     "Party Hour (Mixed)"
+    ],
+    [
+     3925,
+     "Alex H.",
+     "Auf Wiedersehen"
+    ],
+    [
+     3965,
+     "Alex H.",
+     "Auf Wiedersehen"
+    ],
+    [
+     4005,
+     "DJ Spektur",
+     "This Sound"
+    ],
+    [
+     4045,
+     "DJ Spektur",
+     "This Sound"
+    ],
+    [
+     4085,
+     "DJ Spektur",
+     "This Sound"
+    ],
+    [
+     4125,
+     "Mihai Popoviciu",
+     "Transitions (Bootleg Mix)"
+    ],
+    [
+     4165,
+     "Mihai Popoviciu",
+     "Transitions (Bootleg Mix)"
+    ],
+    [
+     4205,
+     "Leonid Gnip",
+     "Eternity (Radio Edit)"
+    ],
+    [
+     4245,
+     "Mihai Popoviciu",
+     "Transitions (Bootleg Mix)"
+    ],
+    [
+     4285,
+     "Mihai Popoviciu",
+     "Transitions (Bootleg Mix)"
+    ],
+    [
+     4325,
+     "Mihai Popoviciu",
+     "Transitions (Bootleg Mix)"
+    ],
+    [
+     4365,
+     "Moby",
+     "Natural Blues (Reinier Zonneveld Homage Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 95.0
+}

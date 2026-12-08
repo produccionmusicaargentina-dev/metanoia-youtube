@@ -1,0 +1,707 @@
+{
+ "ep": 281,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    625,
+    945,
+    1105,
+    1385,
+    1665,
+    1825,
+    2105,
+    2345,
+    2665,
+    3065,
+    3225,
+    3465,
+    3745,
+    3985,
+    4345,
+    4585,
+    4905,
+    5105
+   ],
+   "ok": 20,
+   "n": 20,
+   "escuchado": [
+    [
+     5,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     45,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     85,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     125,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     165,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     205,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     245,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     285,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     325,
+     "Ella Whatt",
+     "KEWPIE"
+    ],
+    [
+     365,
+     "Oxia",
+     "Domino"
+    ],
+    [
+     405,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     445,
+     "Tomas Briski",
+     "Eunoia (Redspace Remix)"
+    ],
+    [
+     485,
+     "Celestial Seed Sound",
+     "Heal Your Heart and Manifest Higher Love With Raphael (Subliminal Solfeggio Sound)"
+    ],
+    [
+     525,
+     "Samer Soltan",
+     "What You Want"
+    ],
+    [
+     565,
+     "Tomas Briski",
+     "Eunoia (Redspace Remix)"
+    ],
+    [
+     605,
+     "Villablanca",
+     "One (More Time RMX)"
+    ],
+    [
+     645,
+     "Abuk & Golden Hour",
+     "Magna"
+    ],
+    [
+     685,
+     "Abuk & Golden Hour",
+     "Magna"
+    ],
+    [
+     725,
+     "Abuk & Golden Hour",
+     "Magna"
+    ],
+    [
+     765,
+     "Abuk & Golden Hour",
+     "Magna"
+    ],
+    [
+     805,
+     "Abuk & Golden Hour",
+     "Magna"
+    ],
+    [
+     845,
+     "Abuk & Golden Hour",
+     "Magna"
+    ],
+    [
+     885,
+     "MK",
+     "Always (feat. Alana) [Route 94 Remix]"
+    ],
+    [
+     925,
+     "Jack Back",
+     "Survivor (Extended Mix)"
+    ],
+    [
+     965,
+     "Martin Roth",
+     "Ultraviolet (Abgt593) [Nordfold Remix (Mixed)]"
+    ],
+    [
+     1005,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     1045,
+     "ZuluMafia & Coco Moloi",
+     "Mother Earth (feat. Kabza de Small)"
+    ],
+    [
+     1085,
+     "Axel Plays",
+     "House of Life"
+    ],
+    [
+     1125,
+     "NiNi (IL)",
+     "Easy Love"
+    ],
+    [
+     1165,
+     "NiNi (IL)",
+     "Easy Love"
+    ],
+    [
+     1205,
+     "NiNi (IL)",
+     "Easy Love"
+    ],
+    [
+     1245,
+     "NiNi (IL)",
+     "Easy Love"
+    ],
+    [
+     1285,
+     "Axel Plays",
+     "House of Life"
+    ],
+    [
+     1325,
+     "Shawn Jackson",
+     "What's Good"
+    ],
+    [
+     1365,
+     "Buray",
+     "İstersen (Mahmut Orhan Remix)"
+    ],
+    [
+     1405,
+     "Hyunji-A",
+     "Realm of No-Mind (Mixed)"
+    ],
+    [
+     1445,
+     "Hyunji-A",
+     "Realm of No-Mind (Mixed)"
+    ],
+    [
+     1485,
+     "Hyunji-A",
+     "Realm of No-Mind (Mixed)"
+    ],
+    [
+     1525,
+     "Hyunji-A",
+     "Realm of No-Mind (Mixed)"
+    ],
+    [
+     1565,
+     "Hyunji-A",
+     "Realm of No-Mind (Mixed)"
+    ],
+    [
+     1605,
+     "Hyunji-A",
+     "Realm of No-Mind (Mixed)"
+    ],
+    [
+     1645,
+     "mostafa ryad",
+     "The Industry - Mega Set, Intro"
+    ],
+    [
+     1685,
+     "Panté",
+     "Wired To The Core"
+    ],
+    [
+     1725,
+     "mostafa ryad",
+     "The Industry - Mega Set, Intro"
+    ],
+    [
+     1765,
+     "mostafa ryad",
+     "The Industry - Mega Set, Intro"
+    ],
+    [
+     1805,
+     "mostafa ryad",
+     "The Industry - Mega Set, Intro"
+    ],
+    [
+     1845,
+     "Ruben Karapetyan",
+     "Neurotransmitter"
+    ],
+    [
+     1885,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     1925,
+     "Ruben Karapetyan",
+     "Neurotransmitter"
+    ],
+    [
+     1965,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2005,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2045,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     2085,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     2125,
+     "Alar & Anturage",
+     "Come Closer"
+    ],
+    [
+     2165,
+     "Alar & Anturage",
+     "Come Closer"
+    ],
+    [
+     2205,
+     "Alar & Anturage",
+     "Come Closer"
+    ],
+    [
+     2245,
+     "Alar & Anturage",
+     "Come Closer"
+    ],
+    [
+     2285,
+     "Kevin Le Rouge",
+     "Dimelo (Original)"
+    ],
+    [
+     2325,
+     "Alar & Anturage",
+     "Come Closer"
+    ],
+    [
+     2365,
+     "Kris Dur",
+     "Earthquake"
+    ],
+    [
+     2405,
+     "HOSH & 1979",
+     "Midnight (The Hanging Tree) [feat. Jalja] [Extended]"
+    ],
+    [
+     2445,
+     "Stika Mudda",
+     "District of Creature"
+    ],
+    [
+     2485,
+     "Kris Dur",
+     "Earthquake"
+    ],
+    [
+     2525,
+     "Kris Dur",
+     "Earthquake"
+    ],
+    [
+     2565,
+     "Kris Dur",
+     "Earthquake"
+    ],
+    [
+     2605,
+     "BLR & POOK",
+     "Taj (Extended Mix)"
+    ],
+    [
+     2645,
+     "Kris Dur",
+     "Earthquake"
+    ],
+    [
+     2685,
+     "Oak and Hammer",
+     "Nacht (Dowden Remix)"
+    ],
+    [
+     2725,
+     "Dj Dark",
+     "Anxiety"
+    ],
+    [
+     2765,
+     "Oak and Hammer",
+     "Nacht (Dowden Remix)"
+    ],
+    [
+     2805,
+     "Basement Jaxx",
+     "Samba Magic (Reboot Remix)"
+    ],
+    [
+     2845,
+     "Oak and Hammer",
+     "Nacht (Dowden Remix)"
+    ],
+    [
+     2885,
+     "Oak and Hammer",
+     "Nacht (Dowden Remix)"
+    ],
+    [
+     2925,
+     "Oak and Hammer",
+     "Nacht (Dowden Remix)"
+    ],
+    [
+     2965,
+     "Oak and Hammer",
+     "Nacht (Dowden Remix)"
+    ],
+    [
+     3005,
+     "Basement Jaxx",
+     "Samba Magic (Reboot Remix)"
+    ],
+    [
+     3045,
+     "Gorje Hewek, Makebo & Amonita",
+     "Never Been"
+    ],
+    [
+     3085,
+     "Kadosh",
+     "Hearing Voices"
+    ],
+    [
+     3125,
+     "Kadosh",
+     "Hearing Voices"
+    ],
+    [
+     3165,
+     "Kadosh",
+     "Hearing Voices"
+    ],
+    [
+     3205,
+     "FRXSTBURN",
+     "The art of apathy"
+    ],
+    [
+     3245,
+     "Noizu & Rafael",
+     "Acid Rain (Rafael Remix)"
+    ],
+    [
+     3285,
+     "Noizu & Rafael",
+     "Acid Rain (Rafael Remix)"
+    ],
+    [
+     3325,
+     "Noizu & Rafael",
+     "Acid Rain (Rafael Remix)"
+    ],
+    [
+     3365,
+     "Noizu & Rafael",
+     "Acid Rain (Rafael Remix)"
+    ],
+    [
+     3405,
+     "Noizu & Rafael",
+     "Acid Rain (Rafael Remix)"
+    ],
+    [
+     3445,
+     "Noizu & Rafael",
+     "Acid Rain (Rafael Remix)"
+    ],
+    [
+     3485,
+     "Return Of The Jaded",
+     "The Hun"
+    ],
+    [
+     3525,
+     "Return Of The Jaded",
+     "The Hun"
+    ],
+    [
+     3565,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3605,
+     "Return Of The Jaded",
+     "The Hun"
+    ],
+    [
+     3645,
+     "Return Of The Jaded",
+     "The Hun"
+    ],
+    [
+     3685,
+     "Return Of The Jaded",
+     "The Hun"
+    ],
+    [
+     3725,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     3765,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "Trombe"
+    ],
+    [
+     3805,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "Trombe"
+    ],
+    [
+     3845,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "Trombe"
+    ],
+    [
+     3885,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "Trombe"
+    ],
+    [
+     3925,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "Trombe"
+    ],
+    [
+     3965,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "Trombe"
+    ],
+    [
+     4005,
+     "Daniel Watts & Digitaria",
+     "Glamour Is Over"
+    ],
+    [
+     4045,
+     "Charles Kreamer",
+     "I Want You"
+    ],
+    [
+     4085,
+     "Daniel Watts & Digitaria",
+     "Glamour Is Over"
+    ],
+    [
+     4125,
+     "Victor Garde",
+     "Aylyak"
+    ],
+    [
+     4165,
+     "Daniel Watts & Digitaria",
+     "Glamour Is Over"
+    ],
+    [
+     4205,
+     "Daniel Watts & Digitaria",
+     "Glamour Is Over"
+    ],
+    [
+     4245,
+     "Artbattle",
+     "Return to Oz"
+    ],
+    [
+     4285,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     4325,
+     "Daniel Watts & Digitaria",
+     "Glamour Is Over"
+    ],
+    [
+     4365,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "It's Not Real"
+    ],
+    [
+     4405,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "It's Not Real"
+    ],
+    [
+     4445,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "It's Not Real"
+    ],
+    [
+     4485,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "It's Not Real"
+    ],
+    [
+     4525,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "It's Not Real"
+    ],
+    [
+     4565,
+     "Mila Journée, Olivier Giacomotto & Kiko",
+     "It's Not Real"
+    ],
+    [
+     4605,
+     "ZAC & Riascode",
+     "Paper Boats (ZAC Temple Remix)"
+    ],
+    [
+     4645,
+     "ZAC & Riascode",
+     "Paper Boats (ZAC Temple Remix)"
+    ],
+    [
+     4685,
+     "Glesu",
+     "Quantum Drift"
+    ],
+    [
+     4725,
+     "ZAC & Riascode",
+     "Paper Boats (ZAC Temple Remix)"
+    ],
+    [
+     4765,
+     "Mel & Kim",
+     "Respectable"
+    ],
+    [
+     4805,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     4845,
+     "RAM & DUBYARD",
+     "First Impression"
+    ],
+    [
+     4885,
+     "ZAC & Riascode",
+     "Paper Boats (ZAC Temple Remix)"
+    ],
+    [
+     4925,
+     "D'nox & Vakabular",
+     "The End"
+    ],
+    [
+     4965,
+     "D'nox & Vakabular",
+     "The End"
+    ],
+    [
+     5005,
+     "D'nox & Vakabular",
+     "The End"
+    ],
+    [
+     5045,
+     "D'nox & Vakabular",
+     "The End"
+    ],
+    [
+     5085,
+     "D'nox & Vakabular",
+     "The End"
+    ],
+    [
+     5125,
+     "Khainz & KhoMha",
+     "Xcape"
+    ],
+    [
+     5165,
+     "loveyou",
+     "Nguyen Thang - Yeu Ai Vi Ai"
+    ],
+    [
+     5205,
+     "Khainz & KhoMha",
+     "Xcape"
+    ],
+    [
+     5245,
+     "Khainz & KhoMha",
+     "Xcape"
+    ],
+    [
+     5285,
+     "Khainz & KhoMha",
+     "Xcape"
+    ],
+    [
+     5325,
+     "Khainz & KhoMha",
+     "Xcape"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 62.8
+}
