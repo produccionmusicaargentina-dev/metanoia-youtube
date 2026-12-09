@@ -1,0 +1,473 @@
+{
+ "ep": 278,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "JKK",
+   "start": 0,
+   "times": [
+    0,
+    145,
+    585,
+    905,
+    1345,
+    1625,
+    1905,
+    2205,
+    2505,
+    2945,
+    3185
+   ],
+   "ok": 10,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     45,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     85,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     125,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     165,
+     "Gorkiz & Matt Oliver",
+     "Sunfall (Extended Mix)"
+    ],
+    [
+     205,
+     "Borsky",
+     "How You Like It"
+    ],
+    [
+     245,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     285,
+     "Gorkiz & Matt Oliver",
+     "Sunfall (Extended Mix)"
+    ],
+    [
+     325,
+     "Arctic deep",
+     "Somewhere In Between (Nostalgic Mix)"
+    ],
+    [
+     365,
+     "SAINt JHN",
+     "Roses (Synthetic Disc Remix)"
+    ],
+    [
+     405,
+     "Stego",
+     "Pa-Ri-Ra-Pa"
+    ],
+    [
+     445,
+     "Alan Dixon",
+     "La Danza"
+    ],
+    [
+     485,
+     "AndreiD",
+     "Voyage (Remix)"
+    ],
+    [
+     525,
+     "AndreiD",
+     "Voyage (Remix)"
+    ],
+    [
+     565,
+     "Wham!",
+     "Everything She Wants"
+    ],
+    [
+     605,
+     "Digital Mess",
+     "White Crane"
+    ],
+    [
+     645,
+     "Digital Mess",
+     "White Crane"
+    ],
+    [
+     685,
+     "Digital Mess",
+     "White Crane"
+    ],
+    [
+     725,
+     "Digital Mess",
+     "White Crane"
+    ],
+    [
+     765,
+     "Digital Mess",
+     "White Crane"
+    ],
+    [
+     805,
+     "Digital Mess",
+     "White Crane"
+    ],
+    [
+     845,
+     "Digital Mess",
+     "White Crane"
+    ],
+    [
+     885,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     925,
+     "Digital Mess",
+     "Moon Frog"
+    ],
+    [
+     965,
+     "Ed Sheeran",
+     "Bad Habits"
+    ],
+    [
+     1005,
+     "Digital Mess",
+     "Moon Frog"
+    ],
+    [
+     1045,
+     "Digital Mess",
+     "Moon Frog"
+    ],
+    [
+     1085,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     1125,
+     "Raphael Siqueira, Gabriel Boni & Cool 7rack",
+     "Innerbloom (REMIX)"
+    ],
+    [
+     1165,
+     "Brett Jacobs",
+     "Law of Averages (Io Mulen Remix)"
+    ],
+    [
+     1205,
+     "Troy Parrish",
+     "I Wanna Be Free (Original Factory Mix)"
+    ],
+    [
+     1245,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     1285,
+     "Dantiez Saunderson",
+     "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+    ],
+    [
+     1325,
+     "Madness Ba",
+     "Anywhere"
+    ],
+    [
+     1365,
+     "Anton Make",
+     "Catollopa"
+    ],
+    [
+     1405,
+     "Anton Make",
+     "Catollopa"
+    ],
+    [
+     1445,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     1485,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     1525,
+     "Muzik By Oz",
+     "Rave On"
+    ],
+    [
+     1565,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     1605,
+     "Talking Heads",
+     "Psycho Killer (Dim Zach Edit)"
+    ],
+    [
+     1645,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1685,
+     "Talking Heads",
+     "Psycho Killer (Dim Zach Edit)"
+    ],
+    [
+     1725,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1765,
+     "Hans Zimmer",
+     "Grains of Sand"
+    ],
+    [
+     1805,
+     "Talking Heads",
+     "Psycho Killer (Dim Zach Edit)"
+    ],
+    [
+     1845,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1885,
+     "Talking Heads",
+     "Psycho Killer (Dim Zach Edit)"
+    ],
+    [
+     1925,
+     "Leichsen",
+     "The Void (Berdu Remix)"
+    ],
+    [
+     1965,
+     "Márk",
+     "Evolucion Infinita"
+    ],
+    [
+     2005,
+     "Kaipanta",
+     "Gritando"
+    ],
+    [
+     2045,
+     "AndreiD",
+     "Voyage (Remix)"
+    ],
+    [
+     2085,
+     "Jean Pierre Fässler",
+     "Nature's Lullaby"
+    ],
+    [
+     2125,
+     "Leichsen",
+     "The Void (Berdu Remix)"
+    ],
+    [
+     2165,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2205,
+     "Leichsen",
+     "The Void (Berdu Remix)"
+    ],
+    [
+     2245,
+     "KREAM & Millean.",
+     "What You've Done To Me (feat. Bemendé) [Extended Mix]"
+    ],
+    [
+     2285,
+     "Robin S.",
+     "Show Me Love (Original)"
+    ],
+    [
+     2325,
+     "Stephan Crown & EiZer G",
+     "Bouncing"
+    ],
+    [
+     2365,
+     "KREAM & Millean.",
+     "What You've Done To Me (feat. Bemendé) [Extended Mix]"
+    ],
+    [
+     2405,
+     "Kaosklap",
+     "Road to Nowhere"
+    ],
+    [
+     2445,
+     "Stephan Crown & EiZer G",
+     "Bouncing"
+    ],
+    [
+     2485,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2525,
+     "84 Avenue",
+     "Vanished"
+    ],
+    [
+     2565,
+     "84 Avenue",
+     "Vanished"
+    ],
+    [
+     2605,
+     "84 Avenue",
+     "Vanished"
+    ],
+    [
+     2645,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     2685,
+     "84 Avenue",
+     "Vanished"
+    ],
+    [
+     2725,
+     "84 Avenue",
+     "Vanished"
+    ],
+    [
+     2765,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     2805,
+     "Dj Afonso de Vic",
+     "Shake It"
+    ],
+    [
+     2845,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2885,
+     "Mr. Scruff",
+     "Get a Move On!"
+    ],
+    [
+     2925,
+     "Todd Terry",
+     "Babarabatiri (Tee's Unreleased Mix)"
+    ],
+    [
+     2965,
+     "Andrés Moris",
+     "Crusher (Redspace Remix)"
+    ],
+    [
+     3005,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     3045,
+     "BLR & POOK",
+     "Taj (Extended Mix)"
+    ],
+    [
+     3085,
+     "Dj Afonso de Vic",
+     "Shake It"
+    ],
+    [
+     3125,
+     "Gussy",
+     "Take It All"
+    ],
+    [
+     3165,
+     "The Shapeshifters",
+     "Lola's Theme (Vip)"
+    ],
+    [
+     3205,
+     "Kostya Outta",
+     "Chasing Highs"
+    ],
+    [
+     3245,
+     "Kostya Outta",
+     "Chasing Highs"
+    ],
+    [
+     3285,
+     "Kostya Outta",
+     "Chasing Highs"
+    ],
+    [
+     3325,
+     "SORA",
+     "Tropica Elec"
+    ],
+    [
+     3365,
+     "Kostya Outta",
+     "Chasing Highs"
+    ],
+    [
+     3405,
+     "Kostya Outta",
+     "Chasing Highs"
+    ],
+    [
+     3445,
+     "Carl Cox",
+     "I Want You (Josh Butler Remix - Mixed)"
+    ],
+    [
+     3485,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     3525,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 41.8
+}

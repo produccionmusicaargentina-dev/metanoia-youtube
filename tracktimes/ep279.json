@@ -1,0 +1,569 @@
+{
+ "ep": 279,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Calo Rondi",
+   "start": 0,
+   "times": [
+    0,
+    232,
+    465,
+    1105,
+    1545,
+    1865,
+    2105,
+    2425,
+    2865,
+    3305,
+    3585,
+    3905
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     45,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     85,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     125,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     165,
+     "matchy",
+     "Irreversible"
+    ],
+    [
+     205,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     245,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     285,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     325,
+     "Meeting Molly & Maze 28",
+     "Oceans in Between (Maze 28 Pres. Futura City Rework)"
+    ],
+    [
+     365,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     405,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     445,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     485,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     525,
+     "UncleFlexxx",
+     "SMS"
+    ],
+    [
+     565,
+     "Anton Borin (RU)",
+     "Under Heaven (Nacres Remix)"
+    ],
+    [
+     605,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     645,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     685,
+     "Maae",
+     "Descartes"
+    ],
+    [
+     725,
+     "Matteo Bruscagin & Visnadi",
+     "Drps Classic (Guy J Remix)"
+    ],
+    [
+     765,
+     "Matteo Bruscagin & Visnadi",
+     "Drps Classic (Guy J Remix)"
+    ],
+    [
+     805,
+     "Matteo Bruscagin & Visnadi",
+     "Drps Classic (Guy J Remix)"
+    ],
+    [
+     845,
+     "98U",
+     "Convergence (Sabura Remix)"
+    ],
+    [
+     885,
+     "Matteo Bruscagin & Visnadi",
+     "Drps Classic (Guy J Remix)"
+    ],
+    [
+     925,
+     "Matteo Bruscagin & Visnadi",
+     "Drps Classic (Guy J Remix)"
+    ],
+    [
+     965,
+     "Matteo Bruscagin & Visnadi",
+     "Drps Classic (Guy J Remix)"
+    ],
+    [
+     1005,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     1045,
+     "Matteo Bruscagin & Visnadi",
+     "Drps Classic (Guy J Remix)"
+    ],
+    [
+     1085,
+     "Chronical Deep",
+     "God's Play Piano"
+    ],
+    [
+     1125,
+     "R.EK & Natascha Polké",
+     "The Balance (Thomas Schwartz & Fausto Fanizza Club Mix)"
+    ],
+    [
+     1165,
+     "Kerri Chandler",
+     "Atmosphere (The Lost Dubs)"
+    ],
+    [
+     1205,
+     "R.EK & Natascha Polké",
+     "The Balance (Thomas Schwartz & Fausto Fanizza Club Mix)"
+    ],
+    [
+     1245,
+     "Zara Larsson & David Guetta",
+     "On My Love"
+    ],
+    [
+     1285,
+     "Jonas Blue & Wh0",
+     "Girl 2.0"
+    ],
+    [
+     1325,
+     "R.EK & Natascha Polké",
+     "The Balance (Thomas Schwartz & Fausto Fanizza Club Mix)"
+    ],
+    [
+     1365,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     1405,
+     "R.EK & Natascha Polké",
+     "The Balance (Thomas Schwartz & Fausto Fanizza Club Mix)"
+    ],
+    [
+     1445,
+     "R.EK & Natascha Polké",
+     "The Balance (Thomas Schwartz & Fausto Fanizza Club Mix)"
+    ],
+    [
+     1485,
+     "R.EK & Natascha Polké",
+     "The Balance (Thomas Schwartz & Fausto Fanizza Club Mix)"
+    ],
+    [
+     1525,
+     "R.EK & Natascha Polké",
+     "The Balance (Thomas Schwartz & Fausto Fanizza Club Mix)"
+    ],
+    [
+     1565,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1605,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1645,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1685,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1725,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1765,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1805,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1845,
+     "Glenn Morrison & Circulation",
+     "Instant Mayhem (Radio Mix)"
+    ],
+    [
+     1885,
+     "Circulation",
+     "Swank (Ruben Karapetyan Remix)"
+    ],
+    [
+     1925,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1965,
+     "Circulation",
+     "Swank (Ruben Karapetyan Remix)"
+    ],
+    [
+     2005,
+     "Circulation",
+     "Swank (Ruben Karapetyan Remix)"
+    ],
+    [
+     2045,
+     "Circulation",
+     "Swank (Ruben Karapetyan Remix)"
+    ],
+    [
+     2085,
+     "Circulation",
+     "Swank (Ruben Karapetyan Remix)"
+    ],
+    [
+     2125,
+     "Roberto Rodriguez & Robert Owens",
+     "Love & Peace"
+    ],
+    [
+     2165,
+     "Roberto Rodriguez & Robert Owens",
+     "Love & Peace"
+    ],
+    [
+     2205,
+     "Roberto Rodriguez & Robert Owens",
+     "Love & Peace"
+    ],
+    [
+     2245,
+     "Roberto Rodriguez & Robert Owens",
+     "Love & Peace"
+    ],
+    [
+     2285,
+     "Roberto Rodriguez & Robert Owens",
+     "Love & Peace"
+    ],
+    [
+     2325,
+     "Ali Bakgor",
+     "In a Dream"
+    ],
+    [
+     2365,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     2405,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     2445,
+     "Gui Boratto",
+     "Drink In Paris (feat. Lhana Marlet) [Dubfire Remix]"
+    ],
+    [
+     2485,
+     "Gui Boratto",
+     "Drink In Paris (feat. Lhana Marlet) [Dubfire Remix]"
+    ],
+    [
+     2525,
+     "Gui Boratto",
+     "Drink In Paris (feat. Lhana Marlet) [Dubfire Remix]"
+    ],
+    [
+     2565,
+     "Gui Boratto",
+     "Drink In Paris (feat. Lhana Marlet) [Dubfire Remix]"
+    ],
+    [
+     2605,
+     "Sound Remedy",
+     "Paradise"
+    ],
+    [
+     2645,
+     "Gui Boratto",
+     "Drink In Paris (feat. Lhana Marlet) [Dubfire Remix]"
+    ],
+    [
+     2685,
+     "Gui Boratto",
+     "Drink In Paris (feat. Lhana Marlet) [Dubfire Remix]"
+    ],
+    [
+     2725,
+     "DJ Yellow & Flowers and Sea Creatures",
+     "No One Gets Left Behind (Guy J Remake Mix)"
+    ],
+    [
+     2765,
+     "DJ Yellow & Flowers and Sea Creatures",
+     "No One Gets Left Behind (Guy J Remake Mix)"
+    ],
+    [
+     2805,
+     "DJ Yellow & Flowers and Sea Creatures",
+     "No One Gets Left Behind (Guy J Remake Mix)"
+    ],
+    [
+     2845,
+     "Gui Boratto",
+     "Drink In Paris (feat. Lhana Marlet) [Dubfire Remix]"
+    ],
+    [
+     2885,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     2925,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     2965,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3005,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3045,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3085,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3125,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3165,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3205,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3245,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     3285,
+     "Maze 28",
+     "Eureka"
+    ],
+    [
+     3325,
+     "Sebastian Busto",
+     "December (Dmitry Molosh Remix)"
+    ],
+    [
+     3365,
+     "Sebastian Busto",
+     "December (Dmitry Molosh Remix)"
+    ],
+    [
+     3405,
+     "Cybordelics",
+     "Adventures of Dama (feat. James Davis) [Bodo Felusch-Gimme a Beat Mix]"
+    ],
+    [
+     3445,
+     "Sebastian Busto",
+     "December (Dmitry Molosh Remix)"
+    ],
+    [
+     3485,
+     "Sebastian Busto",
+     "December (Dmitry Molosh Remix)"
+    ],
+    [
+     3525,
+     "Sebastian Busto",
+     "December (Dmitry Molosh Remix)"
+    ],
+    [
+     3565,
+     "Sebastian Busto",
+     "December (Dmitry Molosh Remix)"
+    ],
+    [
+     3605,
+     "Ruben Karapetyan & Maze 28",
+     "Cosmic Dot (Cid Inc. Remix)"
+    ],
+    [
+     3645,
+     "The Ones",
+     "Flawless (ATOC Re-Remix)"
+    ],
+    [
+     3685,
+     "Ruben Karapetyan & Maze 28",
+     "Cosmic Dot"
+    ],
+    [
+     3725,
+     "Ruben Karapetyan & Maze 28",
+     "Cosmic Dot (Cid Inc. Remix)"
+    ],
+    [
+     3765,
+     "Ruben Karapetyan & Maze 28",
+     "Cosmic Dot (Cid Inc. Remix)"
+    ],
+    [
+     3805,
+     "Ruben Karapetyan & Maze 28",
+     "Cosmic Dot (Cid Inc. Remix)"
+    ],
+    [
+     3845,
+     "Ruben Karapetyan & Maze 28",
+     "Cosmic Dot (Cid Inc. Remix)"
+    ],
+    [
+     3885,
+     "Ruben Karapetyan & Maze 28",
+     "Cosmic Dot (Cid Inc. Remix)"
+    ],
+    [
+     3925,
+     "Kazko",
+     "Last Runner (Weird Sounding Dude Remix)"
+    ],
+    [
+     3965,
+     "Dylan Warren",
+     "Emphasis"
+    ],
+    [
+     4005,
+     "Kazko",
+     "Last Runner (Weird Sounding Dude Remix)"
+    ],
+    [
+     4045,
+     "Kazko",
+     "Last Runner (Weird Sounding Dude Remix)"
+    ],
+    [
+     4085,
+     "Kazko",
+     "Last Runner (Weird Sounding Dude Remix)"
+    ],
+    [
+     4125,
+     "Kazko",
+     "Last Runner (Weird Sounding Dude Remix)"
+    ],
+    [
+     4165,
+     "Mr. Gun",
+     "Better"
+    ],
+    [
+     4205,
+     "DeBarge",
+     "Rhythm of the Night"
+    ],
+    [
+     4245,
+     "Billie Eilish x Khalid",
+     "Lovely (Brian SA Amapiano Remix)"
+    ],
+    [
+     4285,
+     "CyberChrome",
+     "Astral Ascension"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 50.2
+}
