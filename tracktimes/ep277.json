@@ -1,0 +1,973 @@
+{
+ "ep": 277,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    585,
+    985,
+    1265,
+    1665,
+    1825,
+    2105,
+    2225,
+    2705,
+    3025,
+    3425,
+    3545
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Allies for Everyone & Miyagi",
+     "Humanize"
+    ],
+    [
+     45,
+     "Kiky Pop",
+     "Temet"
+    ],
+    [
+     85,
+     "Allies for Everyone & Miyagi",
+     "Humanize"
+    ],
+    [
+     125,
+     "Allies for Everyone & Miyagi",
+     "Humanize"
+    ],
+    [
+     165,
+     "Allies for Everyone & Miyagi",
+     "Humanize"
+    ],
+    [
+     205,
+     "Allies for Everyone & Miyagi",
+     "Humanize"
+    ],
+    [
+     245,
+     "Allies for Everyone & Miyagi",
+     "Humanize"
+    ],
+    [
+     285,
+     "Allies for Everyone & Miyagi",
+     "Humanize"
+    ],
+    [
+     325,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     365,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     405,
+     "Jon.K",
+     "Paradise"
+    ],
+    [
+     445,
+     "Purple Disco Machine & The Magician",
+     "All My Life"
+    ],
+    [
+     485,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     525,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     565,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     605,
+     "Tomas Garcia",
+     "The Beginning"
+    ],
+    [
+     645,
+     "Tomas Garcia",
+     "The Beginning"
+    ],
+    [
+     685,
+     "Tomas Garcia",
+     "The Beginning"
+    ],
+    [
+     725,
+     "Tomas Garcia",
+     "The Beginning"
+    ],
+    [
+     765,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     805,
+     "Tomas Garcia",
+     "The Beginning"
+    ],
+    [
+     845,
+     "Tomas Garcia",
+     "The Beginning"
+    ],
+    [
+     885,
+     "Tomas Garcia",
+     "The Beginning"
+    ],
+    [
+     925,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     965,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1005,
+     "Cary Crank & OBL",
+     "Philadelphia"
+    ],
+    [
+     1045,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     1085,
+     "Tracey K",
+     "The Cure & the Cause (Inspired Edit) [feat. Fish Go Deep] [Dennis Ferrer Remix]"
+    ],
+    [
+     1125,
+     "Cary Crank & OBL",
+     "Philadelphia"
+    ],
+    [
+     1165,
+     "Rob Rhythm",
+     "My Bed (feat. DH)"
+    ],
+    [
+     1205,
+     "Cary Crank & OBL",
+     "Philadelphia"
+    ],
+    [
+     1245,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     1285,
+     "Cary Crank & Mary Lean",
+     "Fight My Fears (Gai Barone Remix)"
+    ],
+    [
+     1325,
+     "Adam Ten",
+     "I Never Knew"
+    ],
+    [
+     1365,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     1405,
+     "Cary Crank & Mary Lean",
+     "Fight My Fears (Gai Barone Remix)"
+    ],
+    [
+     1445,
+     "Cary Crank & Mary Lean",
+     "Fight My Fears (Gai Barone Remix)"
+    ],
+    [
+     1485,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     1525,
+     "Cary Crank & Mary Lean",
+     "Fight My Fears (Gai Barone Remix)"
+    ],
+    [
+     1565,
+     "Cary Crank & Mary Lean",
+     "Fight My Fears (Gai Barone Remix)"
+    ],
+    [
+     1605,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     1645,
+     "Christian Burns & Krismi",
+     "Strangers (Krismi Remix)"
+    ],
+    [
+     1685,
+     "PIETRO (BR)",
+     "Opas"
+    ],
+    [
+     1725,
+     "Sergio Del Lago",
+     "Your Help!"
+    ],
+    [
+     1765,
+     "PIETRO (BR)",
+     "Opas"
+    ],
+    [
+     1805,
+     "Manjit Makhni",
+     "Technobot"
+    ],
+    [
+     1845,
+     "Dsnt Matter & Ali Bakgor",
+     "Aliens Attack (Extended Mix)"
+    ],
+    [
+     1885,
+     "Dsnt Matter & Ali Bakgor",
+     "Aliens Attack (Extended Mix)"
+    ],
+    [
+     1925,
+     "Dsnt Matter & Ali Bakgor",
+     "Aliens Attack (Extended Mix)"
+    ],
+    [
+     1965,
+     "Dsnt Matter & Ali Bakgor",
+     "Aliens Attack (Extended Mix)"
+    ],
+    [
+     2005,
+     "Adam Ten & Rafael",
+     "Beat Goes On"
+    ],
+    [
+     2045,
+     "Flight Facilities",
+     "Stand Still (Mario Basanov Remix) [feat. Micky Green]"
+    ],
+    [
+     2085,
+     "Adam Ten & Volkoder",
+     "Got Me Crazy"
+    ],
+    [
+     2125,
+     "Ismael Rivas & Agustina Ortin",
+     "Azahar"
+    ],
+    [
+     2165,
+     "Ismael Rivas & Agustina Ortin",
+     "Azahar"
+    ],
+    [
+     2205,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     2245,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2285,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2325,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2365,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2405,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     2445,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2485,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2525,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2565,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2605,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2645,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2685,
+     "Mike Griego",
+     "Placebo"
+    ],
+    [
+     2725,
+     "Gabriel & Dresden",
+     "The Clearing"
+    ],
+    [
+     2765,
+     "Gabriel & Dresden",
+     "The Clearing"
+    ],
+    [
+     2805,
+     "Low Orbit Satellite",
+     "Bulbulla"
+    ],
+    [
+     2845,
+     "Klangphonics",
+     "Fairytale Of Berlin"
+    ],
+    [
+     2885,
+     "Gabriel & Dresden",
+     "The Clearing"
+    ],
+    [
+     2925,
+     "Gabriel & Dresden",
+     "The Clearing"
+    ],
+    [
+     2965,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     3005,
+     "Jazzy",
+     "Giving Me"
+    ],
+    [
+     3045,
+     "Agustin Giri & Last Men On Earth",
+     "Sentir"
+    ],
+    [
+     3085,
+     "Agustin Giri & Last Men On Earth",
+     "Sentir"
+    ],
+    [
+     3125,
+     "Agustin Giri & Last Men On Earth",
+     "Sentir"
+    ],
+    [
+     3165,
+     "Agustin Giri & Last Men On Earth",
+     "Sentir"
+    ],
+    [
+     3205,
+     "Agustin Giri & Last Men On Earth",
+     "Sentir"
+    ],
+    [
+     3245,
+     "Agustin Giri & Last Men On Earth",
+     "Sentir"
+    ],
+    [
+     3285,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     3325,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     3365,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3405,
+     "ZHU",
+     "NEW SHOES"
+    ],
+    [
+     3445,
+     "Malov & VICIUS",
+     "Melody Rises"
+    ],
+    [
+     3485,
+     "Malov & VICIUS",
+     "Melody Rises"
+    ],
+    [
+     3525,
+     "Social Star",
+     "Puntícora"
+    ],
+    [
+     3565,
+     "Vakabular",
+     "Skatman"
+    ],
+    [
+     3605,
+     "Vakabular",
+     "Skatman"
+    ],
+    [
+     3645,
+     "Vakabular",
+     "Skatman"
+    ],
+    [
+     3685,
+     "Loopy Traxx",
+     "Walking Under the Moonlight"
+    ],
+    [
+     3725,
+     "Vakabular",
+     "Skatman"
+    ],
+    [
+     3765,
+     "Vakabular",
+     "Skatman"
+    ],
+    [
+     3805,
+     "Habib Alberto",
+     "Aria [Argy & Omnya RMX]"
+    ],
+    [
+     3845,
+     "Vakabular",
+     "Skatman"
+    ]
+   ]
+  },
+  {
+   "artist": "Alan Dorve",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    665,
+    945,
+    1305,
+    1505,
+    1745,
+    1985,
+    2425,
+    2505,
+    2665,
+    3025,
+    3185
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     45,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     85,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     125,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     165,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     205,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     245,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     285,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     325,
+     "Djolee & Marvio (AR)",
+     "Mass Controller (feat. Apo Lucia)"
+    ],
+    [
+     365,
+     "Alberto",
+     "Phantom Express"
+    ],
+    [
+     405,
+     "Alphadog",
+     "I Can Feel You"
+    ],
+    [
+     445,
+     "Alphadog",
+     "I Can Feel You"
+    ],
+    [
+     485,
+     "Alphadog",
+     "I Can Feel You"
+    ],
+    [
+     525,
+     "Alphadog",
+     "I Can Feel You"
+    ],
+    [
+     565,
+     "Alphadog",
+     "I Can Feel You"
+    ],
+    [
+     605,
+     "Alphadog",
+     "I Can Feel You"
+    ],
+    [
+     645,
+     "Alphadog",
+     "I Can Feel You"
+    ],
+    [
+     685,
+     "Ivan Masa",
+     "Invidia"
+    ],
+    [
+     725,
+     "Ivan Masa",
+     "Invidia"
+    ],
+    [
+     765,
+     "Ivan Masa",
+     "Invidia"
+    ],
+    [
+     805,
+     "Ivan Masa",
+     "Invidia"
+    ],
+    [
+     845,
+     "Ivan Masa",
+     "Invidia"
+    ],
+    [
+     885,
+     "Ivan Masa",
+     "Invidia"
+    ],
+    [
+     925,
+     "Ivan Masa",
+     "Invidia"
+    ],
+    [
+     965,
+     "Xinobi & Meta_",
+     "The Stars (DJEFF Remix)"
+    ],
+    [
+     1005,
+     "Dj Piligrim",
+     "Дед на стиле"
+    ],
+    [
+     1045,
+     "Xinobi & Meta_",
+     "The Stars (DJEFF Remix)"
+    ],
+    [
+     1085,
+     "Xinobi & Meta_",
+     "The Stars"
+    ],
+    [
+     1125,
+     "Xinobi & Meta_",
+     "The Stars (Misha Remix)"
+    ],
+    [
+     1165,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1205,
+     "Brothertiger",
+     "Future Splendors"
+    ],
+    [
+     1245,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     1285,
+     "Xinobi & Meta_",
+     "The Stars"
+    ],
+    [
+     1325,
+     "Aria & Juanito State",
+     "Doïa"
+    ],
+    [
+     1365,
+     "Aria & Juanito State",
+     "Doïa"
+    ],
+    [
+     1405,
+     "Arctic deep",
+     "Somewhere In Between (Nostalgic Mix)"
+    ],
+    [
+     1445,
+     "Aria & Juanito State",
+     "Doïa"
+    ],
+    [
+     1485,
+     "Arctic deep",
+     "Somewhere In Between (Nostalgic Mix)"
+    ],
+    [
+     1525,
+     "Pavel Petrov",
+     "Cosmica"
+    ],
+    [
+     1565,
+     "Pavel Petrov",
+     "Cosmica"
+    ],
+    [
+     1605,
+     "Pavel Petrov",
+     "Cosmica"
+    ],
+    [
+     1645,
+     "Pavel Petrov",
+     "Cosmica"
+    ],
+    [
+     1685,
+     "Pavel Petrov",
+     "Cosmica"
+    ],
+    [
+     1725,
+     "Pavel Petrov",
+     "Cosmica"
+    ],
+    [
+     1765,
+     "Slove & David Shaw and the Beat",
+     "Special Places Damon Jee Remix Director's cut"
+    ],
+    [
+     1805,
+     "Slove & David Shaw and the Beat",
+     "Special Places Damon Jee Remix Director's cut"
+    ],
+    [
+     1845,
+     "Slove & David Shaw and the Beat",
+     "Special Places Damon Jee Remix Director's cut"
+    ],
+    [
+     1885,
+     "Slove & David Shaw and the Beat",
+     "Special Places Damon Jee Remix Director's cut"
+    ],
+    [
+     1925,
+     "Slove & David Shaw and the Beat",
+     "Special Places Damon Jee Remix Director's cut"
+    ],
+    [
+     1965,
+     "Slove & David Shaw and the Beat",
+     "Special Places Damon Jee Remix Director's cut"
+    ],
+    [
+     2005,
+     "Mowree",
+     "Echoes of the Night"
+    ],
+    [
+     2045,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     2085,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     2125,
+     "Mowree",
+     "Echoes of the Night"
+    ],
+    [
+     2165,
+     "BLR & POOK",
+     "Taj (Extended Mix)"
+    ],
+    [
+     2205,
+     "Kerri Chandler",
+     "Atmosphere (The Lost Dubs)"
+    ],
+    [
+     2245,
+     "OTIOT",
+     "Let The People Shout"
+    ],
+    [
+     2285,
+     "Nilton Garcia Dos Santos",
+     "tok tok bata na porta"
+    ],
+    [
+     2325,
+     "OTIOT",
+     "Let The People Shout"
+    ],
+    [
+     2365,
+     "Tekknaut",
+     "Dry Signal"
+    ],
+    [
+     2405,
+     "NesGreen",
+     "Say It Right"
+    ],
+    [
+     2445,
+     "Felix Nova",
+     "1001 Nights"
+    ],
+    [
+     2485,
+     "Felix Nova",
+     "1001 Nights"
+    ],
+    [
+     2525,
+     "Pysh",
+     "Data Loss"
+    ],
+    [
+     2565,
+     "Pysh",
+     "Data Loss"
+    ],
+    [
+     2605,
+     "Pysh",
+     "Data Loss"
+    ],
+    [
+     2645,
+     "Pysh",
+     "Data Loss"
+    ],
+    [
+     2685,
+     "Sasha Carassi",
+     "Memoria"
+    ],
+    [
+     2725,
+     "Sasha Carassi",
+     "Memoria"
+    ],
+    [
+     2765,
+     "Sasha Carassi",
+     "Memoria"
+    ],
+    [
+     2805,
+     "Sasha Carassi",
+     "Memoria"
+    ],
+    [
+     2845,
+     "Sasha Carassi",
+     "Memoria"
+    ],
+    [
+     2885,
+     "Sasha Carassi",
+     "Memoria"
+    ],
+    [
+     2925,
+     "Sasha Carassi",
+     "Memoria"
+    ],
+    [
+     2965,
+     "Mark Hoffen & Bittermind",
+     "WTF"
+    ],
+    [
+     3005,
+     "Mark Hoffen & Bittermind",
+     "WTF"
+    ],
+    [
+     3045,
+     "Zuccasam",
+     "Don't Know (Luke Brancaccio Remix)"
+    ],
+    [
+     3085,
+     "Zuccasam",
+     "Don't Know (Luke Brancaccio Remix)"
+    ],
+    [
+     3125,
+     "Zuccasam",
+     "Don't Know (Luke Brancaccio Remix)"
+    ],
+    [
+     3165,
+     "Zuccasam",
+     "Don't Know (Luke Brancaccio Remix)"
+    ],
+    [
+     3205,
+     "Karpovich & TAKNADO",
+     "Na Zare (Radio Edit)"
+    ],
+    [
+     3245,
+     "Karpovich & TAKNADO",
+     "Na Zare (Radio Edit)"
+    ],
+    [
+     3285,
+     "Karpovich & TAKNADO",
+     "Na Zare (Radio Edit)"
+    ],
+    [
+     3365,
+     "Karpovich & TAKNADO",
+     "Na Zare (Radio Edit)"
+    ],
+    [
+     3405,
+     "Karpovich & TAKNADO",
+     "Na Zare (Radio Edit)"
+    ],
+    [
+     3445,
+     "Karpovich & TAKNADO",
+     "Na Zare (Radio Edit)"
+    ],
+    [
+     3485,
+     "Karpovich & TAKNADO",
+     "Na Zare (Radio Edit)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 87.0
+}

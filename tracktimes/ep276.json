@@ -1,0 +1,924 @@
+{
+ "ep": 276,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Edson Abreu",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    665,
+    945,
+    1012,
+    1078,
+    1145,
+    2185,
+    2585,
+    2905,
+    3265,
+    3705
+   ],
+   "ok": 10,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "GMJ",
+     "Mystic Sea (Imran Khan Remix)"
+    ],
+    [
+     45,
+     "GMJ",
+     "Mystic Sea (Imran Khan Remix)"
+    ],
+    [
+     85,
+     "GMJ",
+     "Mystic Sea (Imran Khan Remix)"
+    ],
+    [
+     125,
+     "GMJ",
+     "Mystic Sea (Imran Khan Remix)"
+    ],
+    [
+     165,
+     "GMJ",
+     "Mystic Sea (Imran Khan Remix)"
+    ],
+    [
+     205,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     245,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     285,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     325,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     365,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     405,
+     "Township Rebellion",
+     "Ramses"
+    ],
+    [
+     445,
+     "Luciano Elvira",
+     "Dudemile (Kyotto Remix)"
+    ],
+    [
+     485,
+     "Luciano Elvira",
+     "Dudemile (Kyotto Remix)"
+    ],
+    [
+     525,
+     "Novak",
+     "Frenchy"
+    ],
+    [
+     565,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     605,
+     "Pando G",
+     "Glory To The Machine (Pando 93 Mix)"
+    ],
+    [
+     645,
+     "Spiky Cactus",
+     "No Limits"
+    ],
+    [
+     685,
+     "Rockka & VegaZ SL",
+     "Ntropy (Kyotto Remix)"
+    ],
+    [
+     725,
+     "Crystal Waters & Richey Profond",
+     "Gypsy Woman (Richey Profond Radio Edit)"
+    ],
+    [
+     765,
+     "Starkato",
+     "Python"
+    ],
+    [
+     805,
+     "Rockka & VegaZ SL",
+     "Ntropy (Kyotto Remix)"
+    ],
+    [
+     845,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     885,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     925,
+     "Rockka & VegaZ SL",
+     "Ntropy (Kyotto Remix)"
+    ],
+    [
+     965,
+     "Chris Doppler",
+     "Arise"
+    ],
+    [
+     1005,
+     "Vujadejunky",
+     "ISO Happyness"
+    ],
+    [
+     1045,
+     "Chris Doppler",
+     "Arise"
+    ],
+    [
+     1085,
+     "Chris Doppler",
+     "Arise"
+    ],
+    [
+     1125,
+     "Chris Doppler",
+     "Arise"
+    ],
+    [
+     1165,
+     "dannow",
+     "ALONE"
+    ],
+    [
+     1205,
+     "Vortex",
+     "Sandstorm Synth"
+    ],
+    [
+     1325,
+     "Morse St.",
+     "Breathe"
+    ],
+    [
+     1365,
+     "Daywork",
+     "G-Code"
+    ],
+    [
+     1565,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     1605,
+     "D'vine Brothers, Mr Shane SA & Dj Bakk3",
+     "Kuzolunga"
+    ],
+    [
+     1645,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     1685,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     1725,
+     "Michael A",
+     "Impact"
+    ],
+    [
+     1765,
+     "SQWOZ BAB",
+     "WOMANIZER"
+    ],
+    [
+     1805,
+     "D'vine Brothers, Mr Shane SA & Dj Bakk3",
+     "Kuzolunga"
+    ],
+    [
+     1845,
+     "Inland Knights",
+     "Deep In"
+    ],
+    [
+     1885,
+     "Blagoj Rambabov",
+     "Right to Be Wrong"
+    ],
+    [
+     1925,
+     "DJ Reimers",
+     "Shake That"
+    ],
+    [
+     1965,
+     "R3cycle & Roy Lebens",
+     "Babylon"
+    ],
+    [
+     2005,
+     "R3cycle & Roy Lebens",
+     "Babylon"
+    ],
+    [
+     2045,
+     "R3cycle & Roy Lebens",
+     "Babylon"
+    ],
+    [
+     2085,
+     "Gareth Stirling",
+     "Wallop"
+    ],
+    [
+     2125,
+     "R3cycle & Roy Lebens",
+     "Babylon"
+    ],
+    [
+     2165,
+     "Chymamusique",
+     "We Are To Be (feat. Kaylow) [Main Mix]"
+    ],
+    [
+     2205,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2245,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2285,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2325,
+     "Shouse",
+     "Love Tonight"
+    ],
+    [
+     2365,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2405,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2445,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2485,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2525,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2565,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2605,
+     "Dmitry Molosh",
+     "2702"
+    ],
+    [
+     2645,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     2685,
+     "ZuluMafia & Coco Moloi",
+     "Izikhalo"
+    ],
+    [
+     2725,
+     "Dmitry Molosh",
+     "2702"
+    ],
+    [
+     2765,
+     "Dmitry Molosh",
+     "2702"
+    ],
+    [
+     2805,
+     "Dmitry Molosh",
+     "2702"
+    ],
+    [
+     2845,
+     "Dmitry Molosh",
+     "2702"
+    ],
+    [
+     2885,
+     "BLIZKEY",
+     "Горы (Remix)"
+    ],
+    [
+     2925,
+     "Simon Vuarambon",
+     "Meco"
+    ],
+    [
+     2965,
+     "220 KID & GRACEY",
+     "Don’t Need Love"
+    ],
+    [
+     3005,
+     "220 KID & GRACEY",
+     "Don’t Need Love"
+    ],
+    [
+     3045,
+     "Simon Vuarambon",
+     "Meco"
+    ],
+    [
+     3085,
+     "Kirenna",
+     "Night in Tokyo"
+    ],
+    [
+     3125,
+     "ImAman",
+     "My Eyes"
+    ],
+    [
+     3165,
+     "Simon Vuarambon",
+     "Meco"
+    ],
+    [
+     3205,
+     "Simon Vuarambon",
+     "Meco"
+    ],
+    [
+     3245,
+     "Blake Jarrell",
+     "Camarilla Pivots (Das Pharaoh Remix) [Mixed]"
+    ],
+    [
+     3285,
+     "Jamie Stevens & GMJ",
+     "Becoming"
+    ],
+    [
+     3325,
+     "Jamie Stevens & GMJ",
+     "Becoming"
+    ],
+    [
+     3365,
+     "Jamie Stevens & GMJ",
+     "Becoming"
+    ],
+    [
+     3405,
+     "Jamie Stevens & GMJ",
+     "Becoming"
+    ],
+    [
+     3445,
+     "Jamie Stevens & GMJ",
+     "Becoming"
+    ],
+    [
+     3485,
+     "Jamie Stevens & GMJ",
+     "Becoming"
+    ],
+    [
+     3525,
+     "Jamie Stevens & GMJ",
+     "Becoming"
+    ],
+    [
+     3725,
+     "White Trash Kids",
+     "Heart Shaped Box (Remix)"
+    ],
+    [
+     3765,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     3845,
+     "Andme & Bastian",
+     "Step Out"
+    ],
+    [
+     3885,
+     "Villablanca",
+     "One (More Time RMX)"
+    ]
+   ]
+  },
+  {
+   "artist": "Isadora",
+   "start": 0,
+   "times": [
+    0,
+    145,
+    545,
+    705,
+    1185,
+    1425,
+    1745,
+    2145,
+    2385,
+    3145
+   ],
+   "ok": 10,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     45,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     85,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     125,
+     "Meeting Molly",
+     "Unison (Intro Mix)"
+    ],
+    [
+     165,
+     "Pimi",
+     "Hope (Juan Deminicis Remix)"
+    ],
+    [
+     205,
+     "Pimi",
+     "Hope (Juan Deminicis Remix)"
+    ],
+    [
+     245,
+     "Pimi",
+     "Hope (Juan Deminicis Remix)"
+    ],
+    [
+     285,
+     "ARMASO",
+     "What If You Can"
+    ],
+    [
+     325,
+     "Pimi",
+     "Hope (Juan Deminicis Remix)"
+    ],
+    [
+     365,
+     "Pimi",
+     "Hope (Juan Deminicis Remix)"
+    ],
+    [
+     405,
+     "Pimi",
+     "Hope (Juan Deminicis Remix)"
+    ],
+    [
+     445,
+     "Chronical Deep",
+     "One Love (Clapback Mix)"
+    ],
+    [
+     485,
+     "RenhaL",
+     "Souvenir Brûlant"
+    ],
+    [
+     525,
+     "RenhaL",
+     "Souvenir Brûlant"
+    ],
+    [
+     565,
+     "Rodrigo Pochelu",
+     "Loki"
+    ],
+    [
+     605,
+     "Rodrigo Pochelu",
+     "Loki"
+    ],
+    [
+     645,
+     "RenhaL",
+     "Souvenir Brûlant"
+    ],
+    [
+     685,
+     "Rodrigo Pochelu",
+     "Loki"
+    ],
+    [
+     725,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     765,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     805,
+     "Kid Fonque & Jonny Miller",
+     "Tshinela  (feat. Khensy & Fernando Damon) [Fka Mash Re-Glitch]"
+    ],
+    [
+     845,
+     "Kid Fonque & Jonny Miller",
+     "Tshinela  (feat. Khensy & Fernando Damon) [Fka Mash Re-Glitch]"
+    ],
+    [
+     885,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     925,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     965,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     1005,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     1045,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     1085,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     1125,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     1165,
+     "Forty Cats",
+     "U-Train (Freedo Mosho Remix)"
+    ],
+    [
+     1205,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     1245,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     1285,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     1325,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     1365,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     1405,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     1445,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1485,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1525,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1565,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1605,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1645,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1685,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1725,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1765,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     1805,
+     "Gorkiz & Mind Echoes",
+     "Holding You (Juan Ibañez Remix)"
+    ],
+    [
+     1845,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     1885,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     1925,
+     "Sting",
+     "Desert Rose (Cafe De Anatolia Remix) [Mixed]"
+    ],
+    [
+     1965,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     2005,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     2045,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     2085,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     2125,
+     "Andrés Moris",
+     "Crusher"
+    ],
+    [
+     2165,
+     "Luciano Scheffer",
+     "Tiefenthal (Juan Lagisquet Remix)"
+    ],
+    [
+     2205,
+     "Luciano Scheffer",
+     "Tiefenthal (Juan Lagisquet Remix)"
+    ],
+    [
+     2245,
+     "Luciano Scheffer",
+     "Tiefenthal (Juan Lagisquet Remix)"
+    ],
+    [
+     2285,
+     "Luciano Scheffer",
+     "Tiefenthal (Juan Lagisquet Remix)"
+    ],
+    [
+     2325,
+     "Luciano Scheffer",
+     "Tiefenthal (Juan Lagisquet Remix)"
+    ],
+    [
+     2365,
+     "Luciano Scheffer",
+     "Tiefenthal (Juan Lagisquet Remix)"
+    ],
+    [
+     2405,
+     "Rocio Portillo & Unusual Soul",
+     "Mirage III"
+    ],
+    [
+     2445,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     2485,
+     "Kudbeu & Kana",
+     "The Groove"
+    ],
+    [
+     2525,
+     "Rocio Portillo & Unusual Soul",
+     "Mirage III"
+    ],
+    [
+     2565,
+     "Rocio Portillo & Unusual Soul",
+     "Mirage III"
+    ],
+    [
+     2605,
+     "Rocio Portillo & Unusual Soul",
+     "Mirage III"
+    ],
+    [
+     2645,
+     "Rocio Portillo & Unusual Soul",
+     "Mirage III"
+    ],
+    [
+     2685,
+     "Kudbeu & Kana",
+     "The Groove"
+    ],
+    [
+     2725,
+     "Rocio Portillo & Unusual Soul",
+     "Mirage III"
+    ],
+    [
+     2765,
+     "Joey Harmless",
+     "So Shady"
+    ],
+    [
+     2805,
+     "EDM METAVERSE",
+     "Gravity of meditation"
+    ],
+    [
+     2845,
+     "Fo-Tis",
+     "Cassiopeia (Radio Edit)"
+    ],
+    [
+     2885,
+     "Partenaire",
+     "Physical Objects"
+    ],
+    [
+     2925,
+     "Partenaire",
+     "Physical Objects"
+    ],
+    [
+     2965,
+     "Partenaire",
+     "Physical Objects"
+    ],
+    [
+     3005,
+     "Partenaire",
+     "Physical Objects"
+    ],
+    [
+     3045,
+     "Partenaire",
+     "Physical Objects"
+    ],
+    [
+     3085,
+     "Partenaire",
+     "Physical Objects"
+    ],
+    [
+     3125,
+     "Partenaire",
+     "Physical Objects"
+    ],
+    [
+     3165,
+     "Meeting Molly",
+     "Arabesca (Jelly For The Babies Remix)"
+    ],
+    [
+     3205,
+     "Meeting Molly",
+     "Arabesca (Jelly For The Babies Remix)"
+    ],
+    [
+     3245,
+     "Shouse",
+     "Love Tonight"
+    ],
+    [
+     3285,
+     "Cameron Jack",
+     "The Vision (Mixed)"
+    ],
+    [
+     3325,
+     "Cameron Jack",
+     "The Vision (Mixed)"
+    ],
+    [
+     3365,
+     "Meeting Molly",
+     "Arabesca (Jelly For The Babies Remix)"
+    ],
+    [
+     3405,
+     "Cameron Jack",
+     "The Vision (Mixed)"
+    ],
+    [
+     3445,
+     "Hernán Cattáneo, Hicky & Kalo, Guy Mantzur & Chicola",
+     "Distant Memories (Guy Mantzur & Chicola Remix)"
+    ],
+    [
+     3485,
+     "Ohmme",
+     "Little Helper 341-5"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 80.1
+}
