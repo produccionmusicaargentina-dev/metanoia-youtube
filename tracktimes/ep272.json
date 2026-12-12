@@ -1,0 +1,604 @@
+{
+ "ep": 272,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    545,
+    665,
+    905,
+    1265,
+    1505,
+    1745,
+    2025,
+    2425,
+    2545,
+    2905,
+    3185,
+    3425,
+    3745,
+    3945,
+    4145,
+    4545
+   ],
+   "ok": 17,
+   "n": 17,
+   "escuchado": [
+    [
+     5,
+     "Jos & Eli",
+     "Sieders (Edit)"
+    ],
+    [
+     45,
+     "Jos & Eli",
+     "Sieders (Edit)"
+    ],
+    [
+     85,
+     "Jos & Eli",
+     "Sieders (Edit)"
+    ],
+    [
+     125,
+     "Harry Ley",
+     "Intermittent"
+    ],
+    [
+     165,
+     "Dimitri Nakov, Curol & Tolex",
+     "Elysium"
+    ],
+    [
+     205,
+     "Jos & Eli",
+     "Sieders (Edit)"
+    ],
+    [
+     245,
+     "Jos & Eli",
+     "Sieders (Edit)"
+    ],
+    [
+     285,
+     "Jos & Eli",
+     "Sieders (Edit)"
+    ],
+    [
+     325,
+     "Harry Ley",
+     "Intermittent"
+    ],
+    [
+     365,
+     "Jos & Eli",
+     "Sieders (Edit)"
+    ],
+    [
+     405,
+     "Harold Faltermeyer",
+     "Axel F (Extended Version)"
+    ],
+    [
+     445,
+     "The Phunky Physicists",
+     "Osmotic Flow"
+    ],
+    [
+     485,
+     "The Doobie Brothers",
+     "Long Train Runnin' (Full Guitar Mix)"
+    ],
+    [
+     525,
+     "leonography",
+     "Fading Polaroids"
+    ],
+    [
+     565,
+     "Musumeci",
+     "Defender"
+    ],
+    [
+     605,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     645,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     685,
+     "Oliver Koletzki",
+     "Finding Love (Temple Tears Remix)"
+    ],
+    [
+     725,
+     "Martik C",
+     "Hands"
+    ],
+    [
+     765,
+     "Oliver Koletzki",
+     "Finding Love (Temple Tears Remix)"
+    ],
+    [
+     805,
+     "Oliver Koletzki",
+     "Finding Love (Temple Tears Remix)"
+    ],
+    [
+     845,
+     "Oliver Koletzki",
+     "Finding Love (Temple Tears Remix)"
+    ],
+    [
+     885,
+     "Oliver Koletzki",
+     "Finding Love (Temple Tears Remix)"
+    ],
+    [
+     925,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     965,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     1005,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     1045,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     1085,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     1125,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     1165,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     1205,
+     "NiX",
+     "Shambala"
+    ],
+    [
+     1245,
+     "mostafa ryad",
+     "The Industry 911, Pt. 3"
+    ],
+    [
+     1285,
+     "Atóm (IE)",
+     "Embracing Change (AYA003 Mix Edit)"
+    ],
+    [
+     1325,
+     "Atóm (IE)",
+     "Embracing Change"
+    ],
+    [
+     1365,
+     "Atóm (IE)",
+     "Embracing Change"
+    ],
+    [
+     1405,
+     "Atóm (IE)",
+     "Embracing Change"
+    ],
+    [
+     1445,
+     "mostafa ryad",
+     "The Industry 911, Pt. 3"
+    ],
+    [
+     1485,
+     "Enrico Sangiuliano",
+     "Astral Projection"
+    ],
+    [
+     1525,
+     "Kastis Torrau & Arnas D",
+     "Take Over"
+    ],
+    [
+     1565,
+     "Kastis Torrau & Arnas D",
+     "Take Over"
+    ],
+    [
+     1605,
+     "Artemis Glance",
+     "Earth Dreams"
+    ],
+    [
+     1645,
+     "Kastis Torrau & Arnas D",
+     "Take Over"
+    ],
+    [
+     1685,
+     "Kastis Torrau & Arnas D",
+     "Take Over"
+    ],
+    [
+     1725,
+     "Kastis Torrau & Arnas D",
+     "Take Over"
+    ],
+    [
+     1765,
+     "Tunnelvisions",
+     "Rain Dance"
+    ],
+    [
+     1805,
+     "Guy Gerber",
+     "What To Do"
+    ],
+    [
+     1845,
+     "Tunnelvisions",
+     "Rain Dance"
+    ],
+    [
+     1885,
+     "Tunnelvisions",
+     "Rain Dance"
+    ],
+    [
+     1925,
+     "Tunnelvisions",
+     "Rain Dance"
+    ],
+    [
+     1965,
+     "Tunnelvisions",
+     "Rain Dance"
+    ],
+    [
+     2005,
+     "Tunnelvisions",
+     "Rain Dance"
+    ],
+    [
+     2045,
+     "Denis Kulikov",
+     "All Connected"
+    ],
+    [
+     2085,
+     "IANFUNK",
+     "BLISS"
+    ],
+    [
+     2125,
+     "Denis Kulikov",
+     "All Connected"
+    ],
+    [
+     2165,
+     "Bad Style",
+     "Time Back"
+    ],
+    [
+     2205,
+     "Denis Kulikov",
+     "All Connected"
+    ],
+    [
+     2245,
+     "Denis Kulikov",
+     "All Connected"
+    ],
+    [
+     2285,
+     "Rihanna",
+     "Only Girl (In the World)"
+    ],
+    [
+     2325,
+     "Calvin Harris & Sam Smith",
+     "Promises (Mousse T.'s Disco Shizzle Remix)"
+    ],
+    [
+     2365,
+     "Lessovsky",
+     "No Stress"
+    ],
+    [
+     2405,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     2445,
+     "QTEQ & Alexandr Craft",
+     "Pushet (feat. Shamil')"
+    ],
+    [
+     2485,
+     "Koto",
+     "Visitors"
+    ],
+    [
+     2525,
+     "mostafa ryad",
+     "The Industry - Outer Space,Pt. 5"
+    ],
+    [
+     2565,
+     "Stan Kolev",
+     "Ananda (Stan Kolev 2023 Remix)"
+    ],
+    [
+     2605,
+     "Den Harrow",
+     "Future Brain"
+    ],
+    [
+     2645,
+     "Stan Kolev",
+     "Ananda (Stan Kolev 2023 Remix)"
+    ],
+    [
+     2685,
+     "Mr ERDURAN",
+     "Analog Rain"
+    ],
+    [
+     2725,
+     "ARTBAT",
+     "Horizon"
+    ],
+    [
+     2765,
+     "Loopy Traxx",
+     "Walking Under the Moonlight"
+    ],
+    [
+     2805,
+     "ARTBAT",
+     "Horizon"
+    ],
+    [
+     2845,
+     "Stan Kolev",
+     "Ananda (Stan Kolev 2023 Remix)"
+    ],
+    [
+     2885,
+     "Madness Ba",
+     "Anywhere"
+    ],
+    [
+     2925,
+     "Brosso & DUB PEPPER",
+     "Party Alarm"
+    ],
+    [
+     2965,
+     "Brosso & DUB PEPPER",
+     "Party Alarm"
+    ],
+    [
+     3005,
+     "Brosso & DUB PEPPER",
+     "Party Alarm"
+    ],
+    [
+     3045,
+     "Brosso & DUB PEPPER",
+     "Party Alarm"
+    ],
+    [
+     3085,
+     "Brosso & DUB PEPPER",
+     "Party Alarm"
+    ],
+    [
+     3125,
+     "Brosso & DUB PEPPER",
+     "Party Alarm"
+    ],
+    [
+     3165,
+     "Brosso & DUB PEPPER",
+     "Party Alarm"
+    ],
+    [
+     3205,
+     "Terra Melodica",
+     "Blast Off"
+    ],
+    [
+     3245,
+     "Terra Melodica",
+     "Blast Off"
+    ],
+    [
+     3285,
+     "Parov Stelar",
+     "Gringo"
+    ],
+    [
+     3325,
+     "Terra Melodica",
+     "Blast Off"
+    ],
+    [
+     3365,
+     "Terra Melodica",
+     "Blast Off"
+    ],
+    [
+     3405,
+     "Parov Stelar",
+     "Gringo"
+    ],
+    [
+     3445,
+     "PAGODA",
+     "Systemic Havoc"
+    ],
+    [
+     3485,
+     "PAGODA",
+     "Systemic Havoc"
+    ],
+    [
+     3525,
+     "Tonic Walter",
+     "Into The Night"
+    ],
+    [
+     3565,
+     "Sean & Dee",
+     "Game Of Thrones Theme (Reinterpretation Mix)"
+    ],
+    [
+     3605,
+     "PAGODA",
+     "Systemic Havoc"
+    ],
+    [
+     3645,
+     "PAGODA",
+     "Systemic Havoc"
+    ],
+    [
+     3685,
+     "DZMITRY DZIAMYANAU",
+     "Clear Mind Cardio"
+    ],
+    [
+     3725,
+     "Rnbstylerz",
+     "Like Wooh Wooh (Radio Edit)"
+    ],
+    [
+     3765,
+     "Luke Bathwine",
+     "Meduza"
+    ],
+    [
+     3805,
+     "Beast Beauty Beats",
+     "Echoes in the Mist"
+    ],
+    [
+     3845,
+     "Luke Bathwine",
+     "Meduza"
+    ],
+    [
+     3885,
+     "Mo Pro Max 1",
+     "خالد بن الوليد - الثامن"
+    ],
+    [
+     3925,
+     "Luke Bathwine",
+     "Meduza"
+    ],
+    [
+     3965,
+     "Q.U.A.K.E & Eli & Dani",
+     "Embrace"
+    ],
+    [
+     4005,
+     "Q.U.A.K.E & Eli & Dani",
+     "Embrace"
+    ],
+    [
+     4045,
+     "Calvin Harris",
+     "I Need Your Love (feat. Ellie Goulding)"
+    ],
+    [
+     4085,
+     "Q.U.A.K.E & Eli & Dani",
+     "Embrace"
+    ],
+    [
+     4125,
+     "Q.U.A.K.E & Eli & Dani",
+     "Embrace"
+    ],
+    [
+     4165,
+     "Passenger 10 & Path Of Youth",
+     "Runaway"
+    ],
+    [
+     4205,
+     "Yankz",
+     "Run Away"
+    ],
+    [
+     4245,
+     "Passenger 10 & Path Of Youth",
+     "Runaway"
+    ],
+    [
+     4285,
+     "Passenger 10 & Path Of Youth",
+     "Runaway"
+    ],
+    [
+     4325,
+     "Andre Volodin & Karina Smirnova",
+     "Cage (Ad Brown Dub Mix)"
+    ],
+    [
+     4365,
+     "Passenger 10 & Path Of Youth",
+     "Runaway"
+    ],
+    [
+     4405,
+     "Cory Peterson & Xhousemusic",
+     "You Woke Me Up"
+    ],
+    [
+     4445,
+     "Quỳnh Trang Music",
+     "Cry With You"
+    ],
+    [
+     4525,
+     "Microswat",
+     "Potta"
+    ],
+    [
+     4565,
+     "Zeynep Erbay",
+     "Secret Island (Radio Edit)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 129.0
+}

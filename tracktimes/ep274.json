@@ -1,0 +1,397 @@
+{
+ "ep": 274,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Sabrina Rivas",
+   "start": 0,
+   "times": [
+    0,
+    625,
+    865,
+    1165,
+    1465,
+    1865,
+    2265,
+    2665,
+    2945,
+    3308
+   ],
+   "ok": 5,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "WHAT!",
+     "What You Doin'? (MFDP Remix)"
+    ],
+    [
+     45,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     85,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     125,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     165,
+     "Rosie Gaines",
+     "Closer Than Close (Mentor Remake)"
+    ],
+    [
+     205,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     245,
+     "Nick Fonda",
+     "Dream Trip"
+    ],
+    [
+     285,
+     "The Prince Karma",
+     "Later Bitches (Benny Benassi vs. MazZz & Constantin Remix)"
+    ],
+    [
+     325,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     365,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     405,
+     "Rosie Gaines",
+     "Closer Than Close (Mentor Remake)"
+    ],
+    [
+     445,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     485,
+     "Doumea",
+     "Paroles paroles (Radio Edit)"
+    ],
+    [
+     525,
+     "Max Chapman",
+     "Elevator"
+    ],
+    [
+     565,
+     "Max Chapman",
+     "Elevator"
+    ],
+    [
+     605,
+     "Diego R.",
+     "Emotional"
+    ],
+    [
+     645,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     685,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     725,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     765,
+     "Fran Garay & Diego R.",
+     "Dmt"
+    ],
+    [
+     805,
+     "Diego R.",
+     "Emotional"
+    ],
+    [
+     845,
+     "Zo",
+     "We Are On the Move (Joey Negro Revival Mix) [feat. Erro & Phonte]"
+    ],
+    [
+     885,
+     "Mr. Mojo (DE)",
+     "Tundra (Zaleski Remix)"
+    ],
+    [
+     925,
+     "Mr. Mojo (DE)",
+     "Tundra (Zaleski Remix)"
+    ],
+    [
+     965,
+     "Definite Destruction",
+     "You Played Me for a Fool (Casa De Felix House Mix)"
+    ],
+    [
+     1005,
+     "Discoschorle & Solar Plane",
+     "Flawless System"
+    ],
+    [
+     1045,
+     "Mr. Mojo (DE)",
+     "Tundra (Zaleski Remix)"
+    ],
+    [
+     1085,
+     "Mr. Mojo (DE)",
+     "Tundra (Zaleski Remix)"
+    ],
+    [
+     1125,
+     "Mr. Mojo (DE)",
+     "Tundra (Zaleski Remix)"
+    ],
+    [
+     1165,
+     "Mr. Mojo (DE)",
+     "Tundra (Zaleski Remix)"
+    ],
+    [
+     1285,
+     "Sabrina Rivas",
+     "Metal Machine"
+    ],
+    [
+     1365,
+     "Dance Spirit & Adisyn",
+     "Portal From Mars"
+    ],
+    [
+     1405,
+     "Sabrina Rivas",
+     "Metal Machine"
+    ],
+    [
+     1445,
+     "Sabrina Rivas",
+     "Metal Machine"
+    ],
+    [
+     1485,
+     "Jokke Ilsoe & Parham",
+     "Love Sequence (GMJ's Sequential Love Remix)"
+    ],
+    [
+     1525,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     1565,
+     "Jokke Ilsoe & Parham",
+     "Love Sequence (GMJ's Sequential Love Remix)"
+    ],
+    [
+     1605,
+     "Jokke Ilsoe & Parham",
+     "Love Sequence (GMJ's Sequential Love Remix)"
+    ],
+    [
+     1645,
+     "Birds of Mind, Ramyen & Juliann",
+     "Long Kiss Goodnight"
+    ],
+    [
+     1685,
+     "Jokke Ilsoe & Parham",
+     "Love Sequence (GMJ's Sequential Love Remix)"
+    ],
+    [
+     1725,
+     "Jokke Ilsoe & Parham",
+     "Love Sequence (GMJ's Sequential Love Remix)"
+    ],
+    [
+     1765,
+     "Jokke Ilsoe & Parham",
+     "Love Sequence (GMJ's Sequential Love Remix)"
+    ],
+    [
+     1805,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1845,
+     "Jokke Ilsoe & Parham",
+     "Love Sequence (GMJ's Sequential Love Remix)"
+    ],
+    [
+     2125,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2365,
+     "Sounom & Sagou",
+     "Everyday Moments (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2485,
+     "Rosie Gaines",
+     "Closer Than Close (Mentor Remake)"
+    ],
+    [
+     2525,
+     "Byhon",
+     "Plot Twist"
+    ],
+    [
+     2565,
+     "Faraz M",
+     "Astral Projection"
+    ],
+    [
+     2605,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     2645,
+     "The World & Lil' Louis",
+     "French Kiss (Underground Mix) [Mixed]"
+    ],
+    [
+     2685,
+     "Juan Buitrago & Tinga",
+     "Faceless"
+    ],
+    [
+     2725,
+     "Juan Buitrago & Tinga",
+     "Faceless"
+    ],
+    [
+     2765,
+     "Juan Buitrago & Tinga",
+     "Faceless"
+    ],
+    [
+     2805,
+     "Sharing Sunsets",
+     "Up The Hill"
+    ],
+    [
+     2845,
+     "Juan Buitrago & Tinga",
+     "Faceless"
+    ],
+    [
+     2885,
+     "BURNS",
+     "Talamanca"
+    ],
+    [
+     2925,
+     "Juan Buitrago & Tinga",
+     "Faceless"
+    ],
+    [
+     2965,
+     "Hassan Maroofi, David Charpentier & Kooks",
+     "No Lemon (Federico Flores Remix)"
+    ],
+    [
+     3005,
+     "Raw",
+     "Unbe (Erick 'More' Mix)"
+    ],
+    [
+     3045,
+     "Solee",
+     "Shanti"
+    ],
+    [
+     3085,
+     "Hassan Maroofi, David Charpentier & Kooks",
+     "No Lemon (Federico Flores Remix)"
+    ],
+    [
+     3125,
+     "Sound Remedy",
+     "Paradise"
+    ],
+    [
+     3165,
+     "Max Styler & Kyle Walker",
+     "Give It Up"
+    ],
+    [
+     3205,
+     "Dantiez Saunderson",
+     "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+    ],
+    [
+     3245,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     3285,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     3325,
+     "Glori",
+     "Instant Crush Re-structure"
+    ],
+    [
+     3365,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     3405,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     3525,
+     "Guille Placencia & George Privatti",
+     "What a Bam"
+    ],
+    [
+     3565,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     3605,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     3645,
+     "OFFAIAH",
+     "Trouble"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 152.4
+}
