@@ -1,0 +1,519 @@
+{
+ "ep": 268,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Vicco Mol",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    745,
+    985,
+    1305,
+    1585,
+    1865,
+    2145,
+    2465,
+    2945,
+    3225,
+    3585
+   ],
+   "ok": 12,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Jese Joy",
+     "Don't Tell Your Dreams (Afro House)"
+    ],
+    [
+     45,
+     "Arctic deep",
+     "Somewhere In Between (Nostalgic Mix)"
+    ],
+    [
+     85,
+     "Carl Jurgens & Niso",
+     "Skyscrapers (Alex O'Rion Remix)"
+    ],
+    [
+     125,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     165,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     205,
+     "Mushy Buzz",
+     "What is Love (Afro House Remix)"
+    ],
+    [
+     245,
+     "Carl Jurgens & Niso",
+     "Skyscrapers (Alex O'Rion Remix)"
+    ],
+    [
+     285,
+     "Carl Jurgens & Niso",
+     "Skyscrapers (Alex O'Rion Remix)"
+    ],
+    [
+     325,
+     "Carl Jurgens & Niso",
+     "Skyscrapers (Alex O'Rion Remix)"
+    ],
+    [
+     365,
+     "Sudhaus & The Wash",
+     "Spectron (Jamie Stevens Remix)"
+    ],
+    [
+     405,
+     "Sudhaus & The Wash",
+     "Spectron (Jamie Stevens Remix)"
+    ],
+    [
+     445,
+     "Sudhaus & The Wash",
+     "Spectron (Jamie Stevens Remix)"
+    ],
+    [
+     485,
+     "Daniel Madlung & Johannes Retschke",
+     "Foursday"
+    ],
+    [
+     525,
+     "Sudhaus & The Wash",
+     "Spectron (Jamie Stevens Remix)"
+    ],
+    [
+     565,
+     "Eli & Fur",
+     "Parfume (Dosem Remix - Edit)"
+    ],
+    [
+     605,
+     "Sudhaus & The Wash",
+     "Spectron (Jamie Stevens Remix)"
+    ],
+    [
+     645,
+     "Igluu",
+     "Stutter"
+    ],
+    [
+     685,
+     "Sudhaus & The Wash",
+     "Spectron (Jamie Stevens Remix)"
+    ],
+    [
+     725,
+     "Sudhaus & The Wash",
+     "Spectron (Jamie Stevens Remix)"
+    ],
+    [
+     765,
+     "GMJ",
+     "Stage Flight (Jiminy Hop Remix)"
+    ],
+    [
+     805,
+     "GMJ",
+     "Stage Flight (Jiminy Hop Remix)"
+    ],
+    [
+     845,
+     "GMJ",
+     "Stage Flight (Jiminy Hop Remix)"
+    ],
+    [
+     885,
+     "GMJ",
+     "Stage Flight (Jiminy Hop Remix)"
+    ],
+    [
+     925,
+     "GMJ",
+     "Stage Flight (Jiminy Hop Remix)"
+    ],
+    [
+     965,
+     "Jack Back",
+     "Survivor (Extended Mix)"
+    ],
+    [
+     1005,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1045,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1085,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1125,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1165,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1205,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1245,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1285,
+     "Guy Gerber",
+     "Jupiter Blues"
+    ],
+    [
+     1325,
+     "Ezequiel Arias",
+     "Mad Man"
+    ],
+    [
+     1365,
+     "Ezequiel Arias",
+     "Mad Man"
+    ],
+    [
+     1405,
+     "MOOB",
+     "They Never Sleep Again"
+    ],
+    [
+     1445,
+     "Ezequiel Arias",
+     "Mad Man"
+    ],
+    [
+     1485,
+     "Ezequiel Arias",
+     "Mad Man"
+    ],
+    [
+     1525,
+     "Sir Newton",
+     "Lunar Eclipse"
+    ],
+    [
+     1565,
+     "Emi Galvan",
+     "Distorsion"
+    ],
+    [
+     1605,
+     "Alan Fitzpatrick",
+     "Rumours"
+    ],
+    [
+     1645,
+     "Ultrademon",
+     "Bend"
+    ],
+    [
+     1685,
+     "Kaipanta",
+     "Gritando"
+    ],
+    [
+     1725,
+     "Guy J",
+     "Anonymous"
+    ],
+    [
+     1765,
+     "Guy J",
+     "Anonymous"
+    ],
+    [
+     1805,
+     "Guy J",
+     "Anonymous"
+    ],
+    [
+     1845,
+     "Guy J",
+     "Anonymous"
+    ],
+    [
+     1885,
+     "Chaum & Hobin Rude",
+     "Mesec"
+    ],
+    [
+     1925,
+     "Chaum & Hobin Rude",
+     "Mesec"
+    ],
+    [
+     1965,
+     "Chaum & Hobin Rude",
+     "Mesec"
+    ],
+    [
+     2005,
+     "Chaum & Hobin Rude",
+     "Mesec"
+    ],
+    [
+     2045,
+     "Chaum & Hobin Rude",
+     "Mesec"
+    ],
+    [
+     2085,
+     "eduardo musico",
+     "A Routine"
+    ],
+    [
+     2125,
+     "MATRANG",
+     "Медуза"
+    ],
+    [
+     2165,
+     "Quivver",
+     "The Fog (Cid Inc Remix)"
+    ],
+    [
+     2205,
+     "Quivver",
+     "The Fog (Cid Inc Remix)"
+    ],
+    [
+     2245,
+     "Quivver",
+     "The Fog (Cid Inc Remix)"
+    ],
+    [
+     2285,
+     "Quivver",
+     "The Fog (Cid Inc Remix)"
+    ],
+    [
+     2325,
+     "Quivver",
+     "The Fog (Cid Inc Remix)"
+    ],
+    [
+     2365,
+     "Quivver",
+     "The Fog (Cid Inc Remix)"
+    ],
+    [
+     2405,
+     "kryptogram",
+     "How Long Have You Been Away?"
+    ],
+    [
+     2445,
+     "LP",
+     "Girls Go Wild (Federico Scavo Remix)"
+    ],
+    [
+     2485,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2525,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2565,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2605,
+     "Antony Meehan",
+     "Neon Nights"
+    ],
+    [
+     2645,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2685,
+     "Malcolm Lewis",
+     "Flamboyant"
+    ],
+    [
+     2725,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2765,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2805,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2845,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2885,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2925,
+     "Brian Cid",
+     "Daydreamer"
+    ],
+    [
+     2965,
+     "Quivver, Dave Seaman & Tigerlight",
+     "Stars Awaken (Club Mix)"
+    ],
+    [
+     3005,
+     "Quivver, Dave Seaman & Tigerlight",
+     "Stars Awaken (Club Mix)"
+    ],
+    [
+     3045,
+     "Quivver, Dave Seaman & Tigerlight",
+     "Stars Awaken (Club Mix)"
+    ],
+    [
+     3085,
+     "Quivver, Dave Seaman & Tigerlight",
+     "Stars Awaken (Club Mix)"
+    ],
+    [
+     3125,
+     "Quivver, Dave Seaman & Tigerlight",
+     "Stars Awaken (Club Mix)"
+    ],
+    [
+     3165,
+     "Quivver, Dave Seaman & Tigerlight",
+     "Stars Awaken (Club Mix)"
+    ],
+    [
+     3205,
+     "Quivver, Dave Seaman & Tigerlight",
+     "Stars Awaken (Club Mix)"
+    ],
+    [
+     3245,
+     "Analog Jungs",
+     "Here & Now"
+    ],
+    [
+     3285,
+     "Analog Jungs",
+     "Here & Now"
+    ],
+    [
+     3325,
+     "Analog Jungs",
+     "Here & Now"
+    ],
+    [
+     3365,
+     "Analog Jungs",
+     "Here & Now"
+    ],
+    [
+     3405,
+     "Selma Güzel",
+     "My Heart"
+    ],
+    [
+     3445,
+     "Analog Jungs",
+     "Here & Now"
+    ],
+    [
+     3485,
+     "Xent",
+     "The Wheels 38"
+    ],
+    [
+     3525,
+     "Analog Jungs",
+     "Here & Now"
+    ],
+    [
+     3565,
+     "Alex Rozz",
+     "En El Otro Pantalon"
+    ],
+    [
+     3605,
+     "Tinlicker",
+     "Perfect Mistake"
+    ],
+    [
+     3645,
+     "Tinlicker",
+     "Perfect Mistake"
+    ],
+    [
+     3685,
+     "Tinlicker",
+     "Perfect Mistake"
+    ],
+    [
+     3725,
+     "Tinlicker",
+     "Perfect Mistake"
+    ],
+    [
+     3765,
+     "Rush-Awa, MashBeatz & DJ Sliqe",
+     "Ntshepe (feat. Loatinover Pounds, Cassper Nyovest & Sjava)"
+    ],
+    [
+     3805,
+     "SweatyThaiFood",
+     "Who Are You"
+    ],
+    [
+     3845,
+     "Tinlicker",
+     "Perfect Mistake"
+    ],
+    [
+     3885,
+     "Tinlicker",
+     "Perfect Mistake"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 46.2
+}

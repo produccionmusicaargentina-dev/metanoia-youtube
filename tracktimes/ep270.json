@@ -1,0 +1,518 @@
+{
+ "ep": 270,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "AGREST",
+   "start": 0,
+   "times": [
+    0
+   ],
+   "ok": 1,
+   "n": 1,
+   "escuchado": [
+    [
+     5,
+     "Adam Sellouk & Oriss",
+     "City Tours"
+    ],
+    [
+     45,
+     "Empire Of The Sun",
+     "We Are The People (Adam Sellouk Remix)"
+    ],
+    [
+     85,
+     "Adam Sellouk & Oriss",
+     "City Tours"
+    ],
+    [
+     125,
+     "Adam Sellouk & Oriss",
+     "City Tours"
+    ],
+    [
+     165,
+     "Adam Sellouk & Oriss",
+     "City Tours"
+    ],
+    [
+     205,
+     "Danekoo1",
+     "Ameno Euro Dance"
+    ],
+    [
+     245,
+     "Empire Of The Sun",
+     "We Are The People (Adam Sellouk Remix)"
+    ],
+    [
+     285,
+     "Adam Sellouk & Oriss",
+     "City Tours"
+    ],
+    [
+     325,
+     "Alex Rozz",
+     "En El Otro Pantalon"
+    ],
+    [
+     365,
+     "Dave Storm",
+     "Happy Endz (Deep Inc Remix)"
+    ],
+    [
+     405,
+     "oskar med k & Haley Joelle",
+     "i think i'm addicted"
+    ],
+    [
+     445,
+     "JCB",
+     "Of My Body (Dj Skif Remix)"
+    ],
+    [
+     485,
+     "JCB",
+     "Of My Body (Dj Skif Remix)"
+    ],
+    [
+     525,
+     "JCB",
+     "Of My Body (Dj Skif Remix)"
+    ],
+    [
+     565,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     605,
+     "JCB",
+     "Of My Body (Dj Skif Remix)"
+    ],
+    [
+     645,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     685,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     725,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     765,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     805,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     845,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     885,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     925,
+     "Oliver Huntemann",
+     "Rotten"
+    ],
+    [
+     965,
+     "Tarun Shahani",
+     "Suckers"
+    ],
+    [
+     1005,
+     "Djuma Soundsystem",
+     "Les Djinns (Trentemoeller Remix)"
+    ],
+    [
+     1045,
+     "Rnbstylerz",
+     "Like Wooh Wooh (Radio Edit)"
+    ],
+    [
+     1085,
+     "Tarun Shahani",
+     "Suckers"
+    ],
+    [
+     1125,
+     "Sofi dvalishvili",
+     "ოი ქალი და რა ქალი"
+    ],
+    [
+     1165,
+     "Tarun Shahani",
+     "Suckers"
+    ],
+    [
+     1205,
+     "Djuma Soundsystem",
+     "Les Djinns (Trentemoeller Remix)"
+    ],
+    [
+     1245,
+     "Emanate",
+     "At Night"
+    ],
+    [
+     1285,
+     "Tarun Shahani",
+     "Suckers"
+    ],
+    [
+     1325,
+     "Red Robin & Jakob Hilden",
+     "Tin Soldier"
+    ],
+    [
+     1365,
+     "Red Robin & Jakob Hilden",
+     "Tin Soldier"
+    ],
+    [
+     1405,
+     "Red Robin & Jakob Hilden",
+     "Tin Soldier"
+    ],
+    [
+     1445,
+     "Red Robin & Jakob Hilden",
+     "Tin Soldier"
+    ],
+    [
+     1485,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     1525,
+     "Red Robin & Jakob Hilden",
+     "Tin Soldier"
+    ],
+    [
+     1565,
+     "Red Robin & Jakob Hilden",
+     "Tin Soldier"
+    ],
+    [
+     1605,
+     "Red Robin & Jakob Hilden",
+     "Tin Soldier"
+    ],
+    [
+     1645,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     1685,
+     "The Poison Control Centre",
+     "Celestia (feat. Michael Macintosh & Crystal Macintosh)"
+    ],
+    [
+     1725,
+     "Edo de Waart & Netherlands Radio Philharmonic",
+     "Parsifal: Die Gralsritter I"
+    ],
+    [
+     1765,
+     "Ricky Sinz",
+     "Riders"
+    ],
+    [
+     1805,
+     "Stephan Crown & EiZer G",
+     "Bouncing"
+    ],
+    [
+     1845,
+     "Jazzy",
+     "Giving Me"
+    ],
+    [
+     1925,
+     "Zeth B",
+     "Off the Leash"
+    ],
+    [
+     1965,
+     "Zeth B",
+     "Off the Leash"
+    ],
+    [
+     2085,
+     "Zeth B",
+     "Off the Leash"
+    ],
+    [
+     2165,
+     "Thomas Klipps",
+     "Caligula"
+    ],
+    [
+     2205,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     2245,
+     "Thomas Klipps",
+     "Caligula"
+    ],
+    [
+     2285,
+     "Thomas Klipps",
+     "Caligula"
+    ],
+    [
+     2325,
+     "Woohox",
+     "Koltuklar Full"
+    ],
+    [
+     2365,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     2405,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     2445,
+     "Moonwalk",
+     "Existence"
+    ],
+    [
+     2485,
+     "Milos Pesovic",
+     "Little Helper 185-3"
+    ],
+    [
+     2525,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "The Alchemist"
+    ],
+    [
+     2565,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "The Alchemist"
+    ],
+    [
+     2605,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "The Alchemist"
+    ],
+    [
+     2645,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "The Alchemist"
+    ],
+    [
+     2685,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "The Alchemist"
+    ],
+    [
+     2725,
+     "Tomorrowland",
+     "Tecno Electronico Mix"
+    ],
+    [
+     2765,
+     "Oxia",
+     "Domino"
+    ],
+    [
+     2805,
+     "Kudbeu & Kana",
+     "The Groove"
+    ],
+    [
+     2845,
+     "Malia Nima",
+     "Flow"
+    ],
+    [
+     2885,
+     "Malia Nima",
+     "Flow"
+    ],
+    [
+     2925,
+     "Malia Nima",
+     "Flow"
+    ],
+    [
+     2965,
+     "Malia Nima",
+     "Flow"
+    ],
+    [
+     3005,
+     "Malia Nima",
+     "Flow"
+    ],
+    [
+     3045,
+     "Malia Nima",
+     "Flow"
+    ],
+    [
+     3085,
+     "Malia Nima",
+     "Flow"
+    ],
+    [
+     3125,
+     "Paul Ursin",
+     "2048"
+    ],
+    [
+     3165,
+     "Paul Ursin",
+     "2048"
+    ],
+    [
+     3205,
+     "Paul Ursin",
+     "2048"
+    ],
+    [
+     3245,
+     "Paul Ursin",
+     "2048"
+    ],
+    [
+     3285,
+     "Ultra Naté, Amber & Jocelyn Enriquez",
+     "If You Could Read My Mind"
+    ],
+    [
+     3325,
+     "Todd Terry",
+     "Keep On Jumpin' (feat. Martha Wash & Jocelyn Brown) [Original Edit]"
+    ],
+    [
+     3365,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     3405,
+     "Chillaid",
+     "Brighter Than a Sun"
+    ],
+    [
+     3445,
+     "Selektor",
+     "Move Your Body (Club Mix)"
+    ],
+    [
+     3485,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     3525,
+     "Josef Lupo",
+     "Lumiere (Josef Lupo's \"Always 12\" Mix)"
+    ],
+    [
+     3765,
+     "Diana Emms",
+     "The Pain"
+    ],
+    [
+     3805,
+     "Jon.K",
+     "Pas De Garçon"
+    ],
+    [
+     3845,
+     "Jon.K",
+     "Pas De Garçon"
+    ],
+    [
+     3885,
+     "Jon.K",
+     "Pas De Garçon"
+    ],
+    [
+     3925,
+     "Jon.K",
+     "Pas De Garçon"
+    ],
+    [
+     3965,
+     "Jon.K",
+     "Pas De Garçon"
+    ],
+    [
+     4005,
+     "Jon.K",
+     "Pas De Garçon"
+    ],
+    [
+     4045,
+     "Jon.K",
+     "Pas De Garçon"
+    ],
+    [
+     4085,
+     "Jon.K & kuman",
+     "Mundian to Bach Ke"
+    ],
+    [
+     4125,
+     "Eye-Xpress",
+     "India's Flavour"
+    ],
+    [
+     4165,
+     "Jon.K & kuman",
+     "Mundian to Bach Ke"
+    ],
+    [
+     4205,
+     "Jon.K & kuman",
+     "Mundian to Bach Ke"
+    ],
+    [
+     4245,
+     "Jon.K & kuman",
+     "Mundian to Bach Ke"
+    ],
+    [
+     4285,
+     "DJ Kulich",
+     "Set 2022"
+    ],
+    [
+     4325,
+     "Anturage & Andi & Alex",
+     "Rising Heat"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 57.9
+}
