@@ -1,0 +1,942 @@
+{
+ "ep": 267,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Nobilis",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    785,
+    1145,
+    1705,
+    1945,
+    2145,
+    2465,
+    2865,
+    3265
+   ],
+   "ok": 10,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     45,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     85,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     125,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     165,
+     "Township Rebellion",
+     "Ramses"
+    ],
+    [
+     205,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     245,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     285,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     325,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     365,
+     "Missfeat",
+     "In the Air"
+    ],
+    [
+     405,
+     "Hot Tuneik",
+     "The Night We Met"
+    ],
+    [
+     445,
+     "Allen (Italy) & Filix",
+     "Dusty Palace"
+    ],
+    [
+     485,
+     "Hot Tuneik",
+     "The Night We Met"
+    ],
+    [
+     525,
+     "Hot Tuneik",
+     "The Night We Met"
+    ],
+    [
+     565,
+     "Ankhoï & Luch",
+     "THE FUTURE"
+    ],
+    [
+     605,
+     "Hot Tuneik",
+     "The Night We Met"
+    ],
+    [
+     645,
+     "Hot Tuneik",
+     "The Night We Met"
+    ],
+    [
+     685,
+     "Sonic Future",
+     "I Pretended"
+    ],
+    [
+     725,
+     "Hot Tuneik",
+     "The Night We Met"
+    ],
+    [
+     765,
+     "Doğukan Yakut",
+     "Businesse (feat. Ediz Çam)"
+    ],
+    [
+     805,
+     "Carlo Whale",
+     "Crackle"
+    ],
+    [
+     845,
+     "Carlo Whale",
+     "Crackle"
+    ],
+    [
+     885,
+     "Carlo Whale",
+     "Crackle"
+    ],
+    [
+     925,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     965,
+     "Carlo Whale",
+     "Crackle"
+    ],
+    [
+     1005,
+     "Carlo Whale",
+     "Crackle"
+    ],
+    [
+     1045,
+     "Carlo Whale",
+     "Crackle"
+    ],
+    [
+     1085,
+     "Carlo Whale",
+     "Crackle"
+    ],
+    [
+     1125,
+     "PAAKMAN",
+     "House Of Rrajca"
+    ],
+    [
+     1165,
+     "Hot Tuneik",
+     "Erase & Rewind (Imran Khan Remix)"
+    ],
+    [
+     1205,
+     "Hot Tuneik",
+     "Erase & Rewind (Imran Khan Remix)"
+    ],
+    [
+     1245,
+     "Hot Tuneik",
+     "Erase & Rewind (Imran Khan Remix)"
+    ],
+    [
+     1285,
+     "Victor Vera",
+     "Pressure (Daniel Sbert Remix)"
+    ],
+    [
+     1325,
+     "Hot Tuneik",
+     "Erase & Rewind (Imran Khan Remix)"
+    ],
+    [
+     1365,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     1405,
+     "Zimmz",
+     "Pragmatic"
+    ],
+    [
+     1445,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1485,
+     "Nic Fanciulli",
+     "La Luna"
+    ],
+    [
+     1525,
+     "Nina Sky",
+     "Move Ya Body (Instrumental)"
+    ],
+    [
+     1565,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1605,
+     "Will Will Will",
+     "It Will Never Be You"
+    ],
+    [
+     1645,
+     "Amonita",
+     "Inner World"
+    ],
+    [
+     1685,
+     "Tonic Walter",
+     "Into The Night"
+    ],
+    [
+     1725,
+     "Martin Di Sciascio",
+     "Bhopal (Heaven INC. Remix)"
+    ],
+    [
+     1765,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1805,
+     "Allen (Italy) & Filix",
+     "Dusty Palace"
+    ],
+    [
+     1845,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1885,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1925,
+     "Jack Zade",
+     "Dawn"
+    ],
+    [
+     1965,
+     "Ziger",
+     "After Midnight"
+    ],
+    [
+     2005,
+     "Ziger",
+     "After Midnight"
+    ],
+    [
+     2045,
+     "Ziger",
+     "After Midnight"
+    ],
+    [
+     2085,
+     "Ziger",
+     "After Midnight"
+    ],
+    [
+     2125,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2165,
+     "Paul Angelo & Don Argento",
+     "Entrap"
+    ],
+    [
+     2205,
+     "Dennis Ferrer",
+     "Hey Hey (Riva Starr Paradise Garage Remix)"
+    ],
+    [
+     2245,
+     "Paul Angelo & Don Argento",
+     "Entrap"
+    ],
+    [
+     2285,
+     "Paul Angelo & Don Argento",
+     "Entrap"
+    ],
+    [
+     2325,
+     "Paul Angelo & Don Argento",
+     "Entrap"
+    ],
+    [
+     2365,
+     "Paul Angelo & Don Argento",
+     "Entrap"
+    ],
+    [
+     2405,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     2445,
+     "Candy Knievel",
+     "Spiritual"
+    ],
+    [
+     2485,
+     "MARC",
+     "Jabox (Gaspar Aguilera, Manu Pavez, Servando Remix)"
+    ],
+    [
+     2525,
+     "Jonas Blue & Wh0",
+     "Girl 2.0"
+    ],
+    [
+     2565,
+     "MARC",
+     "Jabox (Gaspar Aguilera, Manu Pavez, Servando Remix)"
+    ],
+    [
+     2605,
+     "MARC",
+     "Jabox (Gaspar Aguilera, Manu Pavez, Servando Remix)"
+    ],
+    [
+     2645,
+     "Luch",
+     "UH HUH"
+    ],
+    [
+     2685,
+     "Biscits",
+     "From the Start (Sonny Fodera Remix)"
+    ],
+    [
+     2725,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     2765,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     2805,
+     "Tiga & Boys Noize",
+     "100 (Johnny Aux Remix)"
+    ],
+    [
+     2845,
+     "Amine Edge & DANCE & Blaze (Kevin Hedge)",
+     "Lovelee Dae"
+    ],
+    [
+     2885,
+     "hannes bieger",
+     "Stars"
+    ],
+    [
+     2925,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     2965,
+     "Unknown Artist ‎",
+     "Materie Prima (Nanel002)"
+    ],
+    [
+     3005,
+     "Amine Edge & DANCE & Blaze (Kevin Hedge)",
+     "Lovelee Dae"
+    ],
+    [
+     3045,
+     "Amine Edge & DANCE & Blaze (Kevin Hedge)",
+     "Lovelee Dae"
+    ],
+    [
+     3085,
+     "Komodo",
+     "(I Just) Died In Your Arms (Club Radio Edit)"
+    ],
+    [
+     3125,
+     "Kamilo Sanclemente",
+     "I House U (Hernan Cattaneo & Simply City Extended Remix)"
+    ],
+    [
+     3165,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3205,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3245,
+     "Novak",
+     "Frenchy"
+    ],
+    [
+     3285,
+     "Lio Q",
+     "Never Let You Go"
+    ],
+    [
+     3325,
+     "Chaka Khan",
+     "Ain't Nobody"
+    ],
+    [
+     3365,
+     "Lio Q",
+     "Never Let You Go"
+    ],
+    [
+     3405,
+     "Lio Q",
+     "Never Let You Go"
+    ],
+    [
+     3445,
+     "Lio Q",
+     "Never Let You Go"
+    ],
+    [
+     3485,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3525,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3565,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Paul Aguilera",
+   "start": 0,
+   "times": [
+    0,
+    452,
+    905,
+    1145,
+    1425,
+    2065,
+    2145,
+    2425,
+    2785,
+    3185
+   ],
+   "ok": 8,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     45,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     85,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     125,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     165,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     205,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     245,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     285,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     325,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     365,
+     "Mauro Masi",
+     "Volcano Dancer"
+    ],
+    [
+     405,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     445,
+     "Altraajamz & SGVO",
+     "Ezam'durana"
+    ],
+    [
+     485,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     525,
+     "Rønhöff & Qualista",
+     "Magical Place"
+    ],
+    [
+     565,
+     "Rønhöff & Qualista",
+     "Magical Place"
+    ],
+    [
+     605,
+     "Amine Edge & DANCE & Blaze (Kevin Hedge)",
+     "Lovelee Dae"
+    ],
+    [
+     645,
+     "Rønhöff & Qualista",
+     "Magical Place"
+    ],
+    [
+     685,
+     "DJ VAL",
+     "Sweet Melody"
+    ],
+    [
+     725,
+     "Rønhöff & Qualista",
+     "Magical Place"
+    ],
+    [
+     765,
+     "Rønhöff & Qualista",
+     "Magical Place"
+    ],
+    [
+     805,
+     "Solo Thato",
+     "Someday"
+    ],
+    [
+     845,
+     "DJ Lukka SA",
+     "Our Sound (feat. Arctic Deep)"
+    ],
+    [
+     885,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     925,
+     "Travis Jesse",
+     "One Talisman (Tomas Garcia Remix)"
+    ],
+    [
+     965,
+     "Travis Jesse",
+     "One Talisman (Tomas Garcia Remix)"
+    ],
+    [
+     1005,
+     "Travis Jesse",
+     "One Talisman (Tomas Garcia Remix)"
+    ],
+    [
+     1045,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1085,
+     "Travis Jesse",
+     "One Talisman (Tomas Garcia Remix)"
+    ],
+    [
+     1125,
+     "Travis Jesse",
+     "One Talisman (Tomas Garcia Remix)"
+    ],
+    [
+     1165,
+     "Anya Nova",
+     "Hawa (Brian David Remix)"
+    ],
+    [
+     1205,
+     "Anya Nova",
+     "Hawa (Brian David Remix)"
+    ],
+    [
+     1245,
+     "Altraajamz",
+     "Starzo"
+    ],
+    [
+     1285,
+     "Calippo",
+     "Get Me By"
+    ],
+    [
+     1325,
+     "Anya Nova",
+     "Hawa (Brian David Remix)"
+    ],
+    [
+     1365,
+     "Anya Nova",
+     "Hawa (Brian David Remix)"
+    ],
+    [
+     1405,
+     "Anya Nova",
+     "Hawa (Brian David Remix)"
+    ],
+    [
+     1445,
+     "Kandar & VegaZ SL",
+     "The Pearl (Vitaly Shturm Remix)"
+    ],
+    [
+     1485,
+     "SGVO, Kabza De Small & MDU aka TRP",
+     "Lawuleka (SGVO Dub) [feat. Zawadi Yamungu]"
+    ],
+    [
+     1525,
+     "Kiasmos",
+     "Swept (Tale Of Us Remix)"
+    ],
+    [
+     1565,
+     "Kandar & VegaZ SL",
+     "The Pearl (Vitaly Shturm Remix)"
+    ],
+    [
+     1605,
+     "Kandar & VegaZ SL",
+     "The Pearl (Vitaly Shturm Remix)"
+    ],
+    [
+     1645,
+     "Kandar & VegaZ SL",
+     "The Pearl (Vitaly Shturm Remix)"
+    ],
+    [
+     1685,
+     "Kandar & VegaZ SL",
+     "The Pearl (Vitaly Shturm Remix)"
+    ],
+    [
+     1725,
+     "Kandar & VegaZ SL",
+     "The Pearl (Vitaly Shturm Remix)"
+    ],
+    [
+     1765,
+     "Kandar & VegaZ SL",
+     "The Pearl (Vitaly Shturm Remix)"
+    ],
+    [
+     1805,
+     "Fatso 98",
+     "Ngifuna Wena (Amalobolo) (feat. Brandon Dhludhlu)"
+    ],
+    [
+     1845,
+     "Bombay Traffic",
+     "Soul Brother (Superlover Remix)"
+    ],
+    [
+     1885,
+     "Adam Ten & Rafael",
+     "Beat Goes On"
+    ],
+    [
+     1925,
+     "Soa Mattrix",
+     "Why (feat. Sir Trill)"
+    ],
+    [
+     1965,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     2005,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     2045,
+     "Fatso 98",
+     "Ngifuna Wena (Amalobolo) (feat. Brandon Dhludhlu)"
+    ],
+    [
+     2085,
+     "Molac & Adrian Matos",
+     "Dark & Dirty"
+    ],
+    [
+     2125,
+     "Ministry of Funk",
+     "Funk Operator (Deep Mix) [Mixed]"
+    ],
+    [
+     2165,
+     "Begak",
+     "Hometown"
+    ],
+    [
+     2205,
+     "Begak",
+     "Hometown"
+    ],
+    [
+     2245,
+     "Begak",
+     "Hometown"
+    ],
+    [
+     2285,
+     "Begak",
+     "Hometown"
+    ],
+    [
+     2325,
+     "Begak",
+     "Hometown"
+    ],
+    [
+     2365,
+     "Begak",
+     "Hometown"
+    ],
+    [
+     2405,
+     "Begak",
+     "Hometown"
+    ],
+    [
+     2445,
+     "Brian David",
+     "Abayomi"
+    ],
+    [
+     2485,
+     "Brian David",
+     "Abayomi"
+    ],
+    [
+     2525,
+     "Sezer Ulker",
+     "Medusa"
+    ],
+    [
+     2565,
+     "Namatjira",
+     "Abdominal"
+    ],
+    [
+     2605,
+     "Brian David",
+     "Abayomi"
+    ],
+    [
+     2645,
+     "Brian David",
+     "Abayomi"
+    ],
+    [
+     2685,
+     "Brian David",
+     "Abayomi"
+    ],
+    [
+     2725,
+     "Brian David",
+     "Abayomi"
+    ],
+    [
+     2765,
+     "Eli & Fur",
+     "Parfume (Dosem Remix - Edit)"
+    ],
+    [
+     2805,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     2845,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     2885,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     2925,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     2965,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     3005,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     3045,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     3085,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     3125,
+     "Alexey Romeo",
+     "Bali Sunrise (Radio Mix)"
+    ],
+    [
+     3165,
+     "Chosen SA & Solo Thato",
+     "Faith & Mercy"
+    ],
+    [
+     3205,
+     "Booka Shade, Gab Rhome & Jan Blomqvist",
+     "The Sun (Jan Blomqvist Remix)"
+    ],
+    [
+     3245,
+     "Booka Shade & Gab Rhome",
+     "The Sun"
+    ],
+    [
+     3285,
+     "Monolink",
+     "Return to Oz"
+    ],
+    [
+     3325,
+     "Booka Shade & Gab Rhome",
+     "The Sun"
+    ],
+    [
+     3365,
+     "Booka Shade, Gab Rhome & Jan Blomqvist",
+     "The Sun (Jan Blomqvist Remix)"
+    ],
+    [
+     3405,
+     "Booka Shade & Gab Rhome",
+     "The Sun"
+    ],
+    [
+     3445,
+     "Booka Shade & Gab Rhome",
+     "The Sun"
+    ],
+    [
+     3485,
+     "Benoit Courti",
+     "Fragments, Pt. 5"
+    ],
+    [
+     3525,
+     "Booka Shade & Gab Rhome",
+     "The Sun"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 80.6
+}

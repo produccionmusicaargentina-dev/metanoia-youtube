@@ -1,0 +1,503 @@
+{
+ "ep": 264,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Camila",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    705,
+    985,
+    1345,
+    1785,
+    2265,
+    2545,
+    2785,
+    3145,
+    3545
+   ],
+   "ok": 11,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "DaMarquez",
+     "Bocca Esporca Feat. Natalia"
+    ],
+    [
+     45,
+     "Alex Dolby & Santos",
+     "Raw Road (Carlo Lio Remix)"
+    ],
+    [
+     85,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     125,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     165,
+     "Mike Isai",
+     "Exit"
+    ],
+    [
+     205,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     245,
+     "Selma",
+     "Sympathie"
+    ],
+    [
+     285,
+     "Andme & Bastian",
+     "Step Out"
+    ],
+    [
+     325,
+     "Basement Jaxx",
+     "Samba Magic (Reboot Remix)"
+    ],
+    [
+     365,
+     "Paul (AR)",
+     "Hypnotic (Dave Walker Remix)"
+    ],
+    [
+     405,
+     "Paul (AR)",
+     "Hypnotic (Dave Walker Remix)"
+    ],
+    [
+     445,
+     "David Amo & Julio Navas",
+     "Thank U"
+    ],
+    [
+     485,
+     "Paul (AR)",
+     "Hypnotic (Dave Walker Remix)"
+    ],
+    [
+     525,
+     "Paul (AR)",
+     "Hypnotic (Dave Walker Remix)"
+    ],
+    [
+     565,
+     "Paul (AR)",
+     "Hypnotic (Dave Walker Remix)"
+    ],
+    [
+     605,
+     "David Amo & Julio Navas",
+     "Thank U"
+    ],
+    [
+     645,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     685,
+     "Paul (AR)",
+     "Hypnotic (Dave Walker Remix)"
+    ],
+    [
+     725,
+     "Franco Camiolo",
+     "Dreams"
+    ],
+    [
+     765,
+     "Franco Camiolo",
+     "Dreams"
+    ],
+    [
+     805,
+     "Moon Rocket",
+     "Reciprocity (feat. Paula) [Main Mix]"
+    ],
+    [
+     845,
+     "Anya Dogádina",
+     "Love Is Eternal"
+    ],
+    [
+     885,
+     "Spencer Ball",
+     "The Dream of Life"
+    ],
+    [
+     925,
+     "Franco Camiolo",
+     "Dreams"
+    ],
+    [
+     965,
+     "Franco Camiolo",
+     "Dreams"
+    ],
+    [
+     1005,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     1045,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     1085,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     1125,
+     "Mr. V",
+     "Jus Dance (Quentin Harris Re-Production)"
+    ],
+    [
+     1165,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     1205,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     1245,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     1285,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     1325,
+     "Kamilo Sanclemente & Dabeat",
+     "Passing Lights (Mayro Remix)"
+    ],
+    [
+     1365,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1405,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1445,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1485,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1525,
+     "Cromia",
+     "Aurora Lines"
+    ],
+    [
+     1565,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1605,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1645,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1685,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1725,
+     "Jiminy Hop",
+     "Levera"
+    ],
+    [
+     1765,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1805,
+     "Mayro",
+     "Gede"
+    ],
+    [
+     1845,
+     "Mayro",
+     "Gede"
+    ],
+    [
+     1885,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     1925,
+     "Mayro",
+     "Gede"
+    ],
+    [
+     1965,
+     "Mayro",
+     "Gede"
+    ],
+    [
+     2005,
+     "Koto",
+     "Visitors"
+    ],
+    [
+     2045,
+     "John Grand",
+     "Fired Up"
+    ],
+    [
+     2085,
+     "Mayro",
+     "Gede"
+    ],
+    [
+     2125,
+     "Subjoi & Adam Emil",
+     "Soulless"
+    ],
+    [
+     2165,
+     "Walmanner",
+     "Living In Matrix"
+    ],
+    [
+     2205,
+     "Dantiez Saunderson",
+     "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+    ],
+    [
+     2245,
+     "Dantiez Saunderson",
+     "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+    ],
+    [
+     2285,
+     "Dowden",
+     "Disposition"
+    ],
+    [
+     2325,
+     "Dowden",
+     "Disposition"
+    ],
+    [
+     2365,
+     "Dantiez Saunderson",
+     "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+    ],
+    [
+     2405,
+     "Northern Project",
+     "Kashmir"
+    ],
+    [
+     2445,
+     "Vortex",
+     "Sandstorm Synth"
+    ],
+    [
+     2485,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     2525,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     2565,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     2605,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2645,
+     "Scippo",
+     "Jan P (Ruben Karapetyan Remix)"
+    ],
+    [
+     2685,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     2725,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     2765,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     2805,
+     "Two Are",
+     "Magic Voice"
+    ],
+    [
+     2845,
+     "Sidekick",
+     "Deep Fear (Phobia Radio Edit)"
+    ],
+    [
+     2885,
+     "Two Are",
+     "Magic Voice"
+    ],
+    [
+     2925,
+     "Two Are",
+     "Magic Voice"
+    ],
+    [
+     2965,
+     "Two Are",
+     "Magic Voice"
+    ],
+    [
+     3005,
+     "Fabio Fuso",
+     "Obscurity"
+    ],
+    [
+     3045,
+     "Two Are",
+     "Magic Voice"
+    ],
+    [
+     3085,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     3125,
+     "Solid Stone",
+     "Black Market"
+    ],
+    [
+     3165,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3205,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3245,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3285,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3325,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3365,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3405,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3445,
+     "VegaZ SL",
+     "The Lights (Maze 28 Remix)"
+    ],
+    [
+     3485,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     3525,
+     "Spiky Cactus",
+     "No Limits"
+    ],
+    [
+     3565,
+     "D'nox",
+     "Full Moon"
+    ],
+    [
+     3605,
+     "D'nox",
+     "Full Moon"
+    ],
+    [
+     3645,
+     "Dua Lipa",
+     "Don't Start Now (Kungs Remix)"
+    ],
+    [
+     3685,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     3725,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     3765,
+     "Art Alfie",
+     "Hideouts"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 43.6
+}
