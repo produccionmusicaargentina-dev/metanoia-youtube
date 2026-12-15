@@ -1,0 +1,967 @@
+{
+ "ep": 261,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    745,
+    1065,
+    1425,
+    1665,
+    2025,
+    2305,
+    2625,
+    2945,
+    3145,
+    3505,
+    3785,
+    4025,
+    4345,
+    4745,
+    4825,
+    5145,
+    5465,
+    5785,
+    6065,
+    6305,
+    6585,
+    6865,
+    7105
+   ],
+   "ok": 22,
+   "n": 25,
+   "escuchado": [
+    [
+     5,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     45,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     85,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     125,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     165,
+     "MadMusic Special",
+     "WiFi"
+    ],
+    [
+     205,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     245,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     285,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     325,
+     "Speurtocht",
+     "Titchadshi"
+    ],
+    [
+     365,
+     "Mdu & Bongza",
+     "Gear R"
+    ],
+    [
+     405,
+     "River Lilly",
+     "Waiting for the Night to Break"
+    ],
+    [
+     445,
+     "Psyche",
+     "Love Unkind (Live)"
+    ],
+    [
+     485,
+     "Haldo",
+     "Part"
+    ],
+    [
+     525,
+     "Haldo",
+     "Part"
+    ],
+    [
+     565,
+     "Haldo",
+     "Part"
+    ],
+    [
+     605,
+     "Haldo",
+     "Part"
+    ],
+    [
+     645,
+     "Haldo",
+     "Part"
+    ],
+    [
+     685,
+     "Haldo",
+     "Part"
+    ],
+    [
+     725,
+     "Haldo",
+     "Part"
+    ],
+    [
+     765,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     805,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     845,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     885,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     925,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     965,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     1005,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     1045,
+     "Mulya",
+     "Mundu Fires"
+    ],
+    [
+     1085,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1125,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1165,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1205,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1245,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1285,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1325,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1365,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1405,
+     "Roswell Brothers",
+     "Civilization (feat. Sunset Amanda) [Ivan De La Rouch Remix]"
+    ],
+    [
+     1445,
+     "Argia",
+     "Anhelo"
+    ],
+    [
+     1485,
+     "Skinnerbox",
+     "Wet Shoes"
+    ],
+    [
+     1525,
+     "Argia",
+     "Anhelo"
+    ],
+    [
+     1565,
+     "Argia",
+     "Anhelo"
+    ],
+    [
+     1605,
+     "Argia",
+     "Anhelo"
+    ],
+    [
+     1645,
+     "Argia",
+     "Anhelo"
+    ],
+    [
+     1685,
+     "Julian Schraven",
+     "Tautologic Lights"
+    ],
+    [
+     1725,
+     "Julian Schraven",
+     "Tautologic Lights"
+    ],
+    [
+     1765,
+     "Video Game Raps",
+     "Under The Source Tree Programming Music"
+    ],
+    [
+     1805,
+     "Skua & Joshua Ollerton",
+     "Sand (Mescadi Remix)"
+    ],
+    [
+     1845,
+     "Julian Schraven",
+     "Tautologic Lights"
+    ],
+    [
+     1885,
+     "D.General & Deep Essentials",
+     "Oceans (Groovy Mix)"
+    ],
+    [
+     1925,
+     "Mdu & Bongza",
+     "Gear R"
+    ],
+    [
+     1965,
+     "Julian Schraven",
+     "Tautologic Lights"
+    ],
+    [
+     2005,
+     "Julian Schraven",
+     "Tautologic Lights"
+    ],
+    [
+     2045,
+     "Radeckt",
+     "Virtuous Gaze"
+    ],
+    [
+     2085,
+     "Radeckt",
+     "Virtuous Gaze"
+    ],
+    [
+     2125,
+     "Radeckt",
+     "Virtuous Gaze"
+    ],
+    [
+     2165,
+     "Radeckt",
+     "Virtuous Gaze"
+    ],
+    [
+     2205,
+     "Radeckt",
+     "Virtuous Gaze"
+    ],
+    [
+     2245,
+     "Radeckt",
+     "Virtuous Gaze"
+    ],
+    [
+     2285,
+     "Radeckt",
+     "Virtuous Gaze"
+    ],
+    [
+     2325,
+     "Senol Serbest",
+     "Concentrate"
+    ],
+    [
+     2365,
+     "Senol Serbest",
+     "Concentrate"
+    ],
+    [
+     2405,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     2445,
+     "AndreiD",
+     "Voyage (Remix)"
+    ],
+    [
+     2485,
+     "Senol Serbest",
+     "Concentrate"
+    ],
+    [
+     2525,
+     "Senol Serbest",
+     "Concentrate"
+    ],
+    [
+     2565,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     2605,
+     "Alain Grasselli",
+     "Sonnenschiff"
+    ],
+    [
+     2645,
+     "Eran Hersh & Anorre",
+     "Ethnosync (Extended)"
+    ],
+    [
+     2685,
+     "SEVENTH",
+     "Bad Dreams (Afro House)"
+    ],
+    [
+     2725,
+     "Modi Nochi & Tim Enso",
+     "I Feel Love"
+    ],
+    [
+     2765,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "Kerberos"
+    ],
+    [
+     2805,
+     "Eran Hersh & Anorre",
+     "Ethnosync (Extended)"
+    ],
+    [
+     2845,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     2885,
+     "Wehbba",
+     "Backlash"
+    ],
+    [
+     2925,
+     "Louie Vega & Jay 'Sinister' Sealee",
+     "Diamond Life (feat. Julie McKnight) [Dance Ritual Mix]"
+    ],
+    [
+     2965,
+     "Arba Han",
+     "Timelaps"
+    ],
+    [
+     3005,
+     "Abity & Gabo Martin",
+     "Trigger"
+    ],
+    [
+     3045,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     3085,
+     "Arba Han",
+     "Timelaps"
+    ],
+    [
+     3125,
+     "Sezer Ulker",
+     "Medusa"
+    ],
+    [
+     3165,
+     "ANMA",
+     "Drone"
+    ],
+    [
+     3205,
+     "ANMA",
+     "Drone"
+    ],
+    [
+     3245,
+     "Monolink",
+     "Return to Oz"
+    ],
+    [
+     3285,
+     "Darque & Da Capo",
+     "Yauna (feat. Idd Aziz)"
+    ],
+    [
+     3325,
+     "ANMA",
+     "Drone"
+    ],
+    [
+     3365,
+     "ANMA",
+     "Drone"
+    ],
+    [
+     3405,
+     "Dapa Deep",
+     "The Moment"
+    ],
+    [
+     3445,
+     "Monolink",
+     "Return to Oz"
+    ],
+    [
+     3485,
+     "Sezer Ulker",
+     "Medusa"
+    ],
+    [
+     3525,
+     "Oliver Koletzki",
+     "La Hora de Mosquitos"
+    ],
+    [
+     3565,
+     "Oliver Koletzki",
+     "La Hora de Mosquitos"
+    ],
+    [
+     3605,
+     "Oliver Koletzki",
+     "La Hora de Mosquitos"
+    ],
+    [
+     3645,
+     "Oliver Koletzki",
+     "La Hora de Mosquitos"
+    ],
+    [
+     3685,
+     "Oliver Koletzki",
+     "La Hora de Mosquitos"
+    ],
+    [
+     3725,
+     "Oliver Koletzki",
+     "La Hora de Mosquitos"
+    ],
+    [
+     3765,
+     "Moby",
+     "Natural Blues (Reinier Zonneveld Homage Remix)"
+    ],
+    [
+     3805,
+     "Moonclipse",
+     "Doux"
+    ],
+    [
+     3845,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     3885,
+     "Moonclipse",
+     "Doux"
+    ],
+    [
+     3925,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     3965,
+     "ZuluMafia & Coco Moloi",
+     "Izikhalo"
+    ],
+    [
+     4005,
+     "Clara Hill Meets Atjazz, Clara Hill, Atjazz & Aquatone",
+     "Nowhere (I Can Go) [Aquatone Dub]"
+    ],
+    [
+     4045,
+     "Addie Manson",
+     "Bad Girls"
+    ],
+    [
+     4085,
+     "Addie Manson",
+     "Bad Girls"
+    ],
+    [
+     4125,
+     "Addie Manson",
+     "Bad Girls"
+    ],
+    [
+     4165,
+     "Johan Tronestam",
+     "The Roswell post-reflection"
+    ],
+    [
+     4205,
+     "Addie Manson",
+     "Bad Girls"
+    ],
+    [
+     4245,
+     "Addie Manson",
+     "Bad Girls"
+    ],
+    [
+     4285,
+     "Addie Manson",
+     "Bad Girls"
+    ],
+    [
+     4325,
+     "Addie Manson",
+     "Bad Girls"
+    ],
+    [
+     4365,
+     "Yocon",
+     "Illusion"
+    ],
+    [
+     4405,
+     "Yocon",
+     "Illusion"
+    ],
+    [
+     4445,
+     "Yocon",
+     "Illusion"
+    ],
+    [
+     4485,
+     "Yocon",
+     "Illusion"
+    ],
+    [
+     4525,
+     "Yocon",
+     "Illusion"
+    ],
+    [
+     4565,
+     "Yocon",
+     "Illusion"
+    ],
+    [
+     4605,
+     "Yocon",
+     "Illusion"
+    ],
+    [
+     4645,
+     "Meduza",
+     "Piece Of Your Heart (Amice Remix) (feat. Goodboys)"
+    ],
+    [
+     4685,
+     "Mohd. Rafi & Sushma Shreshtha",
+     "Kya Hua Tera Wada (Remix)"
+    ],
+    [
+     4725,
+     "Mega Funk SC",
+     "Mega Funk Fritos"
+    ],
+    [
+     4765,
+     "Yocon",
+     "My House"
+    ],
+    [
+     4805,
+     "Mohd. Rafi & Sushma Shreshtha",
+     "Kya Hua Tera Wada (Remix)"
+    ],
+    [
+     4845,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     4885,
+     "Curator Kitty (CKtheDJ)",
+     "Power to the People"
+    ],
+    [
+     4925,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     4965,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     5005,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     5045,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     5085,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     5125,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     5165,
+     "Damon Jee & Darlyn Vlys",
+     "Leaving Earth"
+    ],
+    [
+     5205,
+     "Amour Propre",
+     "Blurred Signal"
+    ],
+    [
+     5245,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     5285,
+     "NOCTIV",
+     "Sacred Waves(Afro House)"
+    ],
+    [
+     5325,
+     "Alex Bradshaw",
+     "Is There Doubt a Foot?"
+    ],
+    [
+     5365,
+     "Louis Bongo & Francesco Bove",
+     "Renaissance"
+    ],
+    [
+     5405,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     5445,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     5485,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     5525,
+     "Maarka",
+     "Rectal Molly"
+    ],
+    [
+     5565,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     5605,
+     "Maarka",
+     "Rectal Molly"
+    ],
+    [
+     5645,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     5685,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     5725,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     5765,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     5805,
+     "Vini Pistori",
+     "No Pretend"
+    ],
+    [
+     5845,
+     "Vini Pistori",
+     "No Pretend"
+    ],
+    [
+     5885,
+     "Vini Pistori",
+     "No Pretend"
+    ],
+    [
+     5925,
+     "Shavonne",
+     "So, Tell Me, Tell Me (Vocal Mix)"
+    ],
+    [
+     5965,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     6005,
+     "Bondarev",
+     "Manshivaan"
+    ],
+    [
+     6045,
+     "BeatSaga",
+     "LAST DANCE"
+    ],
+    [
+     6085,
+     "PAT. H",
+     "Phoenix"
+    ],
+    [
+     6125,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     6165,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     6205,
+     "J Wind Chaves Dist",
+     "Dw believer and you without you"
+    ],
+    [
+     6245,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     6285,
+     "Angie Jeu Bin",
+     "Rose Petals Dream"
+    ],
+    [
+     6325,
+     "Oliver Poll & Cafe De Anatolia",
+     "Magadicka"
+    ],
+    [
+     6365,
+     "Oliver Poll & Cafe De Anatolia",
+     "Magadicka"
+    ],
+    [
+     6405,
+     "Oliver Poll & Cafe De Anatolia",
+     "Magadicka"
+    ],
+    [
+     6445,
+     "CamelPhat & ARTBAT",
+     "For a Feeling (feat. RHODES) [Dark Matter Edit]"
+    ],
+    [
+     6485,
+     "Angie Jeu Bin",
+     "Rose Petals Dream"
+    ],
+    [
+     6525,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     6565,
+     "Sebastian Carter",
+     "Klangbild"
+    ],
+    [
+     6605,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     6645,
+     "Asad Sheikh",
+     "Along Came Polly (Mixed)"
+    ],
+    [
+     6685,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     6725,
+     "Starkato",
+     "Python"
+    ],
+    [
+     6765,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     6805,
+     "Danekoo1",
+     "Ameno Euro Dance"
+    ],
+    [
+     6845,
+     "DJ Mysterioo Arif & DJ Katrin Love",
+     "Grey"
+    ],
+    [
+     6885,
+     "Alex Kaspersky",
+     "Ready to Win (Radio Mix) [feat. Aquarius Heaven]"
+    ],
+    [
+     6925,
+     "Alex Kaspersky",
+     "Ready to Win (Radio Mix) [feat. Aquarius Heaven]"
+    ],
+    [
+     6965,
+     "Alex Kaspersky",
+     "Ready to Win (Radio Mix) [feat. Aquarius Heaven]"
+    ],
+    [
+     7005,
+     "Alex Kaspersky",
+     "Ready to Win (Radio Mix) [feat. Aquarius Heaven]"
+    ],
+    [
+     7045,
+     "Alex Kaspersky",
+     "Ready to Win (Radio Mix) [feat. Aquarius Heaven]"
+    ],
+    [
+     7085,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     7125,
+     "Marc DePulse",
+     "Phenomena (Damon Jee Remix)"
+    ],
+    [
+     7165,
+     "Marc DePulse",
+     "Phenomena (Damon Jee Remix)"
+    ],
+    [
+     7205,
+     "Marc DePulse",
+     "Phenomena (Damon Jee Remix)"
+    ],
+    [
+     7245,
+     "Marc DePulse",
+     "Phenomena (Damon Jee Remix)"
+    ],
+    [
+     7285,
+     "Marc DePulse",
+     "Phenomena (Damon Jee Remix)"
+    ],
+    [
+     7325,
+     "Marc DePulse",
+     "Phenomena (Damon Jee Remix)"
+    ],
+    [
+     7365,
+     "Marc DePulse",
+     "Phenomena (Damon Jee Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 86.0
+}

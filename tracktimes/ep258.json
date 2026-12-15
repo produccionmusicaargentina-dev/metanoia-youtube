@@ -1,0 +1,476 @@
+{
+ "ep": 258,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Brizas",
+   "start": 0,
+   "times": [
+    0,
+    332,
+    665,
+    1052,
+    1438,
+    1825,
+    2065,
+    2465,
+    2905
+   ],
+   "ok": 6,
+   "n": 9,
+   "escuchado": [
+    [
+     5,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     45,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     85,
+     "MEDUZA, Becky Hill & Goodboys",
+     "Lose Control"
+    ],
+    [
+     125,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     165,
+     "DJ Antoine",
+     "Ma Cherie (DJ Antoine vs. Mad Mark 2k12 French Radio Edit)"
+    ],
+    [
+     205,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     245,
+     "Red Carpet",
+     "Alright (Brad Carter Remix)"
+    ],
+    [
+     285,
+     "Daniel",
+     "When I Look up to the Heavens"
+    ],
+    [
+     325,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     365,
+     "Motion Keyz",
+     "Scary Hours (feat. Dj Shaps)"
+    ],
+    [
+     405,
+     "Ralph Noah & U-Gin",
+     "L'appuntamento"
+    ],
+    [
+     445,
+     "Dosem",
+     "All Locations (Edit)"
+    ],
+    [
+     485,
+     "Dosem",
+     "All Locations (Edit)"
+    ],
+    [
+     525,
+     "VibeVault",
+     "Pulse of the Night"
+    ],
+    [
+     565,
+     "Rob Rhythm",
+     "My Bed (feat. DH)"
+    ],
+    [
+     605,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     645,
+     "Christian Baez & Adrian Oblanca",
+     "Pandora"
+    ],
+    [
+     685,
+     "Moti Brothers",
+     "Magic Moments (Deep Active Sound Remix)"
+    ],
+    [
+     725,
+     "Moti Brothers",
+     "Magic Moments (Deep Active Sound Remix)"
+    ],
+    [
+     765,
+     "Unknown Artist ‎",
+     "Materie Prima (Nanel002)"
+    ],
+    [
+     805,
+     "Moti Brothers",
+     "Magic Moments (Deep Active Sound Remix)"
+    ],
+    [
+     845,
+     "Moti Brothers",
+     "Magic Moments (Deep Active Sound Remix)"
+    ],
+    [
+     885,
+     "Allies for Everyone",
+     "Bunker (Jay Hill's Dreamy Tech Remix)"
+    ],
+    [
+     925,
+     "Trilucid & Esque",
+     "The Key"
+    ],
+    [
+     965,
+     "Moti Brothers",
+     "Magic Moments (Deep Active Sound Remix)"
+    ],
+    [
+     1005,
+     "Deniece Williams",
+     "Let's Hear It for the Boy"
+    ],
+    [
+     1045,
+     "Max Styler & Kyle Walker",
+     "Give It Up"
+    ],
+    [
+     1085,
+     "Nightcrawlers",
+     "Push the Feeling On (T. Tommy Victor Perez & Vicente Ferrer Remix)"
+    ],
+    [
+     1125,
+     "Nina",
+     "I'm So Excited (Solid State Dance Remix)"
+    ],
+    [
+     1165,
+     "The DangerFeel Newbies",
+     "What Am I Here for? (Ndatl Vocal)"
+    ],
+    [
+     1205,
+     "Nightcrawlers",
+     "Push the Feeling On (T. Tommy Victor Perez & Vicente Ferrer Remix)"
+    ],
+    [
+     1245,
+     "Jonas Blue & Wh0",
+     "Girl 2.0"
+    ],
+    [
+     1285,
+     "DJ Dai",
+     "Boru"
+    ],
+    [
+     1325,
+     "Gussy",
+     "Take It All"
+    ],
+    [
+     1365,
+     "Claudio Topputo & Fabrizio Maselli",
+     "My Hands (Santi Fernández Remix)"
+    ],
+    [
+     1405,
+     "Spiky Cactus",
+     "No Limits"
+    ],
+    [
+     1445,
+     "CHRIS STASSY & S.A.M.",
+     "Breather"
+    ],
+    [
+     1485,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1525,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1565,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1605,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     1645,
+     "Jon Cutler",
+     "It's Yours (feat. E-Man) [Distant Music Mix]"
+    ],
+    [
+     1685,
+     "Robert Georgescu & White",
+     "Run Deep (Radio Edit)"
+    ],
+    [
+     1725,
+     "Robert Georgescu & White",
+     "Run Deep (Radio Edit)"
+    ],
+    [
+     1765,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1805,
+     "Resonant Beat",
+     "Lorayne-Something about You Best of Deep House 2025 | Chill & Sleep Mix – Deep Relax Feelings"
+    ],
+    [
+     1845,
+     "SHRI (IND)",
+     "Pirinska Kitka"
+    ],
+    [
+     1885,
+     "DJ Chus",
+     "Amapola"
+    ],
+    [
+     1925,
+     "DJ Chus",
+     "Amapola"
+    ],
+    [
+     1965,
+     "Vibe Killers & Marie Berson",
+     "Let's Groove"
+    ],
+    [
+     2005,
+     "DJ Chus",
+     "Amapola"
+    ],
+    [
+     2045,
+     "DJ Chus",
+     "Amapola"
+    ],
+    [
+     2085,
+     "Berdu",
+     "Ciclon (Rudra Remix)"
+    ],
+    [
+     2125,
+     "DJ Chus",
+     "Amapola"
+    ],
+    [
+     2165,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     2205,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     2245,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     2285,
+     "Daniel Madlung & Johannes Retschke",
+     "Foursday"
+    ],
+    [
+     2325,
+     "Kraken",
+     "Meduza"
+    ],
+    [
+     2365,
+     "Kraken",
+     "Meduza"
+    ],
+    [
+     2405,
+     "Kraken",
+     "Meduza"
+    ],
+    [
+     2445,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     2485,
+     "Cocho",
+     "Never Settle"
+    ],
+    [
+     2525,
+     "Moby",
+     "Natural Blues (Reinier Zonneveld Homage Remix)"
+    ],
+    [
+     2565,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     2605,
+     "Gorje Hewek, Lost Desert & Volen Sentir",
+     "Fluminnese (12\" Version)"
+    ],
+    [
+     2645,
+     "Gorje Hewek, Lost Desert & Volen Sentir",
+     "Fluminnese (12\" Version)"
+    ],
+    [
+     2685,
+     "Gorje Hewek, Lost Desert & Volen Sentir",
+     "Fluminnese (12\" Version)"
+    ],
+    [
+     2725,
+     "Gorje Hewek, Lost Desert & Volen Sentir",
+     "Fluminnese (12\" Version)"
+    ],
+    [
+     2765,
+     "Gorje Hewek, Lost Desert & Volen Sentir",
+     "Fluminnese (12\" Version)"
+    ],
+    [
+     2805,
+     "Gorje Hewek, Lost Desert & Volen Sentir",
+     "Fluminnese (12\" Version)"
+    ],
+    [
+     2845,
+     "Ohmme",
+     "Fashion"
+    ],
+    [
+     2885,
+     "House Victimz & Kaleido",
+     "Uthando (feat. Bonj)"
+    ],
+    [
+     2925,
+     "Amonita",
+     "Moon Dust"
+    ],
+    [
+     2965,
+     "all things break",
+     "dots"
+    ],
+    [
+     3005,
+     "Amonita",
+     "Moon Dust"
+    ],
+    [
+     3045,
+     "Amonita",
+     "Moon Dust"
+    ],
+    [
+     3085,
+     "Amonita",
+     "Moon Dust"
+    ],
+    [
+     3125,
+     "Amonita",
+     "Moon Dust"
+    ],
+    [
+     3165,
+     "The Jargons & ZuluMafia",
+     "Sinday"
+    ],
+    [
+     3205,
+     "Pedro Bertho",
+     "Tornei (feat. Mariana Gehring) [Feel Fly Estatico Danzante Remix]"
+    ],
+    [
+     3245,
+     "Gianni Romano, Emanuele Esposito & &friends",
+     "It's Not Right (&friends Remake) [feat. Helen Tesfazghi] [Radio Edit]"
+    ],
+    [
+     3285,
+     "Pedro Bertho",
+     "Tornei (feat. Mariana Gehring) [Feel Fly Estatico Danzante Remix]"
+    ],
+    [
+     3325,
+     "Last Local",
+     "Scar L"
+    ],
+    [
+     3365,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     3405,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     3445,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     3485,
+     "Blake Neely",
+     "I Know You"
+    ],
+    [
+     3525,
+     "Pedro Bertho",
+     "Tornei (feat. Mariana Gehring) [Feel Fly Estatico Danzante Remix]"
+    ],
+    [
+     3565,
+     "Pedro Bertho",
+     "Tornei (feat. Mariana Gehring) [Feel Fly Estatico Danzante Remix]"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 40.8
+}
