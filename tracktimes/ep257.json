@@ -1,0 +1,1085 @@
+{
+ "ep": 257,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    665,
+    905,
+    1185,
+    1465,
+    1745,
+    2025,
+    2305,
+    2585,
+    2865,
+    3105,
+    3265,
+    3705,
+    3865,
+    4195
+   ],
+   "ok": 13,
+   "n": 16,
+   "escuchado": [
+    [
+     5,
+     "Dj clock",
+     "Distortion"
+    ],
+    [
+     45,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     85,
+     "Moby",
+     "Natural Blues (Reinier Zonneveld Homage Remix)"
+    ],
+    [
+     125,
+     "Moonclipse",
+     "Doux"
+    ],
+    [
+     165,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     205,
+     "Moonclipse",
+     "Doux"
+    ],
+    [
+     245,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     285,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     325,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     365,
+     "DJ MO",
+     "Astronomia (Coffin Dance)"
+    ],
+    [
+     405,
+     "Darque & Jnr SA",
+     "Areyeng (feat. Musa Keys & Leandra.Vert)"
+    ],
+    [
+     445,
+     "Eclept & 2049",
+     "Tic Tak"
+    ],
+    [
+     485,
+     "Eclept & 2049",
+     "Tic Tak"
+    ],
+    [
+     525,
+     "Borsky",
+     "How You Like It"
+    ],
+    [
+     565,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     605,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     645,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     685,
+     "Mari MaLe",
+     "Rolling Feels"
+    ],
+    [
+     725,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     765,
+     "Mari MaLe",
+     "Rolling Feels"
+    ],
+    [
+     805,
+     "Mari MaLe",
+     "Rolling Feels"
+    ],
+    [
+     845,
+     "DJ Yoyo Sanchez",
+     "Feel that Beat Warm Up"
+    ],
+    [
+     885,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     925,
+     "Alar & Alexey Union",
+     "Im Going Big"
+    ],
+    [
+     965,
+     "Alar & Alexey Union",
+     "Im Going Big"
+    ],
+    [
+     1005,
+     "Alar & Alexey Union",
+     "Im Going Big"
+    ],
+    [
+     1045,
+     "Stereotyp",
+     "Keepin Me (Fauna Flash Remix)"
+    ],
+    [
+     1085,
+     "Alar & Alexey Union",
+     "Im Going Big"
+    ],
+    [
+     1125,
+     "Alar & Alexey Union",
+     "Im Going Big"
+    ],
+    [
+     1165,
+     "Alar & Alexey Union",
+     "Im Going Big"
+    ],
+    [
+     1205,
+     "Space Food & Groove Shack",
+     "Luv Machine"
+    ],
+    [
+     1245,
+     "Iker Jiménez",
+     "Horizoon"
+    ],
+    [
+     1285,
+     "Space Food & Groove Shack",
+     "Luv Machine"
+    ],
+    [
+     1325,
+     "Space Food & Groove Shack",
+     "Luv Machine"
+    ],
+    [
+     1365,
+     "Space Food & Groove Shack",
+     "Luv Machine"
+    ],
+    [
+     1405,
+     "Space Food & Groove Shack",
+     "Luv Machine"
+    ],
+    [
+     1445,
+     "Iker Jiménez",
+     "Horizoon"
+    ],
+    [
+     1485,
+     "Mariz",
+     "Together (RIKO & GUGGA Remix)"
+    ],
+    [
+     1525,
+     "Mariz",
+     "Together (RIKO & GUGGA Remix)"
+    ],
+    [
+     1565,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1605,
+     "Mariz",
+     "Together (RIKO & GUGGA Remix)"
+    ],
+    [
+     1645,
+     "Mariz",
+     "Together (RIKO & GUGGA Remix)"
+    ],
+    [
+     1685,
+     "Mariz",
+     "Together (RIKO & GUGGA Remix)"
+    ],
+    [
+     1725,
+     "Mariz",
+     "Together (RIKO & GUGGA Remix)"
+    ],
+    [
+     1765,
+     "Niconé & Dirty Doering",
+     "Moonchild (feat. Leonie Sky) [Club Edit]"
+    ],
+    [
+     1805,
+     "Niconé & Dirty Doering",
+     "Moonchild (feat. Leonie Sky) [Club Edit]"
+    ],
+    [
+     1845,
+     "The House Duo",
+     "Fast Car"
+    ],
+    [
+     1885,
+     "Niconé & Dirty Doering",
+     "Moonchild (feat. Leonie Sky) [Club Edit]"
+    ],
+    [
+     1925,
+     "Niconé & Dirty Doering",
+     "Moonchild (feat. Leonie Sky) [Club Edit]"
+    ],
+    [
+     1965,
+     "Niconé & Dirty Doering",
+     "Moonchild (feat. Leonie Sky) [Club Edit]"
+    ],
+    [
+     2005,
+     "The House Duo",
+     "Fast Car"
+    ],
+    [
+     2045,
+     "The House Duo",
+     "Fast Car"
+    ],
+    [
+     2085,
+     "mostafa ryad",
+     "The Industry 911, Pt. 4"
+    ],
+    [
+     2125,
+     "mostafa ryad",
+     "The Industry 911, Pt. 4"
+    ],
+    [
+     2165,
+     "mostafa ryad",
+     "The Industry 911, Pt. 4"
+    ],
+    [
+     2205,
+     "mostafa ryad",
+     "The Industry 911, Pt. 4"
+    ],
+    [
+     2245,
+     "mostafa ryad",
+     "The Industry - We Are Back, Pt.9"
+    ],
+    [
+     2285,
+     "Monolink",
+     "Return to Oz"
+    ],
+    [
+     2325,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     2365,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     2405,
+     "Watermät",
+     "Bullit"
+    ],
+    [
+     2445,
+     "Paul Keeley",
+     "A Sort of Homecoming (Michael Cassette Remix)"
+    ],
+    [
+     2485,
+     "Jam & Spoon",
+     "Right in the Night (The Pure Mix 01) [feat. Plavka] [Morttagua Remix]"
+    ],
+    [
+     2525,
+     "Lionel Richie",
+     "Say You, Say Me"
+    ],
+    [
+     2565,
+     "Rampa, Sparrow (CH) & Sparrow & Barbossa",
+     "Champion"
+    ],
+    [
+     2605,
+     "Luccas Deo, Moonphazes & Proxxy (BR)",
+     "Pulse"
+    ],
+    [
+     2645,
+     "Stereoclip",
+     "Sunset Drive"
+    ],
+    [
+     2685,
+     "Luccas Deo, Moonphazes & Proxxy (BR)",
+     "Pulse"
+    ],
+    [
+     2725,
+     "Disco Chicken",
+     "You Got the 80s in My Butt"
+    ],
+    [
+     2765,
+     "Luccas Deo, Moonphazes & Proxxy (BR)",
+     "Pulse"
+    ],
+    [
+     2805,
+     "Luccas Deo, Moonphazes & Proxxy (BR)",
+     "Pulse"
+    ],
+    [
+     2845,
+     "Paul Keeley",
+     "A Sort of Homecoming (Michael Cassette Remix)"
+    ],
+    [
+     2885,
+     "Teri Berka",
+     "Phenomen"
+    ],
+    [
+     2925,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     2965,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     3005,
+     "Teri Berka",
+     "Phenomen"
+    ],
+    [
+     3045,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3085,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     3125,
+     "Plasmatique",
+     "Levitate"
+    ],
+    [
+     3165,
+     "Plasmatique",
+     "Levitate"
+    ],
+    [
+     3245,
+     "Marc Molina",
+     "Drift"
+    ],
+    [
+     3285,
+     "Yellow Space",
+     "Searching"
+    ],
+    [
+     3325,
+     "Papa Tin",
+     "Darkness"
+    ],
+    [
+     3365,
+     "Yellow Space",
+     "Searching"
+    ],
+    [
+     3405,
+     "Yellow Space",
+     "Searching"
+    ],
+    [
+     3445,
+     "Papa Tin",
+     "Darkness"
+    ],
+    [
+     3485,
+     "Papa Tin",
+     "Darkness"
+    ],
+    [
+     3525,
+     "Yellow Space",
+     "Searching"
+    ],
+    [
+     3565,
+     "Ohmme",
+     "Fashion"
+    ],
+    [
+     3605,
+     "David Lowe",
+     "Breaking Out (Radio Mix)"
+    ],
+    [
+     3645,
+     "Ohmme",
+     "Fashion"
+    ],
+    [
+     3685,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     3725,
+     "Aphasia",
+     "Fractured Shadows (Maarten Spoor Remix)"
+    ],
+    [
+     3765,
+     "Aphasia",
+     "Fractured Shadows (Maarten Spoor Remix)"
+    ],
+    [
+     3805,
+     "Criss Source",
+     "Hugs´n Kisses"
+    ],
+    [
+     3845,
+     "Janiyoon",
+     "Glimmer"
+    ],
+    [
+     3885,
+     "Coeus",
+     "Paramount"
+    ],
+    [
+     3925,
+     "Coeus",
+     "Paramount"
+    ],
+    [
+     3965,
+     "Sentrica",
+     "Wildstone Sunveil"
+    ],
+    [
+     4005,
+     "Coeus",
+     "Paramount"
+    ],
+    [
+     4045,
+     "Coeus",
+     "Paramount"
+    ],
+    [
+     4085,
+     "Journey",
+     "Don't Stop Believin' (Mixed)"
+    ],
+    [
+     4125,
+     "Dualogic",
+     "Sunshine Down (Original Mix)"
+    ],
+    [
+     4165,
+     "DJ Dax",
+     "Forever With Us"
+    ],
+    [
+     4205,
+     "Amour Propre",
+     "Blurred Signal"
+    ],
+    [
+     4245,
+     "Moxy Edits",
+     "Moxy Edits 001"
+    ],
+    [
+     4285,
+     "Clavis",
+     "Rocket Dial"
+    ],
+    [
+     4325,
+     "Eduardo Alvarado",
+     "Cerveza Especial"
+    ],
+    [
+     4365,
+     "Eduardo Alvarado",
+     "Cerveza Especial"
+    ],
+    [
+     4405,
+     "Davi & Definition",
+     "Désolé"
+    ],
+    [
+     4445,
+     "Vortex",
+     "Sandstorm Synth"
+    ],
+    [
+     4485,
+     "John Price",
+     "Wind Up Missin You (Dee Jay Silver x John Price Remix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Anto Rosano",
+   "start": 0,
+   "times": [
+    0,
+    545,
+    825,
+    1105,
+    1385,
+    1985,
+    2025,
+    2065,
+    2585,
+    2785,
+    3145,
+    3425
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Matan Caspi & R3cycle",
+     "Amphibious"
+    ],
+    [
+     45,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     85,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     125,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     165,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     205,
+     "Matan Caspi & R3cycle",
+     "Amphibious"
+    ],
+    [
+     245,
+     "Eduardo Luzquiños & Eugene Star",
+     "Roses (House Remix)"
+    ],
+    [
+     285,
+     "Matan Caspi & R3cycle",
+     "Amphibious"
+    ],
+    [
+     325,
+     "Matan Caspi & R3cycle",
+     "Amphibious"
+    ],
+    [
+     365,
+     "Matan Caspi & R3cycle",
+     "Amphibious"
+    ],
+    [
+     405,
+     "Matan Caspi & R3cycle",
+     "Amphibious"
+    ],
+    [
+     445,
+     "Bedouin, Luch & Karl Williams",
+     "The Only One (Radio Edit)"
+    ],
+    [
+     485,
+     "Teddy Pendergrass",
+     "I Don't Love You Anymore (Damian Lazarus Re-Shape)"
+    ],
+    [
+     525,
+     "Brett Jacobs",
+     "Law of Averages (Io Mulen Remix)"
+    ],
+    [
+     565,
+     "Venao",
+     "Cerebral (Auseeb Remix)"
+    ],
+    [
+     605,
+     "Venao",
+     "Cerebral (Auseeb Remix)"
+    ],
+    [
+     645,
+     "Venao",
+     "Cerebral (Auseeb Remix)"
+    ],
+    [
+     685,
+     "Syke 'n' Sugarstarr",
+     "Ticket 2 Ride (Extended Mix)"
+    ],
+    [
+     725,
+     "Venao",
+     "Cerebral (Auseeb Remix)"
+    ],
+    [
+     765,
+     "Teddy Pendergrass",
+     "I Don't Love You Anymore (Damian Lazarus Re-Shape)"
+    ],
+    [
+     805,
+     "Da Vynalist",
+     "Made by Africa"
+    ],
+    [
+     845,
+     "Teklix",
+     "Blind Dreams"
+    ],
+    [
+     885,
+     "Teklix",
+     "Blind Dreams"
+    ],
+    [
+     925,
+     "Teklix",
+     "Blind Dreams"
+    ],
+    [
+     965,
+     "Teklix",
+     "Blind Dreams"
+    ],
+    [
+     1005,
+     "Teklix",
+     "Blind Dreams"
+    ],
+    [
+     1045,
+     "Teklix",
+     "Blind Dreams"
+    ],
+    [
+     1085,
+     "Teklix",
+     "Blind Dreams"
+    ],
+    [
+     1125,
+     "Diego Acosta & Chär Spinelli",
+     "Sonhos"
+    ],
+    [
+     1165,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     1205,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     1245,
+     "Diego Acosta & Chär Spinelli",
+     "Sonhos"
+    ],
+    [
+     1285,
+     "Kerri Chandler",
+     "Atmosphere (The Lost Dubs)"
+    ],
+    [
+     1325,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     1365,
+     "Diego Acosta & Chär Spinelli",
+     "Sonhos"
+    ],
+    [
+     1405,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1445,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1485,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1525,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1565,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1605,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1645,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1685,
+     "Jon.K",
+     "Universe"
+    ],
+    [
+     1725,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     1765,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1805,
+     "Presence",
+     "Better Day (Bookworm Dub Mix)"
+    ],
+    [
+     1845,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     1885,
+     "Kaipanta",
+     "Gritando"
+    ],
+    [
+     1925,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1965,
+     "Thomas Schumacher & Victor Ruiz",
+     "Apollo"
+    ],
+    [
+     2005,
+     "Alfonso G",
+     "Road to Horizon"
+    ],
+    [
+     2045,
+     "Calvin Harris & Sam Smith",
+     "Promises (OFFAIAH Remix)"
+    ],
+    [
+     2085,
+     "Kerabo",
+     "Golkonda Darbaar"
+    ],
+    [
+     2125,
+     "Kerabo",
+     "Golkonda Darbaar"
+    ],
+    [
+     2165,
+     "Kerabo",
+     "Golkonda Darbaar"
+    ],
+    [
+     2205,
+     "Kerabo",
+     "Golkonda Darbaar"
+    ],
+    [
+     2245,
+     "Kerabo",
+     "Golkonda Darbaar"
+    ],
+    [
+     2285,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2325,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     2365,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     2405,
+     "Donna Summer",
+     "Bad Girls (Gigamesh Remix)"
+    ],
+    [
+     2445,
+     "Joachim Pastor",
+     "Clean Slate"
+    ],
+    [
+     2485,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     2525,
+     "Michael A",
+     "Hypervision"
+    ],
+    [
+     2565,
+     "Michael A",
+     "Hypervision"
+    ],
+    [
+     2605,
+     "Kay Mallani",
+     "Maya Jaal (Stan Seba Remix)"
+    ],
+    [
+     2645,
+     "Kay Mallani",
+     "Maya Jaal (Stan Seba Remix)"
+    ],
+    [
+     2685,
+     "Kay Mallani",
+     "Maya Jaal (Stan Seba Remix)"
+    ],
+    [
+     2725,
+     "Kay Mallani",
+     "Maya Jaal (Stan Seba Remix)"
+    ],
+    [
+     2765,
+     "Kay Mallani",
+     "Maya Jaal (Stan Seba Remix)"
+    ],
+    [
+     2805,
+     "Land Mammal UK",
+     "Dimension 80 (Robin Thurston Remix)"
+    ],
+    [
+     2845,
+     "Land Mammal UK",
+     "Dimension 80 (Robin Thurston Remix)"
+    ],
+    [
+     2885,
+     "Adrian Ivan",
+     "No One Else (Deep Mix)"
+    ],
+    [
+     2925,
+     "Nipros",
+     "Sommer 2016"
+    ],
+    [
+     2965,
+     "Land Mammal UK",
+     "Dimension 80 (Robin Thurston Remix)"
+    ],
+    [
+     3005,
+     "Land Mammal UK",
+     "Dimension 80 (Robin Thurston Remix)"
+    ],
+    [
+     3045,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     3085,
+     "Land Mammal UK",
+     "Dimension 80 (Robin Thurston Remix)"
+    ],
+    [
+     3125,
+     "Land Mammal UK",
+     "Dimension 80 (Robin Thurston Remix)"
+    ],
+    [
+     3165,
+     "Cherry (UA)",
+     "Defacto (Mixed) [Mixed]"
+    ],
+    [
+     3205,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     3245,
+     "Cherry (UA)",
+     "Defacto (Mixed) [Mixed]"
+    ],
+    [
+     3285,
+     "David Guetta & Sia",
+     "Beautiful People (THEMBA Remix)"
+    ],
+    [
+     3325,
+     "Angy Kore",
+     "My Case"
+    ],
+    [
+     3365,
+     "Cherry (UA)",
+     "Defacto (Mixed) [Mixed]"
+    ],
+    [
+     3405,
+     "David Guetta & Sia",
+     "Beautiful People (THEMBA Remix)"
+    ],
+    [
+     3445,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ],
+    [
+     3485,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ],
+    [
+     3525,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ],
+    [
+     3565,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ],
+    [
+     3605,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ],
+    [
+     3645,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ],
+    [
+     3685,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ],
+    [
+     3725,
+     "Mariano Mellino, Folgar & Gio Santi",
+     "Never Enough"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 102.4
+}

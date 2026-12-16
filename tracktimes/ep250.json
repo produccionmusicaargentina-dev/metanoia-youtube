@@ -1,0 +1,300 @@
+{
+ "ep": 250,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Sangeen Khan",
+   "start": 0,
+   "times": [
+    0,
+    1585,
+    1745,
+    2465,
+    2598,
+    2732,
+    2865,
+    3224
+   ],
+   "ok": 5,
+   "n": 8,
+   "escuchado": [
+    [
+     45,
+     "DJ AFRIKAN",
+     "The Rejam (VIBE)"
+    ],
+    [
+     125,
+     "YA$$HA",
+     "Ocean Eyes (Amapiano Revisit)"
+    ],
+    [
+     165,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     205,
+     "Kelvin Momo & Stixx",
+     "Joy Ride (feat. Bandros)"
+    ],
+    [
+     285,
+     "BITWVLF",
+     "Ocean Eyes"
+    ],
+    [
+     365,
+     "Lazare",
+     "Ocean Eyes"
+    ],
+    [
+     445,
+     "Chronical Deep",
+     "God's Play Piano"
+    ],
+    [
+     645,
+     "Andre Gazolla",
+     "Submundo"
+    ],
+    [
+     845,
+     "BITKEX",
+     "Endless Gleam"
+    ],
+    [
+     925,
+     "Veloce",
+     "Assemble"
+    ],
+    [
+     965,
+     "Roman Depthsound & Maria Estrella",
+     "Need You Here (feat. Nikko Culture) [Nikko Culture Remix]"
+    ],
+    [
+     1325,
+     "Travis Jesse",
+     "Behold to Become"
+    ],
+    [
+     1365,
+     "Travis Jesse",
+     "Behold to Become"
+    ],
+    [
+     1405,
+     "Travis Jesse",
+     "Behold to Become"
+    ],
+    [
+     1445,
+     "Travis Jesse",
+     "Behold to Become"
+    ],
+    [
+     1485,
+     "Somebody Hear Me",
+     "True Love"
+    ],
+    [
+     1525,
+     "Tamso",
+     "Sunlit Memories (slowed)"
+    ],
+    [
+     1565,
+     "Travis Jesse",
+     "Behold to Become"
+    ],
+    [
+     1605,
+     "Helene Mischer",
+     "Momo"
+    ],
+    [
+     1645,
+     "Geo da Silva & George Buldy",
+     "Unknown (Radio Mix)"
+    ],
+    [
+     1685,
+     "Scott C.",
+     "Tonight"
+    ],
+    [
+     1725,
+     "Travis Jesse",
+     "Behold to Become"
+    ],
+    [
+     1765,
+     "Nicolas Soria",
+     "Sun in the Window"
+    ],
+    [
+     1805,
+     "Sunfloero",
+     "Dai Dai (Afro House)"
+    ],
+    [
+     1845,
+     "Nicolas Soria",
+     "Sun in the Window"
+    ],
+    [
+     1885,
+     "Nicolas Soria",
+     "Sun in the Window"
+    ],
+    [
+     1925,
+     "Nicolas Soria",
+     "Sun in the Window"
+    ],
+    [
+     1965,
+     "Doone & LitNoiz",
+     "Kyl"
+    ],
+    [
+     2005,
+     "Ryan (AR)",
+     "Inmoral Walk"
+    ],
+    [
+     2045,
+     "House Pop Mix",
+     "Chill Deep House"
+    ],
+    [
+     2125,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     2285,
+     "Maae",
+     "The Man"
+    ],
+    [
+     2365,
+     "Maae",
+     "The Man"
+    ],
+    [
+     2445,
+     "Solo Thato & Hypaphonik",
+     "Akuvumi (feat. Salaminah & C. Ya)"
+    ],
+    [
+     2485,
+     "Alberto Hernandez (MX)",
+     "Hypnosis"
+    ],
+    [
+     2525,
+     "Emi Galvan",
+     "Distorsion"
+    ],
+    [
+     2565,
+     "Alberto Hernandez (MX)",
+     "Hypnosis"
+    ],
+    [
+     2605,
+     "Alberto Hernandez (MX)",
+     "Hypnosis"
+    ],
+    [
+     2645,
+     "Adam Ten & Rafael",
+     "Beat Goes On"
+    ],
+    [
+     2685,
+     "Alberto Hernandez (MX)",
+     "Hypnosis"
+    ],
+    [
+     2725,
+     "Madness Ba",
+     "Anywhere"
+    ],
+    [
+     2765,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2805,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2845,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2885,
+     "Nicolas Viana",
+     "Dreamscape"
+    ],
+    [
+     2925,
+     "Nicolas Viana",
+     "Dreamscape"
+    ],
+    [
+     2965,
+     "Harris Dalman",
+     "A Love Letter to the Stars"
+    ],
+    [
+     3005,
+     "Harris Dalman",
+     "A Love Letter to the Stars"
+    ],
+    [
+     3045,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     3085,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     3125,
+     "Florian Tonträger",
+     "Stripper"
+    ],
+    [
+     3205,
+     "Disclosure",
+     "Expressing What Matters"
+    ],
+    [
+     3245,
+     "RamsteR",
+     "My Loneliness (Extended Mix)"
+    ],
+    [
+     3325,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     3405,
+     "Florian Tonträger",
+     "Stripper"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 42.1
+}
