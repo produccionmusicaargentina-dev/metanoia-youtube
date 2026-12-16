@@ -1,0 +1,896 @@
+{
+ "ep": 249,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "JP Saravi",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    865,
+    1145,
+    1425,
+    1825,
+    2205,
+    2585,
+    2985,
+    3385
+   ],
+   "ok": 9,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Bedouin, Luch & Karl Williams",
+     "The Only One (Radio Edit)"
+    ],
+    [
+     45,
+     "Mariano Montori & LØC",
+     "Malaga"
+    ],
+    [
+     85,
+     "Macromism",
+     "The Walk"
+    ],
+    [
+     125,
+     "Dawn Deep",
+     "Lights in Vegas"
+    ],
+    [
+     165,
+     "Mariano Montori & LØC",
+     "Malaga"
+    ],
+    [
+     205,
+     "Levi Backroomusic, Oddxperienc, Sambo Sq & El Maestro",
+     "Tell Me That You Me"
+    ],
+    [
+     245,
+     "Mariano Montori & LØC",
+     "Malaga"
+    ],
+    [
+     285,
+     "Mariano Montori & LØC",
+     "Malaga"
+    ],
+    [
+     325,
+     "Mariano Montori & LØC",
+     "Malaga"
+    ],
+    [
+     365,
+     "CamelPhat & Elderbrook",
+     "Cola (Denis First Remix)"
+    ],
+    [
+     405,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     445,
+     "Chronical Deep",
+     "Hope"
+    ],
+    [
+     485,
+     "Amonita",
+     "Ederlezi"
+    ],
+    [
+     525,
+     "Dwson & Jimmy Nevis",
+     "In My Bed"
+    ],
+    [
+     565,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     605,
+     "Amonita",
+     "Ederlezi"
+    ],
+    [
+     645,
+     "Amonita",
+     "Ederlezi"
+    ],
+    [
+     685,
+     "Amonita",
+     "Ederlezi"
+    ],
+    [
+     725,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     765,
+     "Dwson & Jimmy Nevis",
+     "In My Bed"
+    ],
+    [
+     805,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     845,
+     "Township Rebellion",
+     "Ramses"
+    ],
+    [
+     885,
+     "Flowers on Monday & Rowee",
+     "Letters from Home feat. Eleonora"
+    ],
+    [
+     925,
+     "Flowers on Monday & Rowee",
+     "Letters from Home feat. Eleonora"
+    ],
+    [
+     965,
+     "Flowers on Monday & Rowee",
+     "Letters from Home feat. Eleonora"
+    ],
+    [
+     1045,
+     "Death On the Balcony",
+     "The Eternal Now"
+    ],
+    [
+     1085,
+     "Flowers on Monday & Rowee",
+     "Letters from Home feat. Eleonora"
+    ],
+    [
+     1125,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1165,
+     "Lisandro",
+     "Trunk"
+    ],
+    [
+     1205,
+     "Guy J",
+     "Synthopia"
+    ],
+    [
+     1245,
+     "Lisandro",
+     "Trunk"
+    ],
+    [
+     1285,
+     "Yalown",
+     "In the Sky"
+    ],
+    [
+     1325,
+     "Yalown",
+     "In the Sky"
+    ],
+    [
+     1365,
+     "Guy J",
+     "Synthopia"
+    ],
+    [
+     1405,
+     "Guy J",
+     "Synthopia"
+    ],
+    [
+     1445,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1485,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1525,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1565,
+     "Jain & Solomun",
+     "Tout le monde est fou (Club version)"
+    ],
+    [
+     1605,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1645,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1685,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1725,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1765,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1805,
+     "Taleman",
+     "I've Been Dreaming (Deaf Unique Remix)"
+    ],
+    [
+     1845,
+     "Franco Camiolo & Yonsh",
+     "Fleck On"
+    ],
+    [
+     1885,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     1925,
+     "Franco Camiolo & Yonsh",
+     "Fleck On"
+    ],
+    [
+     1965,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2005,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2045,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2085,
+     "Franco Camiolo & Yonsh",
+     "Fleck On"
+    ],
+    [
+     2125,
+     "Donny Carr",
+     "Cause I See You"
+    ],
+    [
+     2165,
+     "Franco Camiolo & Yonsh",
+     "Fleck On"
+    ],
+    [
+     2205,
+     "Biscits",
+     "Wait A Minute"
+    ],
+    [
+     2245,
+     "Bad Intentions",
+     "Monster (Radio Edit)"
+    ],
+    [
+     2285,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     2365,
+     "Josef Lupo",
+     "Lumiere (Josef Lupo's \"Always 12\" Mix)"
+    ],
+    [
+     2525,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2565,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2605,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2645,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2685,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2725,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2765,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2805,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2845,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2885,
+     "Mike Griego",
+     "A Lydian Prophecy"
+    ],
+    [
+     2925,
+     "CamelPhat & Elderbrook",
+     "Cola (Mousse T.'s Glitterbox Mix)"
+    ],
+    [
+     2965,
+     "Nina Kraviz",
+     "tarde (melchior productions ltd late mix)"
+    ],
+    [
+     3005,
+     "Paysage & Dj Skif",
+     "Blessed"
+    ],
+    [
+     3045,
+     "Paysage & Dj Skif",
+     "Blessed"
+    ],
+    [
+     3085,
+     "Paysage & Dj Skif",
+     "Blessed"
+    ],
+    [
+     3125,
+     "Paysage & Dj Skif",
+     "Blessed"
+    ],
+    [
+     3165,
+     "Paysage & Dj Skif",
+     "Blessed"
+    ],
+    [
+     3205,
+     "Jonatas C",
+     "Jack"
+    ],
+    [
+     3245,
+     "Paysage & Dj Skif",
+     "Blessed"
+    ],
+    [
+     3285,
+     "Huricane Xperience",
+     "Do U Wanna Dance"
+    ],
+    [
+     3325,
+     "Eloy González & Cristian Lasala",
+     "Tick"
+    ],
+    [
+     3365,
+     "Morsy & John Spinosa",
+     "Never Stop (Radio Edit)"
+    ],
+    [
+     3405,
+     "St Germain",
+     "So Flute (Simon Vuarambon Remix)"
+    ],
+    [
+     3445,
+     "St Germain",
+     "So Flute"
+    ],
+    [
+     3485,
+     "St Germain",
+     "So Flute"
+    ],
+    [
+     3525,
+     "St Germain",
+     "So Flute"
+    ],
+    [
+     3565,
+     "St Germain",
+     "So Flute (Simon Vuarambon Remix)"
+    ],
+    [
+     3605,
+     "St Germain",
+     "So Flute (Simon Vuarambon Remix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Tirso Enriquez",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    825,
+    1185,
+    1545,
+    2105,
+    2385,
+    2905,
+    3225
+   ],
+   "ok": 9,
+   "n": 9,
+   "escuchado": [
+    [
+     5,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     45,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht (Private Playlist) Wym184) [Extended Mix]"
+    ],
+    [
+     85,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     125,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     165,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     205,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     245,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     285,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     325,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     365,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     405,
+     "Eelke Kleijn",
+     "De Orde Van De Nacht"
+    ],
+    [
+     445,
+     "Nick Kaniak",
+     "Le Chat Et La Lune (Santi Cebrero - Oliver & Tom Remix)"
+    ],
+    [
+     485,
+     "Nick Kaniak",
+     "Le Chat Et La Lune (Santi Cebrero - Oliver & Tom Remix)"
+    ],
+    [
+     525,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     565,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     605,
+     "Nick Kaniak",
+     "Le Chat Et La Lune (Santi Cebrero - Oliver & Tom Remix)"
+    ],
+    [
+     645,
+     "Nura M. Inuwa",
+     "Mijin Biza"
+    ],
+    [
+     685,
+     "Nick Kaniak",
+     "Le Chat Et La Lune (Santi Cebrero - Oliver & Tom Remix)"
+    ],
+    [
+     725,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     765,
+     "Sounom & Sagou",
+     "Everyday Moments (Kamilo Sanclemente Remix)"
+    ],
+    [
+     805,
+     "Nick Kaniak",
+     "Le Chat Et La Lune (Santi Cebrero - Oliver & Tom Remix)"
+    ],
+    [
+     845,
+     "Mariano Mellino & John Cosani",
+     "Zhen Kai"
+    ],
+    [
+     885,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     925,
+     "Mariano Mellino & John Cosani",
+     "Zhen Kai"
+    ],
+    [
+     965,
+     "Mariano Mellino & John Cosani",
+     "Zhen Kai"
+    ],
+    [
+     1005,
+     "Mariano Mellino & John Cosani",
+     "Zhen Kai"
+    ],
+    [
+     1045,
+     "Mariano Mellino & John Cosani",
+     "Zhen Kai"
+    ],
+    [
+     1085,
+     "onlythisnight",
+     "Velour Sky"
+    ],
+    [
+     1125,
+     "CamelPhat & Elderbrook",
+     "Cola (Denis First Remix)"
+    ],
+    [
+     1165,
+     "Julien Jabre",
+     "War (Eltonnick Reconstruction Remix)"
+    ],
+    [
+     1205,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1245,
+     "Filterheadz",
+     "Atlantic (Late Replies Remix)"
+    ],
+    [
+     1285,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1325,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1365,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1405,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1445,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1485,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1525,
+     "Memory & Ezequiel Arias",
+     "Jade"
+    ],
+    [
+     1565,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1605,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1645,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1685,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1725,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1765,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1805,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1845,
+     "Alexandro Korzh",
+     "Night Life"
+    ],
+    [
+     1885,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1925,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     1965,
+     "Emi Galvan",
+     "Human"
+    ],
+    [
+     2005,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     2045,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2085,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2125,
+     "Ezequiel Arias",
+     "Airwave"
+    ],
+    [
+     2165,
+     "Ezequiel Arias",
+     "Airwave"
+    ],
+    [
+     2205,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2245,
+     "Ezequiel Arias",
+     "Airwave"
+    ],
+    [
+     2285,
+     "Ezequiel Arias",
+     "Airwave"
+    ],
+    [
+     2325,
+     "Ezequiel Arias",
+     "Airwave"
+    ],
+    [
+     2365,
+     "Ezequiel Arias",
+     "Airwave"
+    ],
+    [
+     2405,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2445,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2485,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2525,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2565,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2605,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2645,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2685,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2725,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2765,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     2805,
+     "Davi",
+     "No Mercy"
+    ],
+    [
+     2845,
+     "Solid Stone",
+     "Black Market"
+    ],
+    [
+     2885,
+     "The Mixwells",
+     "My Whole Life (feat. Ladi Adiosoul)"
+    ],
+    [
+     2925,
+     "Volen Sentir",
+     "Arrival"
+    ],
+    [
+     2965,
+     "Volen Sentir",
+     "Arrival"
+    ],
+    [
+     3005,
+     "Volen Sentir",
+     "Arrival"
+    ],
+    [
+     3045,
+     "Volen Sentir",
+     "Arrival"
+    ],
+    [
+     3085,
+     "Pando G",
+     "Glory To The Machine (Pando 93 Mix)"
+    ],
+    [
+     3125,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     3205,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     3245,
+     "Mind Against",
+     "Walking Away"
+    ],
+    [
+     3285,
+     "Mind Against",
+     "Walking Away"
+    ],
+    [
+     3325,
+     "Mind Against",
+     "Walking Away"
+    ],
+    [
+     3365,
+     "Mind Against",
+     "Walking Away"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 83.9
+}
