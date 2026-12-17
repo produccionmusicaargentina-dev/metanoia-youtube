@@ -1,0 +1,449 @@
+{
+ "ep": 244,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "RAFFAY",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    785,
+    1025,
+    1345,
+    1705,
+    2025,
+    2265,
+    2625,
+    2865,
+    3185,
+    3505
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Wigbert",
+     "Balance"
+    ],
+    [
+     45,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     85,
+     "Eli & Fur",
+     "Parfume (Dosem Remix - Edit)"
+    ],
+    [
+     165,
+     "Kendrick Lamar",
+     "Money Trees (House Remix)"
+    ],
+    [
+     205,
+     "Kendrick Lamar",
+     "Money Trees (House Remix)"
+    ],
+    [
+     245,
+     "Kendrick Lamar",
+     "Money Trees (Minimal Groove Extended Remix)"
+    ],
+    [
+     285,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     365,
+     "Ezel",
+     "You Got Worked (feat. Mateo Senolia) [Casamena Stripped Remix]"
+    ],
+    [
+     405,
+     "Gregory Porter",
+     "Liquid Spirit (Claptone Remix)"
+    ],
+    [
+     445,
+     "Biscits",
+     "Wait A Minute"
+    ],
+    [
+     485,
+     "Gaba & Hoo",
+     "Foggy Carnival"
+    ],
+    [
+     525,
+     "Gaba & Hoo",
+     "Foggy Carnival"
+    ],
+    [
+     565,
+     "Stego",
+     "Pa-Ri-Ra-Pa"
+    ],
+    [
+     605,
+     "Stego",
+     "Pa-Ri-Ra-Pa"
+    ],
+    [
+     645,
+     "Gaba & Hoo",
+     "Foggy Carnival"
+    ],
+    [
+     685,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     725,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     765,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     805,
+     "Radiohead",
+     "Everything In Its Right Place"
+    ],
+    [
+     845,
+     "Radiohead",
+     "Everything In Its Right Place"
+    ],
+    [
+     925,
+     "Radiohead",
+     "Everything In Its Right Place"
+    ],
+    [
+     965,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     1005,
+     "colorsx",
+     "my love"
+    ],
+    [
+     1045,
+     "PROFF & Taisia Krasnopevtseva",
+     "Three Sisters (Extended Mix)"
+    ],
+    [
+     1085,
+     "PROFF & Taisia Krasnopevtseva",
+     "Three Sisters (Extended Mix)"
+    ],
+    [
+     1125,
+     "PROFF & Taisia Krasnopevtseva",
+     "Three Sisters (Extended Mix)"
+    ],
+    [
+     1165,
+     "PROFF & Taisia Krasnopevtseva",
+     "Three Sisters (Extended Mix)"
+    ],
+    [
+     1205,
+     "PROFF & Taisia Krasnopevtseva",
+     "Three Sisters (Extended Mix)"
+    ],
+    [
+     1245,
+     "PROFF & Taisia Krasnopevtseva",
+     "Three Sisters (Extended Mix)"
+    ],
+    [
+     1285,
+     "PROFF & Taisia Krasnopevtseva",
+     "Three Sisters (Extended Mix)"
+    ],
+    [
+     1325,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     1365,
+     "Molac",
+     "As Above, So Below"
+    ],
+    [
+     1405,
+     "Molac",
+     "As Above, So Below"
+    ],
+    [
+     1445,
+     "Molac",
+     "As Above, So Below"
+    ],
+    [
+     1485,
+     "Molac",
+     "As Above, So Below"
+    ],
+    [
+     1525,
+     "Molac",
+     "As Above, So Below"
+    ],
+    [
+     1565,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1605,
+     "Molac",
+     "As Above, So Below"
+    ],
+    [
+     1645,
+     "Faul & Wad & PNAU",
+     "Changes (FAUL & WAD AD vs. PNAU) [Tocadisco's Sunny La Remix]"
+    ],
+    [
+     1685,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     1725,
+     "Makebo",
+     "Love"
+    ],
+    [
+     1765,
+     "Makebo",
+     "Love"
+    ],
+    [
+     1805,
+     "Makebo",
+     "Love"
+    ],
+    [
+     1845,
+     "Makebo",
+     "Love"
+    ],
+    [
+     1885,
+     "Makebo",
+     "Love"
+    ],
+    [
+     1925,
+     "Tunayy",
+     "Undervibez"
+    ],
+    [
+     1965,
+     "Makebo",
+     "Love"
+    ],
+    [
+     2005,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     2045,
+     "Kindrid Souls",
+     "Plumeria (kanata.t Remix)"
+    ],
+    [
+     2085,
+     "Sides",
+     "Cape Town"
+    ],
+    [
+     2125,
+     "Kindrid Souls",
+     "Plumeria (kanata.t Remix)"
+    ],
+    [
+     2165,
+     "Kindrid Souls",
+     "Plumeria (kanata.t Remix)"
+    ],
+    [
+     2205,
+     "Kindrid Souls",
+     "Plumeria (kanata.t Remix)"
+    ],
+    [
+     2245,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     2285,
+     "Melaniya & Nastya Mamita",
+     "Sinee Nebo (Ranta Remix)"
+    ],
+    [
+     2325,
+     "Melaniya & Nastya Mamita",
+     "Sinee Nebo (Ranta Remix)"
+    ],
+    [
+     2365,
+     "Melaniya & Nastya Mamita",
+     "Sinee Nebo (Ranta Remix)"
+    ],
+    [
+     2405,
+     "Alexandro Korzh",
+     "Night Life"
+    ],
+    [
+     2445,
+     "Melaniya & Nastya Mamita",
+     "Sinee Nebo (Ranta Remix)"
+    ],
+    [
+     2485,
+     "Melaniya & Nastya Mamita",
+     "Sinee Nebo (Ranta Remix)"
+    ],
+    [
+     2525,
+     "Melaniya & Nastya Mamita",
+     "Sinee Nebo (Ranta Remix)"
+    ],
+    [
+     2565,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     2605,
+     "Altraajamz & SGVO",
+     "Ezam'durana"
+    ],
+    [
+     2645,
+     "Amonita",
+     "Uletai (Alexey Union & ETNE Remix)"
+    ],
+    [
+     2685,
+     "Amonita",
+     "Uletai (Alexey Union & ETNE Remix)"
+    ],
+    [
+     2725,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2765,
+     "Amonita",
+     "Uletai (Alexey Union & ETNE Remix)"
+    ],
+    [
+     2805,
+     "Amonita",
+     "Uletai (Alexey Union & ETNE Remix)"
+    ],
+    [
+     2845,
+     "Amonita",
+     "Uletai (Alexey Union & ETNE Remix)"
+    ],
+    [
+     2885,
+     "Emi CA & Facucio",
+     "Moofa (Gaba & Foletto Remix)"
+    ],
+    [
+     2925,
+     "Emi CA & Facucio",
+     "Moofa (Gaba & Foletto Remix)"
+    ],
+    [
+     2965,
+     "Emi CA & Facucio",
+     "Moofa (Gaba & Foletto Remix)"
+    ],
+    [
+     3005,
+     "Emi CA & Facucio",
+     "Moofa (Gaba & Foletto Remix)"
+    ],
+    [
+     3045,
+     "Emi CA & Facucio",
+     "Moofa (Gaba & Foletto Remix)"
+    ],
+    [
+     3085,
+     "Emi CA & Facucio",
+     "Moofa (Gaba & Foletto Remix)"
+    ],
+    [
+     3125,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     3165,
+     "Madonna",
+     "Frozen (Extended Club Mix)"
+    ],
+    [
+     3245,
+     "Ad",
+     "Mel Your Heart (Frozen Versão Arrocha)"
+    ],
+    [
+     3325,
+     "Ad",
+     "Mel Your Heart (Frozen Versão Arrocha)"
+    ],
+    [
+     3365,
+     "Allies for Everyone",
+     "Bunker (Jay Hill's Dreamy Tech Remix)"
+    ],
+    [
+     3405,
+     "Allies for Everyone",
+     "Bunker (Jay Hill's Dreamy Tech Remix)"
+    ],
+    [
+     3525,
+     "Marshall Hobbs",
+     "Wicked Game (Deep House Remix)"
+    ],
+    [
+     3565,
+     "Chris Isaak",
+     "Wicked Game"
+    ],
+    [
+     3685,
+     "Chris Isaak",
+     "Wicked Game"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 46.4
+}

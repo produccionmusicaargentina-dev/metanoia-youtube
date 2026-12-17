@@ -1,0 +1,483 @@
+{
+ "ep": 241,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "JP Saravi",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    705,
+    985,
+    1425,
+    1718,
+    2012,
+    2305,
+    2665,
+    3025,
+    3265
+   ],
+   "ok": 8,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Physical Education",
+     "Sweet Talk (Piano Mix)"
+    ],
+    [
+     45,
+     "Physical Education",
+     "Sweet Talk (Piano Mix)"
+    ],
+    [
+     85,
+     "Physical Education",
+     "Sweet Talk (Piano Mix)"
+    ],
+    [
+     125,
+     "DJ KOKO",
+     "Spring is HERE"
+    ],
+    [
+     165,
+     "DJ KOKO",
+     "Spring is HERE"
+    ],
+    [
+     205,
+     "Physical Education",
+     "Sweet Talk (Piano Mix)"
+    ],
+    [
+     245,
+     "Physical Education",
+     "Sweet Talk (Piano Mix)"
+    ],
+    [
+     285,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     325,
+     "Juanma Llopis",
+     "Deepness"
+    ],
+    [
+     365,
+     "Miley Cyrus",
+     "Bass Persuades (Instrumental)"
+    ],
+    [
+     405,
+     "Dyniath",
+     "Magnificent"
+    ],
+    [
+     445,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     485,
+     "Juanma Llopis",
+     "Deepness"
+    ],
+    [
+     525,
+     "Faithless",
+     "Bombs 2.0 (feat. Harry Collier) [Claptone Remix]"
+    ],
+    [
+     565,
+     "DJ VAL",
+     "Sweet Melody"
+    ],
+    [
+     605,
+     "Laguna",
+     "Shake It"
+    ],
+    [
+     645,
+     "Inland Knights",
+     "Deep In"
+    ],
+    [
+     685,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     725,
+     "KPD",
+     "Get Girls (Jo Paciello Remix)"
+    ],
+    [
+     765,
+     "Inland Knights",
+     "Deep In"
+    ],
+    [
+     805,
+     "Todd Terry",
+     "Keep On Jumpin' (feat. Martha Wash & Jocelyn Brown) [Original Edit]"
+    ],
+    [
+     845,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     885,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     925,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     965,
+     "The Shapeshifters",
+     "Lola's Theme (Vip)"
+    ],
+    [
+     1005,
+     "Cesar del Rio & Tatsu",
+     "Trinity (Gaol Remix)"
+    ],
+    [
+     1045,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     1085,
+     "Greg Beato",
+     "Pma"
+    ],
+    [
+     1125,
+     "Cesar del Rio & Tatsu",
+     "Trinity (Gaol Remix)"
+    ],
+    [
+     1165,
+     "Cesar del Rio & Tatsu",
+     "Trinity (Gaol Remix)"
+    ],
+    [
+     1205,
+     "Greg Beato",
+     "Pma"
+    ],
+    [
+     1245,
+     "Cesar del Rio & Tatsu",
+     "Trinity (Gaol Remix)"
+    ],
+    [
+     1285,
+     "Maae",
+     "The Man"
+    ],
+    [
+     1325,
+     "Syap",
+     "Good Stuff Piano"
+    ],
+    [
+     1365,
+     "Syap",
+     "Good Stuff Piano"
+    ],
+    [
+     1405,
+     "Syap",
+     "Good Stuff Piano"
+    ],
+    [
+     1445,
+     "Urban Blues Project & Mother of Pearl",
+     "Your Heaven (I Can Feel It) [feat. Pearl Mae] [Micky More & Andy Tee Remix]"
+    ],
+    [
+     1485,
+     "Urban Blues Project & Mother of Pearl",
+     "Your Heaven (I Can Feel It) [feat. Pearl Mae] [Micky More & Andy Tee Remix]"
+    ],
+    [
+     1525,
+     "Urban Blues Project & Mother of Pearl",
+     "Your Heaven (I Can Feel It) [feat. Pearl Mae] [Micky More & Andy Tee Remix]"
+    ],
+    [
+     1565,
+     "Alan Dixon, mOat & Tom Diesel",
+     "The Underground"
+    ],
+    [
+     1605,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     1645,
+     "Joey Harmless",
+     "So Shady"
+    ],
+    [
+     1685,
+     "Sebb Junior",
+     "A Piece of Me (Extended Mix)"
+    ],
+    [
+     1725,
+     "Franco BA",
+     "Cemento"
+    ],
+    [
+     1765,
+     "LAAT",
+     "State of Play"
+    ],
+    [
+     1805,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     1845,
+     "Joey Harmless",
+     "So Shady"
+    ],
+    [
+     1885,
+     "Butch & Santos",
+     "Come Get Up"
+    ],
+    [
+     1925,
+     "Seumas Norv",
+     "Sweet Can Move"
+    ],
+    [
+     1965,
+     "Point Blank & Secret Cinema",
+     "Meng's Theme (Christian Smith & Wehbba Remix)"
+    ],
+    [
+     2005,
+     "Robiin",
+     "Cada Vez (Wayne Madiedo Remix)"
+    ],
+    [
+     2045,
+     "Point Blank & Secret Cinema",
+     "Meng's Theme (Christian Smith & Wehbba Remix)"
+    ],
+    [
+     2085,
+     "DJ SADO",
+     "Seduccion (Remix)"
+    ],
+    [
+     2125,
+     "Robiin",
+     "Cada Vez (Wayne Madiedo Remix)"
+    ],
+    [
+     2165,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     2205,
+     "DJ Chus",
+     "Amapola"
+    ],
+    [
+     2245,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     2285,
+     "Nina Kraviz",
+     "tarde (melchior productions ltd late mix)"
+    ],
+    [
+     2325,
+     "Ross Couch",
+     "My Fantasy (Radio Edit)"
+    ],
+    [
+     2365,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     2405,
+     "Ross Couch",
+     "My Fantasy (Radio Edit)"
+    ],
+    [
+     2445,
+     "Ross Couch",
+     "My Fantasy (Radio Edit)"
+    ],
+    [
+     2485,
+     "Nina Kraviz",
+     "tarde (melchior productions ltd late mix)"
+    ],
+    [
+     2525,
+     "Sandy B",
+     "Make the World Go Round (Deep Dish Round the World Remix)"
+    ],
+    [
+     2565,
+     "Tomasz Wakulewski",
+     "Has Come Around"
+    ],
+    [
+     2605,
+     "Tomasz Wakulewski",
+     "Has Come Around"
+    ],
+    [
+     2645,
+     "Block & Crown & Atilla Cetin",
+     "Let Me Hear Ya Say (Power)"
+    ],
+    [
+     2685,
+     "Tomasz Wakulewski",
+     "Has Come Around"
+    ],
+    [
+     2725,
+     "Donald Byrd",
+     "Love Has Come Around"
+    ],
+    [
+     2765,
+     "Tomasz Wakulewski",
+     "Has Come Around"
+    ],
+    [
+     2805,
+     "Tomasz Wakulewski",
+     "Has Come Around"
+    ],
+    [
+     2845,
+     "DeerPark Reflections",
+     "Music For Moogs (Cosmos)"
+    ],
+    [
+     2885,
+     "Ben Samuel",
+     "Toscana"
+    ],
+    [
+     2925,
+     "deadmau5",
+     "XYZ"
+    ],
+    [
+     2965,
+     "DeerPark Reflections",
+     "Music For Moogs (Cosmos)"
+    ],
+    [
+     3005,
+     "Sinca",
+     "La Miche (feat. Joly)"
+    ],
+    [
+     3045,
+     "DIM KELLY",
+     "Pianologic"
+    ],
+    [
+     3085,
+     "MANNA",
+     "Ares"
+    ],
+    [
+     3125,
+     "DIM KELLY",
+     "Pianologic"
+    ],
+    [
+     3165,
+     "DeerPark Reflections",
+     "Music For Moogs (Cosmos)"
+    ],
+    [
+     3205,
+     "DIM KELLY",
+     "Pianologic"
+    ],
+    [
+     3245,
+     "DIM KELLY",
+     "Pianologic"
+    ],
+    [
+     3285,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3325,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3365,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3405,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3445,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3485,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3525,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3565,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ],
+    [
+     3605,
+     "Franck Roger",
+     "Jam One (feat. Maceo)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 36.9
+}
