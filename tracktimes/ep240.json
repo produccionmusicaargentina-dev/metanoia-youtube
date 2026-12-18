@@ -1,0 +1,1151 @@
+{
+ "ep": 240,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    585,
+    865,
+    1145,
+    1345,
+    1665,
+    1985,
+    2225,
+    2505,
+    2825,
+    3105,
+    3385,
+    3665,
+    3825,
+    4065,
+    4385
+   ],
+   "ok": 15,
+   "n": 17,
+   "escuchado": [
+    [
+     5,
+     "Riva Starr",
+     "Feel It"
+    ],
+    [
+     45,
+     "Bob Sinclar",
+     "World, Hold On (Children of the Sky) [feat. Steve Edwards]"
+    ],
+    [
+     85,
+     "Alexey Union & Anturage",
+     "Deborah (feat. Ira Ange) [Highlite Remix]"
+    ],
+    [
+     125,
+     "Alexey Union & Anturage",
+     "Deborah (feat. Ira Ange) [Highlite Remix]"
+    ],
+    [
+     165,
+     "Alexey Union & Anturage",
+     "Deborah (feat. Ira Ange) [Highlite Remix]"
+    ],
+    [
+     205,
+     "Alexey Union & Anturage",
+     "Deborah (feat. Ira Ange) [Highlite Remix]"
+    ],
+    [
+     245,
+     "Alexey Union & Anturage",
+     "Deborah (feat. Ira Ange) [Highlite Remix]"
+    ],
+    [
+     285,
+     "Alexey Union & Anturage",
+     "Deborah (feat. Ira Ange) [Highlite Remix]"
+    ],
+    [
+     325,
+     "shishi",
+     "I Start to Lose Control (Fango Remix)"
+    ],
+    [
+     365,
+     "TMPLE",
+     "Black Cat"
+    ],
+    [
+     405,
+     "shishi",
+     "I Start to Lose Control (Fango Remix)"
+    ],
+    [
+     445,
+     "shishi",
+     "I Start to Lose Control (Fango Remix)"
+    ],
+    [
+     485,
+     "shishi",
+     "I Start to Lose Control (Fango Remix)"
+    ],
+    [
+     525,
+     "Bonafique & Yuvee",
+     "Profill (Extended)"
+    ],
+    [
+     565,
+     "shishi",
+     "I Start to Lose Control (Fango Remix)"
+    ],
+    [
+     605,
+     "Alfonso Muchacho",
+     "She's Real (Proof Db Rmx)"
+    ],
+    [
+     645,
+     "Alfonso Muchacho",
+     "She's Real (Proof Db Rmx)"
+    ],
+    [
+     685,
+     "Proof Db",
+     "Arrows"
+    ],
+    [
+     725,
+     "Proof Db",
+     "Arrows"
+    ],
+    [
+     765,
+     "Alfonso Muchacho",
+     "She's Real (Proof Db Rmx)"
+    ],
+    [
+     805,
+     "Maae",
+     "The Man"
+    ],
+    [
+     845,
+     "Proof Db",
+     "Arrows"
+    ],
+    [
+     885,
+     "Mr. MoudZ & Darksidevinyl",
+     "Modo Español"
+    ],
+    [
+     925,
+     "Mr. MoudZ & Darksidevinyl",
+     "Modo Español"
+    ],
+    [
+     965,
+     "Mr. MoudZ & Darksidevinyl",
+     "Modo Español"
+    ],
+    [
+     1005,
+     "Mr. MoudZ & Darksidevinyl",
+     "Modo Español"
+    ],
+    [
+     1045,
+     "Mr. MoudZ & Darksidevinyl",
+     "Modo Español"
+    ],
+    [
+     1085,
+     "Mr. MoudZ & Darksidevinyl",
+     "Modo Español"
+    ],
+    [
+     1125,
+     "Guille Placencia & George Privatti",
+     "What a Bam"
+    ],
+    [
+     1165,
+     "Opposite Ways",
+     "Old Memories"
+    ],
+    [
+     1205,
+     "Opposite Ways",
+     "Old Memories"
+    ],
+    [
+     1245,
+     "Opposite Ways",
+     "Old Memories"
+    ],
+    [
+     1285,
+     "Dua Lipa",
+     "Training Season"
+    ],
+    [
+     1325,
+     "Opposite Ways",
+     "Old Memories"
+    ],
+    [
+     1365,
+     "Maze 28 & Rockka",
+     "Corrosive"
+    ],
+    [
+     1405,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     1445,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     1485,
+     "DJ TH BUENO",
+     "Resilience"
+    ],
+    [
+     1525,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     1565,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     1605,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     1645,
+     "Walmanner",
+     "Living In Matrix"
+    ],
+    [
+     1685,
+     "Kasper Koman & Shai T",
+     "Islander"
+    ],
+    [
+     1725,
+     "Alex Rozz",
+     "En El Otro Pantalon"
+    ],
+    [
+     1765,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1805,
+     "Kasper Koman & Shai T",
+     "Islander"
+    ],
+    [
+     1845,
+     "Kasper Koman & Shai T",
+     "Islander"
+    ],
+    [
+     1885,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1925,
+     "Laidback Luke & Steve Angello",
+     "Show Me Love (feat. Robin S.) [Wh0 Remix]"
+    ],
+    [
+     1965,
+     "HUGEL & SOLTO (FR)",
+     "Jamaican (Bam Bam)"
+    ],
+    [
+     2005,
+     "Tim Engelhardt & Jyll",
+     "Wide Awake (Club Edit)"
+    ],
+    [
+     2045,
+     "Tim Engelhardt & Jyll",
+     "Wide Awake (Club Edit)"
+    ],
+    [
+     2085,
+     "Tim Engelhardt & Jyll",
+     "Wide Awake (Club Edit)"
+    ],
+    [
+     2125,
+     "Tim Engelhardt & Jyll",
+     "Wide Awake (Club Edit)"
+    ],
+    [
+     2165,
+     "Tim Engelhardt & Jyll",
+     "Wide Awake (Club Edit)"
+    ],
+    [
+     2205,
+     "Tim Engelhardt & Jyll",
+     "Wide Awake (Club Edit)"
+    ],
+    [
+     2245,
+     "Wurtz & Iberian Muse",
+     "The Guardian"
+    ],
+    [
+     2285,
+     "Wurtz & Iberian Muse",
+     "The Guardian"
+    ],
+    [
+     2325,
+     "Wurtz & Iberian Muse",
+     "The Guardian"
+    ],
+    [
+     2365,
+     "Wurtz & Iberian Muse",
+     "The Guardian"
+    ],
+    [
+     2405,
+     "Wurtz & Iberian Muse",
+     "The Guardian"
+    ],
+    [
+     2445,
+     "Wurtz & Iberian Muse",
+     "The Guardian"
+    ],
+    [
+     2485,
+     "Wurtz & Iberian Muse",
+     "The Guardian"
+    ],
+    [
+     2525,
+     "BRK (BR)",
+     "SULTRY MACHINE"
+    ],
+    [
+     2565,
+     "BRK (BR)",
+     "SULTRY MACHINE"
+    ],
+    [
+     2605,
+     "Poriante",
+     "Like it Like it"
+    ],
+    [
+     2645,
+     "Poriante",
+     "Like it Like it"
+    ],
+    [
+     2685,
+     "BRK (BR)",
+     "SULTRY MACHINE"
+    ],
+    [
+     2725,
+     "BRK (BR)",
+     "SULTRY MACHINE"
+    ],
+    [
+     2765,
+     "Claudio Topputo & Fabrizio Maselli",
+     "My Hands (Santi Fernández Remix)"
+    ],
+    [
+     2805,
+     "Claudio Topputo & Fabrizio Maselli",
+     "My Hands (Santi Fernández Remix)"
+    ],
+    [
+     2845,
+     "Stil & Bense",
+     "Dystopia"
+    ],
+    [
+     2885,
+     "Stil & Bense",
+     "Dystopia"
+    ],
+    [
+     2925,
+     "Stil & Bense",
+     "Dystopia"
+    ],
+    [
+     2965,
+     "Stil & Bense",
+     "Dystopia"
+    ],
+    [
+     3005,
+     "Maestro Charlez",
+     "Voices of the Cathedral"
+    ],
+    [
+     3045,
+     "Dj Gigi Faiera",
+     "This is the magic sound"
+    ],
+    [
+     3085,
+     "Cotton Claw",
+     "Drop"
+    ],
+    [
+     3125,
+     "Ben Techy",
+     "Like Flies"
+    ],
+    [
+     3165,
+     "David Amo, Julio Navas & Mar-T",
+     "People from Ibiza (Main Floor Mix)"
+    ],
+    [
+     3205,
+     "Cotton Claw",
+     "Drop"
+    ],
+    [
+     3245,
+     "Kilany M",
+     "Earth & People"
+    ],
+    [
+     3285,
+     "Kilany M",
+     "Earth & People"
+    ],
+    [
+     3325,
+     "Carlos Perón",
+     "I Love Korean Girls"
+    ],
+    [
+     3365,
+     "Roundhead",
+     "The Sloth"
+    ],
+    [
+     3405,
+     "MGMT",
+     "Kids"
+    ],
+    [
+     3445,
+     "FM Attack",
+     "Memorex"
+    ],
+    [
+     3485,
+     "Purple Disco Machine",
+     "Body Funk"
+    ],
+    [
+     3525,
+     "Benny Camaro",
+     "Come One"
+    ],
+    [
+     3565,
+     "Phylum",
+     "Luck"
+    ],
+    [
+     3605,
+     "Benny Camaro",
+     "Come One"
+    ],
+    [
+     3645,
+     "Dylan Warren",
+     "Emphasis"
+    ],
+    [
+     3685,
+     "Mosko & MENTESH",
+     "Sizzling"
+    ],
+    [
+     3725,
+     "Mosko & MENTESH",
+     "Sizzling"
+    ],
+    [
+     3765,
+     "Mosko & MENTESH",
+     "Sizzling"
+    ],
+    [
+     3805,
+     "Afro Club",
+     "La Colegiala (Afro House)"
+    ],
+    [
+     3845,
+     "TH;EN",
+     "IDX1"
+    ],
+    [
+     3885,
+     "TH;EN",
+     "IDX1"
+    ],
+    [
+     3925,
+     "TH;EN",
+     "IDX1"
+    ],
+    [
+     3965,
+     "TH;EN",
+     "IDX1"
+    ],
+    [
+     4005,
+     "TH;EN",
+     "IDX1"
+    ],
+    [
+     4045,
+     "TH;EN",
+     "IDX1"
+    ],
+    [
+     4085,
+     "Galexis",
+     "Void Soul"
+    ],
+    [
+     4125,
+     "After12",
+     "Happy Feelings"
+    ],
+    [
+     4165,
+     "Galexis",
+     "Void Soul"
+    ],
+    [
+     4205,
+     "Beriev",
+     "Heat on Asphalt"
+    ],
+    [
+     4245,
+     "Galexis",
+     "Void Soul"
+    ],
+    [
+     4285,
+     "Galexis",
+     "Void Soul"
+    ],
+    [
+     4325,
+     "Galexis",
+     "Void Soul"
+    ],
+    [
+     4365,
+     "Galexis",
+     "Void Soul"
+    ],
+    [
+     4405,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4445,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4485,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4525,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4565,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4605,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4645,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4685,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ],
+    [
+     4725,
+     "Idoru",
+     "Take My Hand (Damon Jee Remix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Lissa Severina",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    585,
+    1025,
+    1345,
+    1785,
+    1865,
+    2145,
+    2505,
+    2825,
+    3225,
+    3705
+   ],
+   "ok": 12,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Soire",
+     "Everything Must Fade"
+    ],
+    [
+     45,
+     "Gorkiz & Gastón Sosa",
+     "All Night Long"
+    ],
+    [
+     85,
+     "Soire",
+     "Everything Must Fade"
+    ],
+    [
+     125,
+     "Gorkiz & Gastón Sosa",
+     "All Night Long"
+    ],
+    [
+     165,
+     "Soire",
+     "Everything Must Fade"
+    ],
+    [
+     205,
+     "Gorkiz & Gastón Sosa",
+     "All Night Long"
+    ],
+    [
+     245,
+     "Gorkiz & Gastón Sosa",
+     "All Night Long"
+    ],
+    [
+     285,
+     "Gorkiz & Gastón Sosa",
+     "All Night Long"
+    ],
+    [
+     325,
+     "Farruko",
+     "Viaje"
+    ],
+    [
+     365,
+     "Jon.K",
+     "Maraba"
+    ],
+    [
+     405,
+     "Jon.K",
+     "Maraba"
+    ],
+    [
+     445,
+     "Jon.K",
+     "Maraba"
+    ],
+    [
+     485,
+     "Jon.K",
+     "Maraba"
+    ],
+    [
+     525,
+     "Jon.K",
+     "Maraba"
+    ],
+    [
+     565,
+     "Jon.K",
+     "Maraba"
+    ],
+    [
+     605,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     645,
+     "Dua Lipa",
+     "Training Season"
+    ],
+    [
+     685,
+     "Dua Lipa",
+     "Training Season"
+    ],
+    [
+     725,
+     "Pierre Stephan",
+     "Night Algorithm"
+    ],
+    [
+     765,
+     "Gorje Hewek & ETNE",
+     "Children"
+    ],
+    [
+     805,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     845,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     885,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     925,
+     "Guille Placencia & George Privatti",
+     "What a Bam"
+    ],
+    [
+     965,
+     "Syap",
+     "Good Stuff Piano"
+    ],
+    [
+     1005,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     1045,
+     "Fran Garay",
+     "Relumb (HAFT Remix)"
+    ],
+    [
+     1085,
+     "Fran Garay",
+     "Relumb (HAFT Remix)"
+    ],
+    [
+     1125,
+     "Fran Garay",
+     "Relumb (HAFT Remix)"
+    ],
+    [
+     1165,
+     "Fran Garay",
+     "Relumb (HAFT Remix)"
+    ],
+    [
+     1205,
+     "Fran Garay",
+     "Relumb (HAFT Remix)"
+    ],
+    [
+     1245,
+     "Fran Garay",
+     "Relumb (HAFT Remix)"
+    ],
+    [
+     1285,
+     "Gareth Stirling",
+     "Wallop"
+    ],
+    [
+     1325,
+     "Double 99",
+     "RIP Groove (Mixed)"
+    ],
+    [
+     1365,
+     "Jiminy Hop",
+     "Revizor"
+    ],
+    [
+     1405,
+     "Jiminy Hop",
+     "Revizor"
+    ],
+    [
+     1445,
+     "Jiminy Hop",
+     "Revizor"
+    ],
+    [
+     1485,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     1525,
+     "Jack Back",
+     "Survivor (Extended Mix)"
+    ],
+    [
+     1565,
+     "Igluu",
+     "Stutter"
+    ],
+    [
+     1605,
+     "Eli & Fur",
+     "Parfume (Dosem Remix - Edit)"
+    ],
+    [
+     1645,
+     "Влад Порфиров",
+     "Ой, мама, не женюсь"
+    ],
+    [
+     1685,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     1725,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     1765,
+     "Igluu",
+     "Stutter"
+    ],
+    [
+     1805,
+     "Mayro",
+     "Green Melody"
+    ],
+    [
+     1845,
+     "Mayro",
+     "Green Melody"
+    ],
+    [
+     1885,
+     "Jayy Vibes",
+     "Rising Sun (Juan Ibañez Remix)"
+    ],
+    [
+     1925,
+     "Jayy Vibes",
+     "Rising Sun (Juan Ibañez Remix)"
+    ],
+    [
+     1965,
+     "Jayy Vibes",
+     "Rising Sun (Juan Ibañez Remix)"
+    ],
+    [
+     2005,
+     "Luciano Capomassi",
+     "Behind You (Juan Ibanez Remix)"
+    ],
+    [
+     2045,
+     "Luciano Capomassi",
+     "Behind You (Juan Ibanez Remix)"
+    ],
+    [
+     2085,
+     "Jayy Vibes",
+     "Rising Sun (Juan Ibañez Remix)"
+    ],
+    [
+     2125,
+     "Jayy Vibes",
+     "Rising Sun (Juan Ibañez Remix)"
+    ],
+    [
+     2165,
+     "Maze 28",
+     "Fogbows"
+    ],
+    [
+     2205,
+     "KIDY & Deniz Reno",
+     "Everybody's Free"
+    ],
+    [
+     2245,
+     "Halishan",
+     "Pursuit"
+    ],
+    [
+     2285,
+     "Maze 28",
+     "Fogbows"
+    ],
+    [
+     2325,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     2365,
+     "Maze 28",
+     "Fogbows"
+    ],
+    [
+     2405,
+     "Maze 28",
+     "Fogbows"
+    ],
+    [
+     2445,
+     "Sidekick",
+     "Deep Fear (Glauko & Neil Amarey Afro Extended Remix)"
+    ],
+    [
+     2485,
+     "Maze 28",
+     "Fogbows"
+    ],
+    [
+     2525,
+     "Tali Muss & RASALAS",
+     "Ozran"
+    ],
+    [
+     2565,
+     "Tali Muss & RASALAS",
+     "Ozran"
+    ],
+    [
+     2605,
+     "Tali Muss & RASALAS",
+     "Ozran"
+    ],
+    [
+     2645,
+     "Tali Muss & RASALAS",
+     "Ozran"
+    ],
+    [
+     2685,
+     "Tali Muss & RASALAS",
+     "Ozran"
+    ],
+    [
+     2725,
+     "Davi & Definition",
+     "Désolé"
+    ],
+    [
+     2765,
+     "Tali Muss & RASALAS",
+     "Ozran"
+    ],
+    [
+     2805,
+     "EhOEXE",
+     "Bb"
+    ],
+    [
+     2845,
+     "Kabi (AR)",
+     "Just a Matter of Time"
+    ],
+    [
+     2885,
+     "Paperclip People",
+     "Throw (Slam's RTM Remix)"
+    ],
+    [
+     2925,
+     "ZuluMafia & Coco Moloi",
+     "Izikhalo"
+    ],
+    [
+     2965,
+     "Kabi (AR)",
+     "Just a Matter of Time"
+    ],
+    [
+     3005,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     3045,
+     "Blake Neely",
+     "I Know You"
+    ],
+    [
+     3085,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     3125,
+     "Blake Neely",
+     "I Know You"
+    ],
+    [
+     3165,
+     "Blake Neely",
+     "I Know You"
+    ],
+    [
+     3205,
+     "Dj mbuso",
+     "Mamorena"
+    ],
+    [
+     3245,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3285,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3325,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3365,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3405,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3445,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3485,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3525,
+     "Emi Galvan",
+     "Around the World"
+    ],
+    [
+     3565,
+     "CamelPhat & Elderbrook",
+     "Cola (Denis First Remix)"
+    ],
+    [
+     3605,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     3645,
+     "220 KID & GRACEY",
+     "Don’t Need Love"
+    ],
+    [
+     3685,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3725,
+     "foglight & Joseph Kaz",
+     "Radiant"
+    ],
+    [
+     3765,
+     "foglight & Joseph Kaz",
+     "Radiant"
+    ],
+    [
+     3805,
+     "foglight & Joseph Kaz",
+     "Radiant"
+    ],
+    [
+     3845,
+     "St Germain",
+     "Thank U Mum (K&f Edit)"
+    ],
+    [
+     3885,
+     "Dj Riel",
+     "Squit Tech"
+    ],
+    [
+     3925,
+     "RÜFÜS DU SOL",
+     "Lately (Adam Ten & Mita Gami Remix)"
+    ],
+    [
+     3965,
+     "foglight & Joseph Kaz",
+     "Radiant"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 100.2
+}

@@ -1,0 +1,859 @@
+{
+ "ep": 397,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Chappier",
+   "start": 0,
+   "times": [
+    0,
+    4025,
+    4305,
+    4585,
+    4865,
+    5125,
+    5385,
+    5865,
+    6065,
+    6385,
+    6725,
+    7065
+   ],
+   "ok": 9,
+   "n": 12
+  }
+ ],
+ "escuchado": [
+  [
+   45,
+   "Giu Diana",
+   "Your Mine"
+  ],
+  [
+   85,
+   "Vlad Caia",
+   "Sidepoint"
+  ],
+  [
+   125,
+   "Gaetano C & DePandis",
+   "Saw"
+  ],
+  [
+   165,
+   "Kenan Savrun",
+   "Lumora"
+  ],
+  [
+   205,
+   "Tjk or Tak",
+   "Ocean Echo"
+  ],
+  [
+   245,
+   "Kenan Savrun",
+   "Lumora"
+  ],
+  [
+   285,
+   "Kenan Savrun",
+   "Lumora"
+  ],
+  [
+   325,
+   "Sounom & Sagou",
+   "Everyday Moments (Kamilo Sanclemente Remix)"
+  ],
+  [
+   365,
+   "Ohmme",
+   "Little Helper 341-5"
+  ],
+  [
+   445,
+   "Modd",
+   "Mega Space (FSOE992)"
+  ],
+  [
+   485,
+   "Gorje Hewek, Makebo & Amonita",
+   "Never Been"
+  ],
+  [
+   525,
+   "Modd",
+   "Mega Space (FSOE992)"
+  ],
+  [
+   565,
+   "Gorje Hewek, Makebo & Amonita",
+   "Never Been"
+  ],
+  [
+   605,
+   "Gorje Hewek, Makebo & Amonita",
+   "Never Been"
+  ],
+  [
+   645,
+   "Allen (Italy) & Filix",
+   "Dusty Palace"
+  ],
+  [
+   685,
+   "Gorje Hewek, Makebo & Amonita",
+   "Never Been"
+  ],
+  [
+   725,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   765,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   805,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   845,
+   "BiG AL & Moe Turk",
+   "One Way (BiGz Remix)"
+  ],
+  [
+   885,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   925,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   965,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   1005,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   1045,
+   "BiG AL & Moe Turk",
+   "One Way (BiGz Remix)"
+  ],
+  [
+   1085,
+   "Planet Funk",
+   "Chase the Sun (Makebo Remix - Extended Mix)"
+  ],
+  [
+   1125,
+   "Music P & Luca Hart",
+   "Just Feel It"
+  ],
+  [
+   1165,
+   "Music P & Luca Hart",
+   "Just Feel It"
+  ],
+  [
+   1205,
+   "Music P & Luca Hart",
+   "Just Feel It"
+  ],
+  [
+   1245,
+   "DJ Chus",
+   "Amapola"
+  ],
+  [
+   1285,
+   "Moydart & Ayna Lune",
+   "Somnia"
+  ],
+  [
+   1325,
+   "CamelPhat & ARTBAT",
+   "For a Feeling (feat. RHODES) [Dark Matter Edit]"
+  ],
+  [
+   1365,
+   "Moydart & Ayna Lune",
+   "Somnia"
+  ],
+  [
+   1405,
+   "Jan Kost",
+   "Get Dumb"
+  ],
+  [
+   1445,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   1485,
+   "Davide Mazzilli",
+   "The Beat"
+  ],
+  [
+   1525,
+   "Jackers Revenge",
+   "Smooth Operator (Nu Disco Blend)"
+  ],
+  [
+   1565,
+   "Anonimat & JFR",
+   "Sorting Ways feat. Lenn"
+  ],
+  [
+   1605,
+   "Anonimat & JFR",
+   "Sorting Ways feat. Lenn"
+  ],
+  [
+   1645,
+   "Anonimat & JFR",
+   "Sorting Ways feat. Lenn"
+  ],
+  [
+   1685,
+   "Ralph Noah & U-Gin",
+   "L'appuntamento"
+  ],
+  [
+   1725,
+   "Anonimat & JFR",
+   "Sorting Ways feat. Lenn"
+  ],
+  [
+   1765,
+   "Anonimat & JFR",
+   "Sorting Ways feat. Lenn"
+  ],
+  [
+   1805,
+   "Anonimat & JFR",
+   "Sorting Ways feat. Lenn"
+  ],
+  [
+   1845,
+   "Anonimat & JFR",
+   "Sorting Ways feat. Lenn"
+  ],
+  [
+   1885,
+   "Ralph Noah & U-Gin",
+   "L'appuntamento"
+  ],
+  [
+   1925,
+   "Munir Amastha",
+   "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+  ],
+  [
+   1965,
+   "Spiky Cactus",
+   "No Limits"
+  ],
+  [
+   2005,
+   "Mike Kohl & Engelbert",
+   "Frames"
+  ],
+  [
+   2045,
+   "Liam Parker",
+   "Shimmering Echoes of the Night"
+  ],
+  [
+   2085,
+   "Mike Kohl & Engelbert",
+   "Frames"
+  ],
+  [
+   2125,
+   "Mike Kohl & Engelbert",
+   "Frames"
+  ],
+  [
+   2165,
+   "Protée",
+   "Church Melodies"
+  ],
+  [
+   2205,
+   "Mike Kohl & Engelbert",
+   "Frames"
+  ],
+  [
+   2245,
+   "Lissat & Richard Grey",
+   "Funky People (Original Mix)"
+  ],
+  [
+   2285,
+   "Gaetano C & DePandis",
+   "Saw"
+  ],
+  [
+   2325,
+   "Kudbeu & Kana",
+   "One By One"
+  ],
+  [
+   2365,
+   "Kudbeu & Kana",
+   "One By One"
+  ],
+  [
+   2405,
+   "Solo Thato, George Lesley & Russell Zuma",
+   "Ukhethe Mina (feat. Jay Sax)"
+  ],
+  [
+   2445,
+   "Marc Molina",
+   "More Than Physical (Manuel Palmitesta Remix)"
+  ],
+  [
+   2485,
+   "Kenan Savrun",
+   "Etereo"
+  ],
+  [
+   2525,
+   "Kenan Savrun",
+   "Etereo"
+  ],
+  [
+   2565,
+   "Kenan Savrun",
+   "Etereo"
+  ],
+  [
+   2605,
+   "Eduardo Alvarado",
+   "Cerveza Especial"
+  ],
+  [
+   2645,
+   "Eduardo Alvarado",
+   "Cerveza Especial"
+  ],
+  [
+   2685,
+   "House Victimz & Kaleido",
+   "Uthando (feat. Bonj)"
+  ],
+  [
+   2725,
+   "Sandy B",
+   "Make the World Go Round (Deep Dish Round the World Remix)"
+  ],
+  [
+   2765,
+   "Carl Cox",
+   "I Want You (Josh Butler Remix - Mixed)"
+  ],
+  [
+   2805,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   2845,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   2885,
+   "Jan Kost",
+   "Get Dumb"
+  ],
+  [
+   2925,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   2965,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   3005,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   3045,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   3085,
+   "Dosem",
+   "All Locations (Edit)"
+  ],
+  [
+   3125,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   3165,
+   "IANFUNK",
+   "BLISS"
+  ],
+  [
+   3205,
+   "Edu Schwartz",
+   "Swayline (Gorkiz Remix)"
+  ],
+  [
+   3245,
+   "Tiga & Boys Noize",
+   "100 (Johnny Aux Remix)"
+  ],
+  [
+   3285,
+   "Tiga & Boys Noize",
+   "100 (Johnny Aux Remix)"
+  ],
+  [
+   3325,
+   "Tiga & Boys Noize",
+   "100 (Johnny Aux Remix)"
+  ],
+  [
+   3365,
+   "Chaluz",
+   "Life"
+  ],
+  [
+   3405,
+   "Chaluz",
+   "Life"
+  ],
+  [
+   3445,
+   "Format:B",
+   "Chunky"
+  ],
+  [
+   3485,
+   "Dua Lipa",
+   "New Rules (Deepjack Remix)"
+  ],
+  [
+   3525,
+   "Madraas",
+   "Kuyan (Extended Mix)"
+  ],
+  [
+   3565,
+   "Terrik Mode",
+   "Mars People"
+  ],
+  [
+   3605,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3645,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3685,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3725,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3765,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3805,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3845,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3885,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3925,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   3965,
+   "Beckers & D'nox",
+   "I Will Rise (Guy J Remix)"
+  ],
+  [
+   4005,
+   "Starkato",
+   "Python"
+  ],
+  [
+   4045,
+   "Jamie Stevens",
+   "Tell You Later (feat. Wilma (AU)) [GMJ & Matter Remix]"
+  ],
+  [
+   4085,
+   "Jamie Stevens",
+   "Tell You Later (feat. Wilma (AU)) [GMJ & Matter Remix]"
+  ],
+  [
+   4125,
+   "Jamie Stevens",
+   "Tell You Later (feat. Wilma (AU)) [GMJ & Matter Remix]"
+  ],
+  [
+   4165,
+   "Jamie Stevens",
+   "Tell You Later (feat. Wilma (AU)) [GMJ & Matter Remix]"
+  ],
+  [
+   4205,
+   "Mondragon",
+   "Doh"
+  ],
+  [
+   4245,
+   "Ohmme",
+   "Little Helper 341-5"
+  ],
+  [
+   4285,
+   "Alvaro Albarran",
+   "Tubah - Single"
+  ],
+  [
+   4325,
+   "Gai Barone",
+   "Kromaky (Erich Von Kollar Remix)"
+  ],
+  [
+   4365,
+   "Gai Barone",
+   "Kromaky (Erich Von Kollar Remix)"
+  ],
+  [
+   4405,
+   "Rem Siman & Juan Brizuela",
+   "Possibility"
+  ],
+  [
+   4445,
+   "Qubiko",
+   "Desire"
+  ],
+  [
+   4485,
+   "Gai Barone",
+   "Kromaky (Erich Von Kollar Remix)"
+  ],
+  [
+   4525,
+   "Dj mbuso",
+   "Mamorena"
+  ],
+  [
+   4565,
+   "Gai Barone",
+   "Kromaky (Erich Von Kollar Remix)"
+  ],
+  [
+   4605,
+   "Max Styler & Kyle Walker",
+   "Give It Up"
+  ],
+  [
+   4885,
+   "Tato Seco & Ignacio Hernández",
+   "Living Dead (ULF049)"
+  ],
+  [
+   4925,
+   "Tato Seco & Ignacio Hernández",
+   "Living Dead (ULF049)"
+  ],
+  [
+   4965,
+   "Tato Seco & Ignacio Hernández",
+   "Living Dead (ULF049)"
+  ],
+  [
+   5005,
+   "Tato Seco & Ignacio Hernández",
+   "Living Dead (ULF049)"
+  ],
+  [
+   5045,
+   "Tato Seco & Ignacio Hernández",
+   "Living Dead (ULF049)"
+  ],
+  [
+   5085,
+   "Tato Seco & Ignacio Hernández",
+   "Living Dead (ULF049)"
+  ],
+  [
+   5125,
+   "Tato Seco & Ignacio Hernández",
+   "Living Dead (ULF049)"
+  ],
+  [
+   5165,
+   "CamelPhat & Elderbrook",
+   "Cola (Denis First Remix)"
+  ],
+  [
+   5205,
+   "Marshall Jefferson & Solardo",
+   "Move Your Body"
+  ],
+  [
+   5365,
+   "Nilo & DJ Lelewel",
+   "A Summer Song (Full Dub Mix) [feat. Orlando Johnson] [Full Dub Mix]"
+  ],
+  [
+   5405,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5445,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5485,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5525,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5565,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5605,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5645,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5685,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5725,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5765,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5805,
+   "Artic White, D'nox & Kamilo Sanclemente",
+   "Rosea (D-Nox, Kamilo Sanclemente Remix)"
+  ],
+  [
+   5845,
+   "Artic White",
+   "Rosea"
+  ],
+  [
+   5885,
+   "Juan Deminicis",
+   "The Circle"
+  ],
+  [
+   5925,
+   "Juan Deminicis",
+   "The Circle"
+  ],
+  [
+   5965,
+   "Riley UK",
+   "Its Dare"
+  ],
+  [
+   6005,
+   "Simon Vuarambon",
+   "Grey Area (Josh Wink vs. Simon Vuarambon)"
+  ],
+  [
+   6045,
+   "Rnbstylerz",
+   "Like Wooh Wooh (Radio Edit)"
+  ],
+  [
+   6085,
+   "Infusion",
+   "Legacy (Nick Warren & Jamie Stevens Remix)"
+  ],
+  [
+   6125,
+   "Infusion",
+   "Legacy (Nick Warren & Jamie Stevens Remix)"
+  ],
+  [
+   6165,
+   "Infusion",
+   "Legacy (Nick Warren & Jamie Stevens Remix)"
+  ],
+  [
+   6205,
+   "Sound Remedy",
+   "Paradise"
+  ],
+  [
+   6245,
+   "Infusion",
+   "Legacy (Nick Warren & Jamie Stevens Remix)"
+  ],
+  [
+   6285,
+   "Infusion",
+   "Legacy (Nick Warren & Jamie Stevens Remix)"
+  ],
+  [
+   6325,
+   "Max Styler & Kyle Walker",
+   "Give It Up"
+  ],
+  [
+   6365,
+   "Au/Ra & CamelPhat",
+   "Panic Room"
+  ],
+  [
+   6405,
+   "Cendryma",
+   "Filter Flow"
+  ],
+  [
+   6445,
+   "Rhythm&Soul",
+   "1998"
+  ],
+  [
+   6485,
+   "RAYE",
+   "Click Clack Symphony. (feat. Hans Zimmer)"
+  ],
+  [
+   6525,
+   "DJ SADO",
+   "Seduccion (Remix)"
+  ],
+  [
+   6565,
+   "Festiva",
+   "Cerberus"
+  ],
+  [
+   6605,
+   "Blackchild (ITA)",
+   "Te Conoci"
+  ],
+  [
+   6645,
+   "Chymamusique",
+   "We Are To Be (feat. Kaylow) [Main Mix]"
+  ],
+  [
+   6765,
+   "Rem Siman & Juan Brizuela",
+   "Possibility"
+  ],
+  [
+   6805,
+   "Chymamusique",
+   "We Are To Be (feat. Kaylow) [Main Mix]"
+  ],
+  [
+   6885,
+   "Shosho",
+   "Fishing People"
+  ],
+  [
+   6925,
+   "Blackchild (ITA)",
+   "Te Conoci"
+  ],
+  [
+   6965,
+   "Blackchild (ITA)",
+   "Te Conoci"
+  ],
+  [
+   7085,
+   "Faouzia",
+   "UNETHICAL"
+  ],
+  [
+   7125,
+   "Faouzia",
+   "UNETHICAL"
+  ],
+  [
+   7165,
+   "thrqwct",
+   "The Bird for the Cat"
+  ],
+  [
+   7205,
+   "Roger Sanchez & Oliver Heldens",
+   "Another Chance"
+  ],
+  [
+   7245,
+   "Eli & Fur",
+   "Parfume (Dosem Remix - Edit)"
+  ]
+ ],
+ "minutos_proceso": 82.4
+}
