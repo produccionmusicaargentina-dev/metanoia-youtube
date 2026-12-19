@@ -1,0 +1,454 @@
+{
+ "ep": 237,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    585,
+    945,
+    1065,
+    1385,
+    1825,
+    1985,
+    2265,
+    2625,
+    2825,
+    3170
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Stones & Bones",
+     "Amahloni (feat. TOSHI) [Eyeronik Remix]"
+    ],
+    [
+     45,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     85,
+     "Aaron H-Smith",
+     "Satara (Juanito Remix)"
+    ],
+    [
+     125,
+     "Somelee",
+     "Takata"
+    ],
+    [
+     165,
+     "Somelee",
+     "Takata"
+    ],
+    [
+     205,
+     "Somelee",
+     "Takata"
+    ],
+    [
+     245,
+     "Somelee",
+     "Takata"
+    ],
+    [
+     285,
+     "Monolink",
+     "Father Ocean (Ben Böhmer Remix) [Edit]"
+    ],
+    [
+     325,
+     "Somelee",
+     "Takata"
+    ],
+    [
+     365,
+     "Murat Uncuoglu & Igor Bartyuk",
+     "Laurel"
+    ],
+    [
+     405,
+     "Murat Uncuoglu & Igor Bartyuk",
+     "Laurel"
+    ],
+    [
+     445,
+     "Murat Uncuoglu & Igor Bartyuk",
+     "Laurel"
+    ],
+    [
+     485,
+     "Murat Uncuoglu & Igor Bartyuk",
+     "Laurel"
+    ],
+    [
+     525,
+     "Murat Uncuoglu & Igor Bartyuk",
+     "Laurel"
+    ],
+    [
+     565,
+     "Murat Uncuoglu & Igor Bartyuk",
+     "Laurel"
+    ],
+    [
+     605,
+     "Incláme",
+     "Other Parallel"
+    ],
+    [
+     645,
+     "Incláme",
+     "Other Parallel"
+    ],
+    [
+     685,
+     "Incláme",
+     "Other Parallel"
+    ],
+    [
+     725,
+     "Incláme",
+     "Other Parallel"
+    ],
+    [
+     765,
+     "Incláme",
+     "Other Parallel"
+    ],
+    [
+     805,
+     "Incláme",
+     "Other Parallel"
+    ],
+    [
+     845,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     885,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     925,
+     "CamelPhat & Elderbrook",
+     "Cola (Mousse T.'s Glitterbox Mix)"
+    ],
+    [
+     965,
+     "REBRN",
+     "About The People"
+    ],
+    [
+     1005,
+     "REBRN",
+     "About The People"
+    ],
+    [
+     1045,
+     "REBRN",
+     "About The People"
+    ],
+    [
+     1085,
+     "KOCHETOV",
+     "Dimension"
+    ],
+    [
+     1125,
+     "KOCHETOV",
+     "Dimension"
+    ],
+    [
+     1165,
+     "KOCHETOV",
+     "Dimension"
+    ],
+    [
+     1205,
+     "KOCHETOV",
+     "Dimension"
+    ],
+    [
+     1245,
+     "KOCHETOV",
+     "Dimension"
+    ],
+    [
+     1285,
+     "KOCHETOV",
+     "Dimension"
+    ],
+    [
+     1325,
+     "Leomeo",
+     "The Anthem (Radio Edit)"
+    ],
+    [
+     1365,
+     "Space Motion & REVOL(ofc)",
+     "Rico (Radio Edit)"
+    ],
+    [
+     1405,
+     "Mind Of Us",
+     "Amanda"
+    ],
+    [
+     1445,
+     "Leomeo",
+     "The Anthem (Radio Edit)"
+    ],
+    [
+     1485,
+     "Mind Of Us",
+     "Amanda"
+    ],
+    [
+     1525,
+     "Antoine Pete",
+     "Chasing Shadows"
+    ],
+    [
+     1605,
+     "Co.Ro.",
+     "Because the Night (feat. Taleesa)"
+    ],
+    [
+     1645,
+     "Mind Of Us",
+     "Amanda"
+    ],
+    [
+     1685,
+     "DJs from Mars",
+     "Gam Gam"
+    ],
+    [
+     1725,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1765,
+     "Kudbeu",
+     "Give Me Love"
+    ],
+    [
+     1805,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     1845,
+     "Golman",
+     "Skazka (Extended Mix)"
+    ],
+    [
+     1885,
+     "Golman",
+     "Skazka (Extended Mix)"
+    ],
+    [
+     1925,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1965,
+     "Jizaxx",
+     "Decathlon"
+    ],
+    [
+     2005,
+     "TH;EN",
+     "Lullaby (Radio Mix)"
+    ],
+    [
+     2045,
+     "TH;EN",
+     "Lullaby (Radio Mix)"
+    ],
+    [
+     2085,
+     "TH;EN",
+     "Lullaby (Radio Mix)"
+    ],
+    [
+     2125,
+     "TH;EN",
+     "Lullaby (Radio Mix)"
+    ],
+    [
+     2165,
+     "TH;EN",
+     "Lullaby (Radio Mix)"
+    ],
+    [
+     2205,
+     "TH;EN",
+     "Lullaby (Radio Mix)"
+    ],
+    [
+     2245,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2285,
+     "Monostone",
+     "Tia"
+    ],
+    [
+     2325,
+     "Monostone",
+     "Tia"
+    ],
+    [
+     2365,
+     "Monostone",
+     "Tia"
+    ],
+    [
+     2405,
+     "Monostone",
+     "Tia"
+    ],
+    [
+     2445,
+     "1Space",
+     "A Water Trip (Instrumental)"
+    ],
+    [
+     2485,
+     "Monostone",
+     "Tia"
+    ],
+    [
+     2525,
+     "Monostone",
+     "Tia"
+    ],
+    [
+     2565,
+     "Monostone",
+     "Tia"
+    ],
+    [
+     2645,
+     "Hollt",
+     "Sins of Orion"
+    ],
+    [
+     2685,
+     "Hollt",
+     "Sins of Orion"
+    ],
+    [
+     2725,
+     "Hollt",
+     "Sins of Orion"
+    ],
+    [
+     2765,
+     "Hollt",
+     "Sins of Orion"
+    ],
+    [
+     2805,
+     "Hollt",
+     "Sins of Orion"
+    ],
+    [
+     2845,
+     "Add-Us",
+     "Changes"
+    ],
+    [
+     2885,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     2925,
+     "Add-Us",
+     "Changes"
+    ],
+    [
+     2965,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3005,
+     "Ece Ölçer & Serkan Ölçer",
+     "Kavga Dövüş"
+    ],
+    [
+     3045,
+     "Add-Us",
+     "Changes"
+    ],
+    [
+     3085,
+     "Add-Us",
+     "Changes"
+    ],
+    [
+     3125,
+     "David Amo, Julio Navas & Mar-T",
+     "People from Ibiza (Main Floor Mix)"
+    ],
+    [
+     3165,
+     "Electrobios",
+     "Eternity (Smartminds Remix)"
+    ],
+    [
+     3205,
+     "Electrobios",
+     "Eternity (Smartminds Remix)"
+    ],
+    [
+     3245,
+     "Electrobios",
+     "Eternity (Smartminds Remix)"
+    ],
+    [
+     3285,
+     "Tiësto & Ava Max",
+     "The Motto (Tiësto’s New Year’s Eve VIP Mix)"
+    ],
+    [
+     3325,
+     "Henrik Voght",
+     "Random Volume"
+    ],
+    [
+     3365,
+     "Tiësto & Ava Max",
+     "The Motto (Tiësto’s New Year’s Eve VIP Mix)"
+    ],
+    [
+     3405,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     3485,
+     "Janiyoon",
+     "Glimmer"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 43.4
+}

@@ -1,0 +1,513 @@
+{
+ "ep": 234,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Poli - Poli",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    665,
+    865,
+    1225,
+    1425,
+    1745,
+    1905,
+    2225,
+    2545,
+    2785,
+    2905,
+    3185,
+    3425,
+    3625,
+    3945
+   ],
+   "ok": 15,
+   "n": 16,
+   "escuchado": [
+    [
+     5,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     45,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     85,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     125,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     165,
+     "Makhadzi",
+     "Nwa Asi Wanga"
+    ],
+    [
+     205,
+     "TRAP MASTERY",
+     "Agora Hills (TM Remix)"
+    ],
+    [
+     245,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     285,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     325,
+     "Van der Saint",
+     "My Lesson"
+    ],
+    [
+     365,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     405,
+     "Lane 8 & Massane",
+     "And We Knew It Was Our Time"
+    ],
+    [
+     485,
+     "Jan Blomqvist",
+     "Maybe Not (Rodriguez Jr. Remix)"
+    ],
+    [
+     525,
+     "Jan Blomqvist",
+     "Maybe Not (Rodriguez Jr. Remix)"
+    ],
+    [
+     565,
+     "Jan Blomqvist",
+     "Maybe Not (Rodriguez Jr. Remix)"
+    ],
+    [
+     645,
+     "Simon Doty & Oliver Wickham",
+     "Dear Ben"
+    ],
+    [
+     685,
+     "Eric Luttrell",
+     "Twin Souls"
+    ],
+    [
+     725,
+     "Eric Luttrell",
+     "Twin Souls"
+    ],
+    [
+     765,
+     "Eric Luttrell",
+     "Twin Souls"
+    ],
+    [
+     805,
+     "Eric Luttrell",
+     "Twin Souls"
+    ],
+    [
+     845,
+     "Eric Luttrell",
+     "Twin Souls"
+    ],
+    [
+     885,
+     "Röyksopp",
+     "Sordid Affair (Maceo Plex Remix)"
+    ],
+    [
+     925,
+     "Röyksopp",
+     "Sordid Affair (Maceo Plex Remix)"
+    ],
+    [
+     965,
+     "Röyksopp",
+     "Sordid Affair (Maceo Plex Remix)"
+    ],
+    [
+     1005,
+     "Röyksopp",
+     "Sordid Affair (Maceo Plex Remix)"
+    ],
+    [
+     1045,
+     "Röyksopp",
+     "Sordid Affair (Maceo Plex Remix)"
+    ],
+    [
+     1085,
+     "Röyksopp",
+     "Sordid Affair (Maceo Plex Remix)"
+    ],
+    [
+     1125,
+     "Röyksopp",
+     "Sordid Affair (Maceo Plex Remix)"
+    ],
+    [
+     1165,
+     "Ultra Naté & Roland Clark",
+     "The First Time Free (Claptone Remix)"
+    ],
+    [
+     1205,
+     "Ultra Naté & Roland Clark",
+     "The First Time Free (Claptone Remix)"
+    ],
+    [
+     1245,
+     "Eli & Fur",
+     "Night Blooming Jasmine (Rodriguez Jr. Remix)"
+    ],
+    [
+     1285,
+     "Eli & Fur",
+     "Night Blooming Jasmine (Rodriguez Jr. Remix)"
+    ],
+    [
+     1325,
+     "Eli & Fur",
+     "Night Blooming Jasmine (Rodriguez Jr. Remix)"
+    ],
+    [
+     1365,
+     "Eli & Fur",
+     "Night Blooming Jasmine (Rodriguez Jr. Remix [Mixed])"
+    ],
+    [
+     1405,
+     "Ultra Naté & Roland Clark",
+     "The First Time Free (Claptone Remix)"
+    ],
+    [
+     1445,
+     "Solomun",
+     "Never Sleep Again (Keinemusik Remix)"
+    ],
+    [
+     1485,
+     "Solomun",
+     "Never Sleep Again (Keinemusik Remix)"
+    ],
+    [
+     1525,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     1565,
+     "Ninetoes",
+     "Finder (Carl Cox Remix Edit)"
+    ],
+    [
+     1605,
+     "Solomun",
+     "Never Sleep Again (Keinemusik Remix)"
+    ],
+    [
+     1645,
+     "Solomun",
+     "Never Sleep Again (Keinemusik Remix)"
+    ],
+    [
+     1685,
+     "Solomun",
+     "Never Sleep Again (Keinemusik Remix)"
+    ],
+    [
+     1725,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1765,
+     "Tantum",
+     "Another Day"
+    ],
+    [
+     1805,
+     "Tantum",
+     "Another Day"
+    ],
+    [
+     1845,
+     "Tantum",
+     "Another Day"
+    ],
+    [
+     1925,
+     "Gab Rhome",
+     "Chandelier Cleaner"
+    ],
+    [
+     1965,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     2005,
+     "Григорий Лепс & Ani Lorak",
+     "ВСТРЕЧА С ЧУДОВИЩЕМ"
+    ],
+    [
+     2045,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     2085,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     2125,
+     "Andre Volodin & Karina Smirnova",
+     "Cage (Ad Brown Dub Mix)"
+    ],
+    [
+     2165,
+     "Andre Volodin & Karina Smirnova",
+     "Cage (Ad Brown Dub Mix)"
+    ],
+    [
+     2205,
+     "Jonas Blue & Wh0",
+     "Girl 2.0"
+    ],
+    [
+     2325,
+     "Andre Volodin & Karina Smirnova",
+     "Cage (Ad Brown Dub Mix)"
+    ],
+    [
+     2365,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2405,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     2485,
+     "Cuthana",
+     "Seven Suns (Vonyc Sessions 819)"
+    ],
+    [
+     2525,
+     "Fede Frostl",
+     "Fede Fröstl for Sonido Selecto - La Plata Argentina, 27.2.26"
+    ],
+    [
+     2565,
+     "Mango Cult",
+     "A Beautiful Question"
+    ],
+    [
+     2645,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     2685,
+     "Dantiez Saunderson",
+     "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+    ],
+    [
+     2725,
+     "moonbooter",
+     "sequenzer 9 (dark night studio mix)"
+    ],
+    [
+     2765,
+     "moonbooter",
+     "sequenzer 9 (dark night studio mix)"
+    ],
+    [
+     2805,
+     "Ultraverse",
+     "In Progression (Menkee Remix)"
+    ],
+    [
+     2845,
+     "Ultraverse",
+     "In Progression (Menkee Remix)"
+    ],
+    [
+     2885,
+     "Robiin",
+     "Cada Vez (Wayne Madiedo Remix)"
+    ],
+    [
+     2925,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     2965,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3005,
+     "Somebody Hear Me",
+     "True Love"
+    ],
+    [
+     3045,
+     "Rubytates & maximiliandi",
+     "Destellos"
+    ],
+    [
+     3085,
+     "Acill Djoxs",
+     "DJ I WANA FEEL LIKE MELODY PAP RANDOM Dj Trabas Selow+Reverb"
+    ],
+    [
+     3125,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3165,
+     "Blake Neely",
+     "I Know You"
+    ],
+    [
+     3205,
+     "Odra",
+     "Light Beam"
+    ],
+    [
+     3245,
+     "Blake Neely",
+     "I Know You"
+    ],
+    [
+     3285,
+     "Odra",
+     "Light Beam"
+    ],
+    [
+     3325,
+     "Julien Jabre",
+     "War (Eltonnick Reconstruction Remix)"
+    ],
+    [
+     3365,
+     "Jon Cutler",
+     "It's Yours (feat. E-Man) [Distant Music Mix]"
+    ],
+    [
+     3445,
+     "Modera & Phoebe Tsen",
+     "Lotus Flower (djimboh Remix)"
+    ],
+    [
+     3485,
+     "Modera & Phoebe Tsen",
+     "Lotus Flower (djimboh Remix)"
+    ],
+    [
+     3525,
+     "Modera & Phoebe Tsen",
+     "Lotus Flower (djimboh Remix)"
+    ],
+    [
+     3565,
+     "Modera & Phoebe Tsen",
+     "Lotus Flower (djimboh Remix)"
+    ],
+    [
+     3605,
+     "Modera & Phoebe Tsen",
+     "Lotus Flower (djimboh Remix)"
+    ],
+    [
+     3645,
+     "Ben Böhmer",
+     "Submission (Live At The Roundhouse, London)"
+    ],
+    [
+     3685,
+     "Ben Böhmer",
+     "Submission (Live At The Roundhouse, London)"
+    ],
+    [
+     3725,
+     "Ben Böhmer",
+     "Submission (Live At The Roundhouse, London)"
+    ],
+    [
+     3765,
+     "Ben Böhmer",
+     "Submission (Live At The Roundhouse, London)"
+    ],
+    [
+     3805,
+     "Ben Böhmer",
+     "Submission (Live At The Roundhouse, London)"
+    ],
+    [
+     3845,
+     "Ben Böhmer",
+     "Submission (Live At The Roundhouse, London)"
+    ],
+    [
+     3965,
+     "Lakou Mizik & Joseph Ray",
+     "Kite Zo A (Laolu Remix)"
+    ],
+    [
+     4005,
+     "Lakou Mizik & Joseph Ray",
+     "Kite Zo A (Laolu Remix)"
+    ],
+    [
+     4045,
+     "Lakou Mizik & Joseph Ray",
+     "Kite Zo A (Laolu Remix)"
+    ],
+    [
+     4085,
+     "Lakou Mizik & Joseph Ray",
+     "Kite Zo A (Laolu Remix)"
+    ],
+    [
+     4125,
+     "Lakou Mizik & Joseph Ray",
+     "Kite Zo A (Laolu Remix)"
+    ],
+    [
+     4165,
+     "emonotion",
+     "Bear Dance"
+    ],
+    [
+     4205,
+     "Lakou Mizik & Joseph Ray",
+     "Kite Zo A (Laolu Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 46.8
+}
