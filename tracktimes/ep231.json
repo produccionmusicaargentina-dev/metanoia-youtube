@@ -1,0 +1,474 @@
+{
+ "ep": 231,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    585,
+    785,
+    1025,
+    1265,
+    1665,
+    1905,
+    2185,
+    2585,
+    2705,
+    2985
+   ],
+   "ok": 12,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Matvienkov",
+     "Frequency"
+    ],
+    [
+     45,
+     "Eduardo Luzquiños & Eugene Star",
+     "Roses (House Remix)"
+    ],
+    [
+     85,
+     "Matvienkov",
+     "Frequency"
+    ],
+    [
+     125,
+     "Festiva",
+     "Cerberus"
+    ],
+    [
+     165,
+     "Matvienkov",
+     "Frequency"
+    ],
+    [
+     205,
+     "Unknown Artist ‎",
+     "Materie Prima (Nanel002)"
+    ],
+    [
+     245,
+     "Allen (Italy) & Filix",
+     "Dusty Palace"
+    ],
+    [
+     285,
+     "Vaccaro",
+     "Rain On Me (Remix)"
+    ],
+    [
+     325,
+     "Wavejackers",
+     "Third Eye"
+    ],
+    [
+     365,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     405,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     445,
+     "Wavejackers",
+     "Third Eye"
+    ],
+    [
+     485,
+     "Wavejackers",
+     "Third Eye"
+    ],
+    [
+     525,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     565,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     605,
+     "REBRN",
+     "Dark Place"
+    ],
+    [
+     645,
+     "REBRN",
+     "Dark Place"
+    ],
+    [
+     685,
+     "REBRN",
+     "Dark Place"
+    ],
+    [
+     725,
+     "REBRN",
+     "Dark Place"
+    ],
+    [
+     765,
+     "REBRN",
+     "Dark Place"
+    ],
+    [
+     805,
+     "Armina",
+     "Concentration"
+    ],
+    [
+     845,
+     "Armina",
+     "Concentration"
+    ],
+    [
+     885,
+     "Capac",
+     "Darkness"
+    ],
+    [
+     925,
+     "Armina",
+     "Concentration"
+    ],
+    [
+     965,
+     "Peter Baumann",
+     "Romance"
+    ],
+    [
+     1005,
+     "ROTECH",
+     "If You Love Me"
+    ],
+    [
+     1045,
+     "Far&High",
+     "People"
+    ],
+    [
+     1085,
+     "Far&High",
+     "People"
+    ],
+    [
+     1125,
+     "Far&High",
+     "People"
+    ],
+    [
+     1165,
+     "Far&High",
+     "People"
+    ],
+    [
+     1205,
+     "Far&High",
+     "People"
+    ],
+    [
+     1245,
+     "Dj Макар",
+     "Double Six"
+    ],
+    [
+     1285,
+     "Einmusik & Jordan Arts",
+     "The One's"
+    ],
+    [
+     1325,
+     "Einmusik & Jordan Arts",
+     "The One's"
+    ],
+    [
+     1365,
+     "Einmusik & Jordan Arts",
+     "The One's"
+    ],
+    [
+     1405,
+     "Artemis Glance",
+     "Earth Dreams"
+    ],
+    [
+     1445,
+     "Einmusik & Jordan Arts",
+     "The One's"
+    ],
+    [
+     1485,
+     "Einmusik & Jordan Arts",
+     "The One's"
+    ],
+    [
+     1525,
+     "Einmusik & Jordan Arts",
+     "The One's"
+    ],
+    [
+     1565,
+     "Einmusik & Jordan Arts",
+     "The One's"
+    ],
+    [
+     1605,
+     "Alek Human",
+     "BLACK MAMBA"
+    ],
+    [
+     1645,
+     "Boyboy militia",
+     "Nothing to hide"
+    ],
+    [
+     1685,
+     "Assel",
+     "Muse"
+    ],
+    [
+     1725,
+     "ARTBAT",
+     "Dance"
+    ],
+    [
+     1765,
+     "Nacim LaDJ",
+     "Dehollah"
+    ],
+    [
+     1805,
+     "Oldsoul",
+     "I Feel so Alone"
+    ],
+    [
+     1845,
+     "Assel",
+     "Muse"
+    ],
+    [
+     1885,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     1925,
+     "Jonas Saalbach",
+     "Marvelous Light"
+    ],
+    [
+     1965,
+     "Jonas Saalbach",
+     "Marvelous Light"
+    ],
+    [
+     2005,
+     "Jonas Saalbach",
+     "Marvelous Light"
+    ],
+    [
+     2045,
+     "Cedar Inner Drift",
+     "Tranquil Phase"
+    ],
+    [
+     2085,
+     "Jonas Saalbach",
+     "Marvelous Light"
+    ],
+    [
+     2125,
+     "Cedar Inner Drift",
+     "Tranquil Phase"
+    ],
+    [
+     2165,
+     "Cedar Inner Drift",
+     "Tranquil Phase"
+    ],
+    [
+     2205,
+     "Feri & Ivan Masa",
+     "Dominoso (Ivan Masa Remix)"
+    ],
+    [
+     2245,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "Kerberos"
+    ],
+    [
+     2285,
+     "Feri & Ivan Masa",
+     "Dominoso (Ivan Masa Remix)"
+    ],
+    [
+     2325,
+     "Feri & Ivan Masa",
+     "Dominoso (Ivan Masa Remix)"
+    ],
+    [
+     2365,
+     "Feri & Ivan Masa",
+     "Dominoso (Ivan Masa Remix)"
+    ],
+    [
+     2405,
+     "Feri & Ivan Masa",
+     "Dominoso (Ivan Masa Remix)"
+    ],
+    [
+     2445,
+     "Piyush Awasthi",
+     "Worbbles"
+    ],
+    [
+     2485,
+     "Martin Garrix",
+     "Animals"
+    ],
+    [
+     2525,
+     "Piyush Awasthi",
+     "Worbbles"
+    ],
+    [
+     2565,
+     "Pato Shoucair",
+     "Soulstice"
+    ],
+    [
+     2605,
+     "Product of us",
+     "The Unknown (Extended Mix)"
+    ],
+    [
+     2645,
+     "Product of us",
+     "The Unknown (Extended Mix)"
+    ],
+    [
+     2685,
+     "Presence",
+     "Better Day (Bookworm Dub Mix)"
+    ],
+    [
+     2725,
+     "Cherry (UA)",
+     "Valhalla"
+    ],
+    [
+     2765,
+     "Cherry (UA)",
+     "Valhalla"
+    ],
+    [
+     2805,
+     "Cherry (UA)",
+     "Valhalla"
+    ],
+    [
+     2845,
+     "Cherry (UA)",
+     "Valhalla"
+    ],
+    [
+     2885,
+     "Cherry (UA)",
+     "Valhalla"
+    ],
+    [
+     2925,
+     "Cherry (UA)",
+     "Valhalla"
+    ],
+    [
+     2965,
+     "Cherry (UA)",
+     "Valhalla"
+    ],
+    [
+     3005,
+     "Renato Cohen & AFFKT",
+     "Acid Rollercoaster (Niv Ast remix)"
+    ],
+    [
+     3045,
+     "Renato Cohen & AFFKT",
+     "Acid Rollercoaster (Niv Ast remix)"
+    ],
+    [
+     3085,
+     "Renato Cohen & AFFKT",
+     "Acid Rollercoaster (Niv Ast remix)"
+    ],
+    [
+     3125,
+     "Renato Cohen & AFFKT",
+     "Acid Rollercoaster (Niv Ast remix)"
+    ],
+    [
+     3165,
+     "Renato Cohen & AFFKT",
+     "Acid Rollercoaster (Niv Ast remix)"
+    ],
+    [
+     3205,
+     "Josh Hunter & Lily Denning",
+     "Dreamin' About You"
+    ],
+    [
+     3245,
+     "Oliver Koletzki",
+     "Candyflip"
+    ],
+    [
+     3285,
+     "Oliver Koletzki",
+     "Candyflip"
+    ],
+    [
+     3325,
+     "Oliver Koletzki",
+     "Candyflip"
+    ],
+    [
+     3365,
+     "Oliver Koletzki",
+     "Candyflip"
+    ],
+    [
+     3405,
+     "Oliver Koletzki",
+     "Candyflip"
+    ],
+    [
+     3445,
+     "Oliver Koletzki",
+     "Candyflip"
+    ],
+    [
+     3485,
+     "Oliver Koletzki",
+     "Candyflip"
+    ],
+    [
+     3525,
+     "Oliver Koletzki",
+     "Candyflip"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 41.0
+}

@@ -1,0 +1,472 @@
+{
+ "ep": 232,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Casnik",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    705,
+    745,
+    785,
+    1865,
+    2265,
+    2705,
+    2905,
+    3185
+   ],
+   "ok": 9,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Faithless",
+     "Insomnia"
+    ],
+    [
+     45,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     85,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     125,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     165,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     205,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     245,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     285,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     325,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     365,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     405,
+     "Dublew",
+     "Montage"
+    ],
+    [
+     445,
+     "Everything But the Girl & Todd Terry",
+     "Missing (Todd Terry Remix Radio Edit)"
+    ],
+    [
+     485,
+     "Leandro Murua",
+     "Magnifict"
+    ],
+    [
+     525,
+     "Leandro Murua",
+     "Magnifict"
+    ],
+    [
+     565,
+     "Leandro Murua",
+     "Magnifict"
+    ],
+    [
+     605,
+     "EDM METAVERSE",
+     "Gravity of meditation"
+    ],
+    [
+     645,
+     "DJ Louie G",
+     "Veneno"
+    ],
+    [
+     685,
+     "EDM METAVERSE",
+     "Gravity of meditation"
+    ],
+    [
+     725,
+     "Forty Cats",
+     "A Barrel of Tar (Rodrigo Lapena & Mayro Remix)"
+    ],
+    [
+     765,
+     "BLR & POOK",
+     "Taj (Extended Mix)"
+    ],
+    [
+     805,
+     "Joeski & Gorge",
+     "Jogo"
+    ],
+    [
+     845,
+     "Joeski & Gorge",
+     "Jogo"
+    ],
+    [
+     885,
+     "Joeski & Gorge",
+     "Jogo"
+    ],
+    [
+     925,
+     "Forty Cats",
+     "A Barrel of Tar (Rodrigo Lapena & Mayro Remix)"
+    ],
+    [
+     965,
+     "Varen",
+     "Hofmann Experience"
+    ],
+    [
+     1005,
+     "Varen",
+     "Hofmann Experience"
+    ],
+    [
+     1045,
+     "Varen",
+     "Hofmann Experience"
+    ],
+    [
+     1085,
+     "Joeski & Gorge",
+     "Jogo"
+    ],
+    [
+     1125,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1165,
+     "Fatso 98 & Salvation Pablo",
+     "Life & Music"
+    ],
+    [
+     1205,
+     "NuFects & Lio Q",
+     "Wake Up (Lio Q Remix)"
+    ],
+    [
+     1245,
+     "Full Metal Goonies",
+     "Neon City 1985"
+    ],
+    [
+     1285,
+     "2hz",
+     "Transparent"
+    ],
+    [
+     1325,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1365,
+     "Warhaus",
+     "Simple Pleasures"
+    ],
+    [
+     1405,
+     "NuFects & Lio Q",
+     "Wake Up (Lio Q Remix)"
+    ],
+    [
+     1445,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1485,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1525,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1565,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1605,
+     "Kai-Gerhard Bosch",
+     "Modular Machine Life Love"
+    ],
+    [
+     1645,
+     "Liam Parker",
+     "Shimmering Echoes of the Night"
+    ],
+    [
+     1685,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1725,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1765,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1805,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1845,
+     "DJ Ruby",
+     "Apollo (Golan Zocher Remix)"
+    ],
+    [
+     1885,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     1925,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     1965,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     2005,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     2045,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     2085,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     2125,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     2165,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     2205,
+     "Luca Abayan",
+     "Tunnel Visions"
+    ],
+    [
+     2245,
+     "DJ SADO",
+     "Seduccion (Remix)"
+    ],
+    [
+     2285,
+     "David Podhel",
+     "Communicate (Tomas Garcia Remix)"
+    ],
+    [
+     2325,
+     "Ohmme",
+     "Fashion"
+    ],
+    [
+     2365,
+     "Ohmme",
+     "Fashion"
+    ],
+    [
+     2405,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     2445,
+     "Gonza Castrillon",
+     "Moonlit Current"
+    ],
+    [
+     2485,
+     "colorsx",
+     "my love"
+    ],
+    [
+     2525,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     2565,
+     "The Jargons & ZuluMafia",
+     "Sinday"
+    ],
+    [
+     2605,
+     "oskar med k & Haley Joelle",
+     "i think i'm addicted"
+    ],
+    [
+     2645,
+     "Krankbrother",
+     "Dreamscape (Fort Romeau Remix)"
+    ],
+    [
+     2685,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     2725,
+     "Guy J",
+     "94 Blossom"
+    ],
+    [
+     2765,
+     "Krankbrother",
+     "Dreamscape (Fort Romeau Remix)"
+    ],
+    [
+     2805,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2845,
+     "So Inagawa",
+     "Logo Queen"
+    ],
+    [
+     2885,
+     "Alan Dixon, mOat & Tom Diesel",
+     "The Underground"
+    ],
+    [
+     2925,
+     "Teleport-X & Jero Nougues",
+     "Too Many Robots"
+    ],
+    [
+     2965,
+     "Nine One & Alexx Hermánn",
+     "Butterflies"
+    ],
+    [
+     3005,
+     "Teleport-X & Jero Nougues",
+     "Too Many Robots"
+    ],
+    [
+     3045,
+     "Teleport-X & Jero Nougues",
+     "Too Many Robots"
+    ],
+    [
+     3085,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     3125,
+     "Teleport-X & Jero Nougues",
+     "Too Many Robots"
+    ],
+    [
+     3165,
+     "Teleport-X & Jero Nougues",
+     "Too Many Robots"
+    ],
+    [
+     3205,
+     "Mattias Herrera",
+     "Foxes"
+    ],
+    [
+     3245,
+     "Devrient & Nicolas Soria",
+     "It Takes Time to Arrive"
+    ],
+    [
+     3285,
+     "Mattias Herrera",
+     "Foxes"
+    ],
+    [
+     3325,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3365,
+     "Mattias Herrera",
+     "Foxes"
+    ],
+    [
+     3405,
+     "Mattias Herrera",
+     "Foxes"
+    ],
+    [
+     3445,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     3485,
+     "Mattias Herrera",
+     "Foxes"
+    ],
+    [
+     3525,
+     "Davide Mazzilli",
+     "The Beat"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 42.7
+}
