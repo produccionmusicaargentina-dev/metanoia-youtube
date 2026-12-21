@@ -1,0 +1,519 @@
+{
+ "ep": 229,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Jimena Tortul",
+   "start": 0,
+   "times": [
+    0,
+    505,
+    825,
+    1105,
+    1425,
+    1705,
+    2025,
+    2425,
+    2745,
+    2945,
+    3345,
+    3585
+   ],
+   "ok": 12,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     45,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     85,
+     "Millonario & W Corona",
+     "Éxtasis (feat. Cartel de Santa)"
+    ],
+    [
+     125,
+     "Saccao",
+     "Barbeque With the Bitches ! (Aytac Kart Remix)"
+    ],
+    [
+     165,
+     "Fernando Ferreyra",
+     "Flowers"
+    ],
+    [
+     205,
+     "Fernando Ferreyra",
+     "Flowers"
+    ],
+    [
+     245,
+     "La Energía Norteña",
+     "El Ausente"
+    ],
+    [
+     285,
+     "Fernando Ferreyra",
+     "Flowers"
+    ],
+    [
+     325,
+     "Davi & Definition",
+     "Désolé"
+    ],
+    [
+     365,
+     "Pawsitive Soul",
+     "Oscar_mbo_x_jazzworx_vuka_pawsitive rare touch(bootleg)"
+    ],
+    [
+     405,
+     "Russell Zuma, Abidoza & George Lesley",
+     "THANDIWEYO (2.0) [feat. Mr Shane SA, Coco SA & Bassie]"
+    ],
+    [
+     445,
+     "Pando G",
+     "Glory To The Machine (Pando 93 Mix)"
+    ],
+    [
+     485,
+     "Piano Man Sam",
+     "A Thousand Years (Piano Instrumental)"
+    ],
+    [
+     525,
+     "Abity",
+     "Lotus (Mass Digital Remix)"
+    ],
+    [
+     565,
+     "Carlos Jean",
+     "Cheater"
+    ],
+    [
+     605,
+     "Digital Department",
+     "Disconnection (Chillout Mix)"
+    ],
+    [
+     645,
+     "George Kraniotakis",
+     "Echoes of Eternity"
+    ],
+    [
+     685,
+     "Abity",
+     "Lotus (Mass Digital Remix)"
+    ],
+    [
+     725,
+     "Kelvin Momo & Babalwa M",
+     "Mkhuzeni (feat. Da Muziqal Chef)"
+    ],
+    [
+     765,
+     "Joeski & Gorge",
+     "Jogo"
+    ],
+    [
+     805,
+     "Kelvin Momo & Babalwa M",
+     "Mkhuzeni (feat. Da Muziqal Chef)"
+    ],
+    [
+     845,
+     "Fernando Ferreyra & Bruno Andrada",
+     "The Color of Your Eyes"
+    ],
+    [
+     885,
+     "Fernando Ferreyra & Bruno Andrada",
+     "The Color of Your Eyes"
+    ],
+    [
+     925,
+     "Fernando Ferreyra & Bruno Andrada",
+     "The Color of Your Eyes"
+    ],
+    [
+     965,
+     "The Wind Chimes",
+     "Washing Machine Sound (Full Cycle)"
+    ],
+    [
+     1005,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     1045,
+     "Yxngrabi",
+     "German Trumpet (feat. Saptharr lomjitarr)"
+    ],
+    [
+     1085,
+     "Yxngrabi",
+     "German Trumpet (feat. Saptharr lomjitarr)"
+    ],
+    [
+     1125,
+     "Gianni Luciano",
+     "Values"
+    ],
+    [
+     1165,
+     "Gianni Luciano",
+     "Values"
+    ],
+    [
+     1205,
+     "Tartacuh",
+     "Honey Lips"
+    ],
+    [
+     1245,
+     "Bee-Bar & Judy Jay",
+     "Mtaka Mama"
+    ],
+    [
+     1285,
+     "Stixx & Babalwa M",
+     "Thobela"
+    ],
+    [
+     1325,
+     "Max Telaer",
+     "Blurry"
+    ],
+    [
+     1365,
+     "Varen",
+     "Hofmann Experience"
+    ],
+    [
+     1405,
+     "KQwanel604 & Daano",
+     "Jazzitude II"
+    ],
+    [
+     1445,
+     "Meervaad",
+     "Haunted"
+    ],
+    [
+     1485,
+     "butter",
+     "haunted by you"
+    ],
+    [
+     1525,
+     "Meervaad",
+     "Haunted"
+    ],
+    [
+     1565,
+     "Meervaad",
+     "Haunted"
+    ],
+    [
+     1605,
+     "Meervaad",
+     "Haunted"
+    ],
+    [
+     1645,
+     "The Jargons & ZuluMafia",
+     "Sinday"
+    ],
+    [
+     1685,
+     "Brandon Dhludhlu & Deep Essentials",
+     "I Wanna Know"
+    ],
+    [
+     1725,
+     "Facundo Blonsky",
+     "Something Between Us (Candela Mor Remix)"
+    ],
+    [
+     1765,
+     "Facundo Blonsky",
+     "Something Between Us (Candela Mor Remix)"
+    ],
+    [
+     1805,
+     "Monastetiq",
+     "Deep Inside (Betoko Remix)"
+    ],
+    [
+     1845,
+     "Sébastien Léger",
+     "Hutchula"
+    ],
+    [
+     1885,
+     "Facundo Blonsky",
+     "Something Between Us (Candela Mor Remix)"
+    ],
+    [
+     1925,
+     "Facundo Blonsky",
+     "Something Between Us (Candela Mor Remix)"
+    ],
+    [
+     1965,
+     "Facundo Blonsky",
+     "Something Between Us (Candela Mor Remix)"
+    ],
+    [
+     2005,
+     "Fabio Orru",
+     "I'm Nothing (Ivanshee Remix)"
+    ],
+    [
+     2045,
+     "Arbey Gonzalez",
+     "Cruising Altitude (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2085,
+     "Arbey Gonzalez",
+     "Cruising Altitude (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2125,
+     "Arbey Gonzalez",
+     "Cruising Altitude (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2165,
+     "Beast Viking",
+     "Ngyekeleni (feat. Rory Diamondz, Lington, Kayla Praise & Kwanda The vocalist)"
+    ],
+    [
+     2205,
+     "Arbey Gonzalez",
+     "Cruising Altitude (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2245,
+     "Arbey Gonzalez",
+     "Cruising Altitude (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2285,
+     "Arbey Gonzalez",
+     "Cruising Altitude (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2325,
+     "Arbey Gonzalez",
+     "Cruising Altitude (Kamilo Sanclemente Remix)"
+    ],
+    [
+     2365,
+     "JL SA, Noxiekay & Drizzy Sam",
+     "LOTTO (feat. Kaymor & Msongi)"
+    ],
+    [
+     2405,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     2445,
+     "Slow B",
+     "Parabola (Juan Domecq Remix)"
+    ],
+    [
+     2485,
+     "Slow B",
+     "Parabola (Juan Domecq Remix)"
+    ],
+    [
+     2525,
+     "Slow B",
+     "Parabola (Juan Domecq Remix)"
+    ],
+    [
+     2565,
+     "Kelvin Momo & Tycoon",
+     "Modimo (feat. Sir Trill & Murumba Pitch)"
+    ],
+    [
+     2605,
+     "Shosho",
+     "Fishing People"
+    ],
+    [
+     2645,
+     "Piano City, Nontokozo Mkhize & Kelvin Momo",
+     "Okubi (feat. Major League Djz, Ranger & Royce77)"
+    ],
+    [
+     2685,
+     "Leroyale, Dj Awakening & Clauds",
+     "Ri Vhana Vhau (feat. Blaq Note)"
+    ],
+    [
+     2725,
+     "2woBunnies & Nkosazana Daughter",
+     "Yini (feat. Toby Franco, Triple X Da Ghost & Effected)"
+    ],
+    [
+     2765,
+     "TOKUMORI",
+     "Etereo"
+    ],
+    [
+     2805,
+     "TOKUMORI",
+     "Etereo"
+    ],
+    [
+     2845,
+     "CocoSA & George Lesley",
+     "Dali (feat. Samantha A)"
+    ],
+    [
+     2885,
+     "TOKUMORI",
+     "Etereo"
+    ],
+    [
+     2925,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2965,
+     "K3V (SL) & Jayy Vibes",
+     "Kingdom of Dreams (Echo Daft Remix)"
+    ],
+    [
+     3005,
+     "K3V (SL) & Jayy Vibes",
+     "Kingdom of Dreams (Echo Daft Remix)"
+    ],
+    [
+     3045,
+     "D.General & Artwork Sounds",
+     "Say Yeah"
+    ],
+    [
+     3085,
+     "D.General & Artwork Sounds",
+     "Say Yeah"
+    ],
+    [
+     3125,
+     "K3V (SL) & Jayy Vibes",
+     "Kingdom of Dreams (Echo Daft Remix)"
+    ],
+    [
+     3165,
+     "K3V (SL) & Jayy Vibes",
+     "Kingdom of Dreams (Echo Daft Remix)"
+    ],
+    [
+     3205,
+     "K3V (SL) & Jayy Vibes",
+     "Kingdom of Dreams (Echo Daft Remix)"
+    ],
+    [
+     3245,
+     "KorgStyle Life",
+     "Pretty Young Girl"
+    ],
+    [
+     3285,
+     "D.General & Artwork Sounds",
+     "Say Yeah"
+    ],
+    [
+     3325,
+     "D.General & Artwork Sounds",
+     "Say Yeah"
+    ],
+    [
+     3365,
+     "Bjorn Fogelberg & John Keding",
+     "Evolution Revolution (Monuloku Remix)"
+    ],
+    [
+     3405,
+     "Bjorn Fogelberg & John Keding",
+     "Evolution Revolution (Monuloku Remix)"
+    ],
+    [
+     3445,
+     "Bjorn Fogelberg & John Keding",
+     "Evolution Revolution (Monuloku Remix)"
+    ],
+    [
+     3485,
+     "Bjorn Fogelberg & John Keding",
+     "Evolution Revolution (Monuloku Remix)"
+    ],
+    [
+     3525,
+     "Bjorn Fogelberg & John Keding",
+     "Evolution Revolution (Monuloku Remix)"
+    ],
+    [
+     3565,
+     "Gorge",
+     "Higher"
+    ],
+    [
+     3605,
+     "Nicolas Soria",
+     "Ouchá"
+    ],
+    [
+     3645,
+     "Nicolas Soria",
+     "Ouchá"
+    ],
+    [
+     3685,
+     "Nicolas Soria",
+     "Ouchá"
+    ],
+    [
+     3725,
+     "Nicolas Soria",
+     "Ouchá"
+    ],
+    [
+     3765,
+     "Nicolas Soria",
+     "Ouchá"
+    ],
+    [
+     3805,
+     "Nicolas Soria",
+     "Ouchá"
+    ],
+    [
+     3845,
+     "Nicolas Soria",
+     "Ouchá"
+    ],
+    [
+     3885,
+     "Nicolas Soria",
+     "Ouchá"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.8
+}

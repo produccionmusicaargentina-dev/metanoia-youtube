@@ -1,0 +1,644 @@
+{
+ "ep": 228,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Vicco Mol",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    585,
+    785,
+    1185,
+    1465,
+    1745,
+    1945,
+    2345,
+    2665,
+    3025,
+    3105,
+    3385,
+    3785,
+    4065,
+    4265,
+    4545
+   ],
+   "ok": 17,
+   "n": 17,
+   "escuchado": [
+    [
+     5,
+     "Forty Cats",
+     "A Barrel of Tar (Rodrigo Lapena & Mayro Remix)"
+    ],
+    [
+     45,
+     "Red Eyes",
+     "Long Ago"
+    ],
+    [
+     85,
+     "Luca Secco & Craftkind",
+     "My Church"
+    ],
+    [
+     125,
+     "Joeski & Gorge",
+     "Jogo"
+    ],
+    [
+     165,
+     "Joeski & Gorge",
+     "Jogo"
+    ],
+    [
+     205,
+     "Nina Simone & HAAi",
+     "That's All I Ask (HAAi Remix / Extended Edit)"
+    ],
+    [
+     245,
+     "Forty Cats",
+     "A Barrel of Tar (Rodrigo Lapena & Mayro Remix)"
+    ],
+    [
+     285,
+     "Forty Cats",
+     "A Barrel of Tar (Rodrigo Lapena & Mayro Remix)"
+    ],
+    [
+     325,
+     "Seleck",
+     "Take Me Down (Dowden Remix)"
+    ],
+    [
+     365,
+     "Seleck",
+     "Take Me Down (Dowden Remix)"
+    ],
+    [
+     405,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     445,
+     "Jam & Spoon",
+     "Right in the Night (The Pure Mix 01) [feat. Plavka] [Morttagua Remix]"
+    ],
+    [
+     485,
+     "Dole & Kom",
+     "Phara Oh"
+    ],
+    [
+     525,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     565,
+     "Seleck",
+     "Take Me Down (Dowden Remix)"
+    ],
+    [
+     605,
+     "Anton Make",
+     "Sever"
+    ],
+    [
+     645,
+     "Anton Make",
+     "Sever"
+    ],
+    [
+     685,
+     "Anton Make",
+     "Sever"
+    ],
+    [
+     725,
+     "Anton Make",
+     "Sever"
+    ],
+    [
+     765,
+     "Courtney Storm & Finley Brückner",
+     "What a Feeling"
+    ],
+    [
+     805,
+     "Paul Deep (AR)",
+     "Indigo"
+    ],
+    [
+     845,
+     "Kudbeu",
+     "Give Me Love"
+    ],
+    [
+     885,
+     "Kudbeu",
+     "Give Me Love"
+    ],
+    [
+     925,
+     "Paul Deep (AR)",
+     "Indigo"
+    ],
+    [
+     965,
+     "Paul Deep (AR)",
+     "Indigo"
+    ],
+    [
+     1005,
+     "Sidekick",
+     "Deep Fear (Phobia Radio Edit)"
+    ],
+    [
+     1045,
+     "Sidekick",
+     "Deep Fear (Phobia Radio Edit)"
+    ],
+    [
+     1085,
+     "Sidekick",
+     "Deep Fear (Phobia Radio Edit)"
+    ],
+    [
+     1125,
+     "Brian Harden",
+     "Tour De Chi"
+    ],
+    [
+     1165,
+     "Paul Deep (AR)",
+     "Indigo"
+    ],
+    [
+     1205,
+     "Forty Cats",
+     "Moscow Time (Greg Tomaz Remix)"
+    ],
+    [
+     1245,
+     "Dosem",
+     "All Locations (Edit)"
+    ],
+    [
+     1285,
+     "Forty Cats",
+     "Moscow Time (Greg Tomaz Remix)"
+    ],
+    [
+     1325,
+     "Forty Cats",
+     "Moscow Time (Greg Tomaz Remix)"
+    ],
+    [
+     1365,
+     "D-Nox & Beckers",
+     "Secret Games"
+    ],
+    [
+     1405,
+     "Forty Cats",
+     "Moscow Time (Greg Tomaz Remix)"
+    ],
+    [
+     1445,
+     "Matt Sassari",
+     "Give It to Me"
+    ],
+    [
+     1485,
+     "Analog Jungs",
+     "Connection"
+    ],
+    [
+     1525,
+     "Analog Jungs",
+     "Connection"
+    ],
+    [
+     1565,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1605,
+     "Analog Jungs",
+     "Connection"
+    ],
+    [
+     1645,
+     "Analog Jungs",
+     "Connection"
+    ],
+    [
+     1685,
+     "Analog Jungs",
+     "Connection"
+    ],
+    [
+     1725,
+     "Nora En Pure",
+     "Spring Embers"
+    ],
+    [
+     1765,
+     "Matt Fax & Hugo Cantarra",
+     "Vibration"
+    ],
+    [
+     1805,
+     "Black Box",
+     "Ride on Time (feat. Loleatta Holloway) [Zeronine Remix]"
+    ],
+    [
+     1845,
+     "Matt Fax & Hugo Cantarra",
+     "Vibration"
+    ],
+    [
+     1885,
+     "Matt Fax & Hugo Cantarra",
+     "Vibration"
+    ],
+    [
+     1925,
+     "Original Orn",
+     "Somebody That I Used To Know"
+    ],
+    [
+     1965,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2005,
+     "HOSH & 1979",
+     "Midnight (The Hanging Tree) [feat. Jalja] [Extended]"
+    ],
+    [
+     2045,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2085,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2125,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2165,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2205,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2245,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2285,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2325,
+     "Carlos Fox",
+     "Magic Tears (Silinder Remix)"
+    ],
+    [
+     2365,
+     "Matan Caspi",
+     "Darkness"
+    ],
+    [
+     2405,
+     "Matan Caspi",
+     "Darkness"
+    ],
+    [
+     2445,
+     "Matan Caspi",
+     "Darkness"
+    ],
+    [
+     2485,
+     "Matan Caspi",
+     "Darkness"
+    ],
+    [
+     2525,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     2565,
+     "Matan Caspi",
+     "Darkness"
+    ],
+    [
+     2605,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     2645,
+     "Airsand, TuraniQa & Air & Tur",
+     "7 Days (Dub Mix)"
+    ],
+    [
+     2685,
+     "Tonaco & Noronha",
+     "Konvergence"
+    ],
+    [
+     2725,
+     "Tonaco & Noronha",
+     "Konvergence"
+    ],
+    [
+     2765,
+     "Tonaco & Noronha",
+     "Konvergence"
+    ],
+    [
+     2805,
+     "Tonaco & Noronha",
+     "Konvergence"
+    ],
+    [
+     2845,
+     "Tonaco & Noronha",
+     "Konvergence"
+    ],
+    [
+     2885,
+     "Tonaco & Noronha",
+     "Konvergence"
+    ],
+    [
+     2925,
+     "Tonaco & Noronha",
+     "Konvergence"
+    ],
+    [
+     2965,
+     "Maddude & Kuff",
+     "Nuevayol"
+    ],
+    [
+     3005,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3045,
+     "Mystic Mind",
+     "Siempre (Hobin Rude Remix)"
+    ],
+    [
+     3085,
+     "Mystic Mind",
+     "Siempre (Hobin Rude Remix)"
+    ],
+    [
+     3125,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     3165,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     3205,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     3245,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     3285,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     3325,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     3365,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     3405,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3445,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3485,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3525,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3565,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3605,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3645,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3685,
+     "Adrenaline Flow",
+     "I Believe"
+    ],
+    [
+     3725,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3765,
+     "Will DeKeizer",
+     "Emerald"
+    ],
+    [
+     3805,
+     "Rafael Cerato",
+     "Overdrive (Rebrn Remix) [feat. Sealine]"
+    ],
+    [
+     3845,
+     "Rafael Cerato",
+     "Overdrive (Rebrn Remix) [feat. Sealine]"
+    ],
+    [
+     3885,
+     "Rafael Cerato",
+     "Overdrive (Rebrn Remix) [feat. Sealine]"
+    ],
+    [
+     3925,
+     "Rafael Cerato",
+     "Overdrive (Rebrn Remix) [feat. Sealine]"
+    ],
+    [
+     3965,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     4005,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     4045,
+     "Kerri Chandler",
+     "Atmosphere (The Lost Dubs)"
+    ],
+    [
+     4085,
+     "Cid Inc.",
+     "Rediscovered"
+    ],
+    [
+     4125,
+     "Marc Ustari",
+     "Marc Ustari - Alone Together"
+    ],
+    [
+     4165,
+     "Cid Inc.",
+     "Rediscovered"
+    ],
+    [
+     4205,
+     "Cid Inc.",
+     "Rediscovered"
+    ],
+    [
+     4245,
+     "Cid Inc.",
+     "Rediscovered"
+    ],
+    [
+     4285,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     4325,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     4365,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     4405,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     4445,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     4485,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     4525,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     4565,
+     "Jono Stephenson",
+     "Distorted Vision (Oliver Winters Remix)"
+    ],
+    [
+     4605,
+     "Jono Stephenson",
+     "Distorted Vision (Oliver Winters Remix)"
+    ],
+    [
+     4645,
+     "Jono Stephenson",
+     "Distorted Vision (Oliver Winters Remix)"
+    ],
+    [
+     4685,
+     "Jono Stephenson",
+     "Distorted Vision (Oliver Winters Remix)"
+    ],
+    [
+     4725,
+     "Jono Stephenson",
+     "Distorted Vision (Oliver Winters Remix)"
+    ],
+    [
+     4765,
+     "Jono Stephenson",
+     "Distorted Vision (Oliver Winters Remix)"
+    ],
+    [
+     4805,
+     "Jono Stephenson",
+     "Distorted Vision (Oliver Winters Remix)"
+    ],
+    [
+     4845,
+     "Oxia",
+     "Domino"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 53.7
+}
