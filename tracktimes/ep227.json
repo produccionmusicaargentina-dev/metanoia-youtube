@@ -1,0 +1,955 @@
+{
+ "ep": 227,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Ajaw",
+   "start": 0,
+   "times": [
+    0,
+    625,
+    785,
+    1145,
+    1465,
+    1865,
+    2145,
+    2545,
+    2865,
+    3305
+   ],
+   "ok": 9,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "SGVO & Aquatone",
+     "Do It For Me (SGVO Re-dub) [feat. GoodLuck]"
+    ],
+    [
+     45,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     85,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     125,
+     "Satoshi Tomiie",
+     "Resonant"
+    ],
+    [
+     165,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     205,
+     "UNKLE & Keinemusik",
+     "Only You (feat. Miink & Wil Malone) [&ME Remix]"
+    ],
+    [
+     285,
+     "Nederica Stepan",
+     "Sounds of Dolphins"
+    ],
+    [
+     325,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     405,
+     "THKGI",
+     "The Momo Way"
+    ],
+    [
+     445,
+     "Rick Marshall",
+     "Don't Stop"
+    ],
+    [
+     485,
+     "Eddie Amador",
+     "House Music (Message Mix)"
+    ],
+    [
+     525,
+     "Tiga & Boys Noize",
+     "100 (Johnny Aux Remix)"
+    ],
+    [
+     565,
+     "DJ Lopetoms",
+     "Aereo Mix Vol #2"
+    ],
+    [
+     605,
+     "Altraajamz & Black Desciple",
+     "Inside Job"
+    ],
+    [
+     645,
+     "Easby",
+     "Transcend (Ric Niels Remix)"
+    ],
+    [
+     685,
+     "Blvck",
+     "Deeper Feel"
+    ],
+    [
+     725,
+     "Route 8",
+     "Relaxed"
+    ],
+    [
+     765,
+     "D.General & Artwork Sounds",
+     "Say Yeah"
+    ],
+    [
+     805,
+     "Gadi Mitrani",
+     "Sonshine Love"
+    ],
+    [
+     845,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     885,
+     "Chemical Disco, Dan Lypher & Hadart",
+     "Beggin (Chemical Disco, Dan Lypher, Hadart Remix)"
+    ],
+    [
+     925,
+     "Biscits",
+     "Wait A Minute"
+    ],
+    [
+     965,
+     "Gadi Mitrani",
+     "Sonshine Love"
+    ],
+    [
+     1005,
+     "Gadi Mitrani",
+     "Sonshine Love"
+    ],
+    [
+     1045,
+     "Gadi Mitrani",
+     "Sonshine Love"
+    ],
+    [
+     1085,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     1165,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1205,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1245,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1285,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1325,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1365,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1405,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1445,
+     "VONDA7 & Roza Felix",
+     "Alive"
+    ],
+    [
+     1485,
+     "Fjl",
+     "Nebula"
+    ],
+    [
+     1525,
+     "Chronical Deep",
+     "God's Play Piano"
+    ],
+    [
+     1565,
+     "Fjl",
+     "Nebula"
+    ],
+    [
+     1605,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     1645,
+     "Fjl",
+     "Nebula"
+    ],
+    [
+     1685,
+     "Fjl",
+     "Nebula"
+    ],
+    [
+     1725,
+     "Fjl",
+     "Nebula"
+    ],
+    [
+     1765,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     1805,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     1845,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     1885,
+     "Luciano Elvira",
+     "Lahore"
+    ],
+    [
+     1925,
+     "Luciano Elvira",
+     "Lahore"
+    ],
+    [
+     1965,
+     "Maze 28",
+     "Raindance"
+    ],
+    [
+     2005,
+     "Davide Mazzilli",
+     "The Beat"
+    ],
+    [
+     2045,
+     "Mondragon",
+     "Doh"
+    ],
+    [
+     2085,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     2125,
+     "Davide Mazzilli",
+     "The Beat"
+    ],
+    [
+     2165,
+     "Paul Deep AR",
+     "Ashura Path"
+    ],
+    [
+     2205,
+     "Paul Deep AR",
+     "Ashura Path"
+    ],
+    [
+     2245,
+     "Moby",
+     "Natural Blues (Reinier Zonneveld Homage Remix)"
+    ],
+    [
+     2285,
+     "Paul Deep AR",
+     "Ashura Path"
+    ],
+    [
+     2325,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     2365,
+     "Paul Deep AR",
+     "Ashura Path"
+    ],
+    [
+     2405,
+     "Paul Deep AR",
+     "Ashura Path"
+    ],
+    [
+     2445,
+     "Paul Deep AR",
+     "Ashura Path"
+    ],
+    [
+     2485,
+     "Moby",
+     "Natural Blues (Reinier Zonneveld Homage Remix)"
+    ],
+    [
+     2525,
+     "Altraajamz & Black Desciple",
+     "Inside Job"
+    ],
+    [
+     2565,
+     "Avant",
+     "Dimension"
+    ],
+    [
+     2605,
+     "Avant",
+     "Dimension"
+    ],
+    [
+     2645,
+     "Avant",
+     "Dimension"
+    ],
+    [
+     2685,
+     "Avant",
+     "Dimension"
+    ],
+    [
+     2725,
+     "Avant",
+     "Dimension"
+    ],
+    [
+     2765,
+     "MANNA",
+     "Ares"
+    ],
+    [
+     2805,
+     "Avant",
+     "Dimension"
+    ],
+    [
+     2845,
+     "Avant",
+     "Dimension"
+    ],
+    [
+     2885,
+     "Stuart McKeown & Diego Moreira",
+     "Knipfer"
+    ],
+    [
+     2925,
+     "Stuart McKeown & Diego Moreira",
+     "Knipfer"
+    ],
+    [
+     2965,
+     "Stuart McKeown & Diego Moreira",
+     "Knipfer"
+    ],
+    [
+     3005,
+     "Stuart McKeown & Diego Moreira",
+     "Knipfer"
+    ],
+    [
+     3045,
+     "Dj mbuso",
+     "Mamorena"
+    ],
+    [
+     3085,
+     "Stuart McKeown & Diego Moreira",
+     "Knipfer"
+    ],
+    [
+     3125,
+     "Stuart McKeown & Diego Moreira",
+     "Knipfer"
+    ],
+    [
+     3165,
+     "Stuart McKeown & Diego Moreira",
+     "Knipfer"
+    ],
+    [
+     3205,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     3245,
+     "Dj mbuso",
+     "Mamorena"
+    ],
+    [
+     3285,
+     "Ralph Noah & U-Gin",
+     "L'appuntamento"
+    ],
+    [
+     3325,
+     "Moonclipse",
+     "Endless"
+    ],
+    [
+     3365,
+     "FRANCIS JAMES",
+     "Red Moon"
+    ],
+    [
+     3405,
+     "Henri PFR",
+     "Last Night (feat. Sadie Rose Van) [VIP Mix]"
+    ],
+    [
+     3445,
+     "Henri PFR",
+     "Last Night (feat. Sadie Rose Van) [VIP Mix]"
+    ],
+    [
+     3485,
+     "Moonclipse",
+     "Endless"
+    ],
+    [
+     3525,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     3565,
+     "Moonclipse",
+     "Endless"
+    ],
+    [
+     3605,
+     "Moonclipse",
+     "Endless"
+    ],
+    [
+     3645,
+     "Moonclipse",
+     "Endless"
+    ],
+    [
+     3685,
+     "Moonclipse",
+     "Endless"
+    ],
+    [
+     3725,
+     "Moonclipse",
+     "Endless"
+    ]
+   ]
+  },
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    625,
+    865,
+    1145,
+    1465,
+    1665,
+    1985,
+    2345,
+    2665,
+    2885,
+    3105,
+    3425
+   ],
+   "ok": 12,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Tinlicker",
+     "Starchaser"
+    ],
+    [
+     45,
+     "Tinlicker",
+     "Starchaser"
+    ],
+    [
+     85,
+     "Rene De Bko",
+     "Dibila yelen"
+    ],
+    [
+     125,
+     "Sound Remedy",
+     "Paradise"
+    ],
+    [
+     165,
+     "Hakan KETEN",
+     "Space EX (HK)"
+    ],
+    [
+     205,
+     "Hakan KETEN",
+     "Space EX (HK)"
+    ],
+    [
+     245,
+     "Hakan KETEN",
+     "Space EX (HK)"
+    ],
+    [
+     285,
+     "Party Dancers",
+     "Rhythm is a Dancer"
+    ],
+    [
+     325,
+     "Zyce & Fox",
+     "P Object 08"
+    ],
+    [
+     365,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "Kerberos"
+    ],
+    [
+     405,
+     "Rezident",
+     "Hunter (Enamour Remix)"
+    ],
+    [
+     445,
+     "Rezident",
+     "Hunter (Enamour Remix)"
+    ],
+    [
+     485,
+     "Rezident",
+     "Hunter (Enamour Remix)"
+    ],
+    [
+     525,
+     "Rezident",
+     "Hunter"
+    ],
+    [
+     565,
+     "Rezident",
+     "Hunter (Enamour Remix)"
+    ],
+    [
+     605,
+     "Louina9",
+     "Stay Remix (Version afrohouse)"
+    ],
+    [
+     645,
+     "Volaris",
+     "Aqua (Adam Sellouk Remix)"
+    ],
+    [
+     685,
+     "Volaris",
+     "Aqua (Adam Sellouk Remix)"
+    ],
+    [
+     725,
+     "Volaris",
+     "Aqua (Adam Sellouk Remix)"
+    ],
+    [
+     765,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     805,
+     "Bedtime Baby Lullabies",
+     "Ts Pmo"
+    ],
+    [
+     845,
+     "Max Oazo & Camishe",
+     "It Must Have Been Love"
+    ],
+    [
+     885,
+     "Andrewboy",
+     "Earth"
+    ],
+    [
+     925,
+     "Carlita",
+     "Manhattan (feat. SOFI TUKKER)"
+    ],
+    [
+     965,
+     "Andrewboy",
+     "Earth"
+    ],
+    [
+     1005,
+     "Outrun Vital & Universatility Group",
+     "synthstar"
+    ],
+    [
+     1045,
+     "Andrewboy",
+     "Earth"
+    ],
+    [
+     1085,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     1125,
+     "Rnbstylerz",
+     "Like Wooh Wooh (Radio Edit)"
+    ],
+    [
+     1165,
+     "Rafael Cerato",
+     "Glory (feat. Far&High)"
+    ],
+    [
+     1205,
+     "Purple Disco Machine & Kungs",
+     "Substitution (feat. Julian Perretta)"
+    ],
+    [
+     1245,
+     "Purple Disco Machine & Kungs",
+     "Substitution (feat. Julian Perretta)"
+    ],
+    [
+     1285,
+     "Rafael Cerato",
+     "Glory (feat. Far&High)"
+    ],
+    [
+     1325,
+     "Rafael Cerato",
+     "Glory (feat. Far&High)"
+    ],
+    [
+     1365,
+     "Purple Disco Machine & Kungs",
+     "Substitution (feat. Julian Perretta)"
+    ],
+    [
+     1405,
+     "Rafael Cerato",
+     "Glory (feat. Far&High)"
+    ],
+    [
+     1445,
+     "Interplanetary Criminal",
+     "Sideman"
+    ],
+    [
+     1485,
+     "Tomy Wahl & Markus Klee",
+     "I Remember (Moritz Hofbauer Remix)"
+    ],
+    [
+     1525,
+     "Tomy Wahl & Markus Klee",
+     "I Remember (Moritz Hofbauer Remix)"
+    ],
+    [
+     1565,
+     "Tomy Wahl & Markus Klee",
+     "I Remember (Moritz Hofbauer Remix)"
+    ],
+    [
+     1605,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     1645,
+     "DJ BigIce",
+     "Retumbo Retumbando (Melodic New Age Mix)"
+    ],
+    [
+     1685,
+     "Ross Quinn & Punctual",
+     "Omen (Romain Garcia Remix)"
+    ],
+    [
+     1725,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     1765,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     1805,
+     "Ross Quinn & Punctual",
+     "Omen (Romain Garcia Remix)"
+    ],
+    [
+     1845,
+     "Ross Quinn & Punctual",
+     "Omen (Romain Garcia Remix)"
+    ],
+    [
+     1885,
+     "Ross Quinn & Punctual",
+     "Omen (Romain Garcia Remix)"
+    ],
+    [
+     1925,
+     "Ross Quinn & Punctual",
+     "Omen (Romain Garcia Remix)"
+    ],
+    [
+     1965,
+     "Jam & Spoon",
+     "Right in the Night (The Pure Mix 01) [feat. Plavka] [Morttagua Remix]"
+    ],
+    [
+     2005,
+     "Product of us",
+     "Hey Now (feat. Rory Hope) [Instrumental Mix]"
+    ],
+    [
+     2045,
+     "Alain Grasselli",
+     "Sonnenschiff"
+    ],
+    [
+     2085,
+     "Mr ERDURAN",
+     "Analog Rain"
+    ],
+    [
+     2125,
+     "Product of us",
+     "Hey Now (feat. Rory Hope) [Radio Edit]"
+    ],
+    [
+     2165,
+     "Product of us",
+     "Hey Now (feat. Rory Hope) [Radio Edit]"
+    ],
+    [
+     2205,
+     "Product of us",
+     "Hey Now (feat. Rory Hope) [Instrumental Mix]"
+    ],
+    [
+     2245,
+     "Mr ERDURAN",
+     "Analog Rain"
+    ],
+    [
+     2285,
+     "Madcon",
+     "Beggin'"
+    ],
+    [
+     2325,
+     "Gregory Porter",
+     "Liquid Spirit (Claptone Remix)"
+    ],
+    [
+     2365,
+     "Sian & Sasha Carassi",
+     "Flawless"
+    ],
+    [
+     2405,
+     "Sian & Sasha Carassi",
+     "Flawless"
+    ],
+    [
+     2445,
+     "Sian & Sasha Carassi",
+     "Flawless"
+    ],
+    [
+     2485,
+     "Sian & Sasha Carassi",
+     "Flawless"
+    ],
+    [
+     2525,
+     "Sian & Sasha Carassi",
+     "Flawless"
+    ],
+    [
+     2565,
+     "WhoMadeWho, UVITA & LAMPETEE",
+     "Lovers"
+    ],
+    [
+     2605,
+     "Fragma",
+     "Toca's Miracle (2008 Inpetto Radio Edit)"
+    ],
+    [
+     2645,
+     "Anthony e Mario Productions",
+     "A' campagnola a modo mio (Base in SOL)"
+    ],
+    [
+     2685,
+     "Modul Kollektiv",
+     "Awake (Modul Kollektiv Extended Re-Edit)"
+    ],
+    [
+     2725,
+     "Big Avenue",
+     "So Many Days (The Nycer Remix)"
+    ],
+    [
+     2765,
+     "Anthony e Mario Productions",
+     "A' campagnola a modo mio (Base in SOL)"
+    ],
+    [
+     2805,
+     "Eduardo Alvarado",
+     "Cerveza Especial"
+    ],
+    [
+     2845,
+     "Maae",
+     "The Man"
+    ],
+    [
+     2885,
+     "Tjk or Tak",
+     "Ocean Echo"
+    ],
+    [
+     2925,
+     "Ben Samuel",
+     "Toscana"
+    ],
+    [
+     2965,
+     "Jam & Spoon",
+     "Right in the Night (feat. Plavka) [Morttagua Remix]"
+    ],
+    [
+     3005,
+     "Trancecatcher",
+     "Nord Pole"
+    ],
+    [
+     3045,
+     "Mix Mind",
+     "Love Parade (Melodic Techno Mix)"
+    ],
+    [
+     3125,
+     "Zac",
+     "Believe"
+    ],
+    [
+     3165,
+     "Zac",
+     "Believe"
+    ],
+    [
+     3205,
+     "Zac",
+     "Believe"
+    ],
+    [
+     3245,
+     "Zac",
+     "Believe"
+    ],
+    [
+     3285,
+     "Zac",
+     "Believe"
+    ],
+    [
+     3325,
+     "Zimmz",
+     "Pragmatic"
+    ],
+    [
+     3365,
+     "Bafentino",
+     "Beyond the Atmosphere"
+    ],
+    [
+     3405,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     3445,
+     "Vantiz & Nobody Else",
+     "Feedback"
+    ],
+    [
+     3485,
+     "Argy & Omiki",
+     "WIND"
+    ],
+    [
+     3525,
+     "Vantiz & Nobody Else",
+     "Feedback"
+    ],
+    [
+     3565,
+     "Vantiz & Nobody Else",
+     "Feedback"
+    ],
+    [
+     3605,
+     "Vantiz & Nobody Else",
+     "Feedback"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 85.4
+}

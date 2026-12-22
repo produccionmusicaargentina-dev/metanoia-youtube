@@ -1,0 +1,465 @@
+{
+ "ep": 226,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "NATX",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    625,
+    945,
+    1105,
+    1345,
+    1705,
+    1945,
+    2305,
+    2625,
+    2745,
+    3105,
+    3225
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Code & Pulse",
+     "Angular Hood Vents"
+    ],
+    [
+     45,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     85,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     125,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     165,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     205,
+     "Kamasutra",
+     "Kamasutra Express (Train Version)"
+    ],
+    [
+     245,
+     "Chris Fortier & Neil Kolo",
+     "All I Got (Chris Fortier 20yr Remix)"
+    ],
+    [
+     285,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     325,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     365,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     405,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     445,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     485,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     525,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     565,
+     "Franky Rizardo",
+     "Shinjuku"
+    ],
+    [
+     605,
+     "MansonQ, DRJOTA ON THE BEATS & DreamBig Records",
+     "AYO CLOUD"
+    ],
+    [
+     645,
+     "Bedouin",
+     "Tijuana (Vintage Culture Remix)"
+    ],
+    [
+     685,
+     "FRANCIS JAMES",
+     "Red Moon"
+    ],
+    [
+     725,
+     "MansonQ, DRJOTA ON THE BEATS & DreamBig Records",
+     "AYO CLOUD"
+    ],
+    [
+     765,
+     "MansonQ, DRJOTA ON THE BEATS & DreamBig Records",
+     "AYO CLOUD"
+    ],
+    [
+     805,
+     "Marcos Salas",
+     "Obreros"
+    ],
+    [
+     845,
+     "James Hype & Martin Ikin",
+     "Don't Wake Me Up (Martin Ikin Remix)"
+    ],
+    [
+     885,
+     "James Hype & Martin Ikin",
+     "Don't Wake Me Up (Martin Ikin Remix)"
+    ],
+    [
+     925,
+     "AVAION, PaulWetz & Nu Aspect",
+     "Sleepless (feat. Yuma.)"
+    ],
+    [
+     965,
+     "Rafael Cerato",
+     "Bliss"
+    ],
+    [
+     1005,
+     "Rafael Cerato",
+     "Bliss"
+    ],
+    [
+     1045,
+     "Marcos Salas",
+     "Obreros"
+    ],
+    [
+     1085,
+     "Rafael Cerato",
+     "Bliss"
+    ],
+    [
+     1125,
+     "Matara",
+     "Star Wars"
+    ],
+    [
+     1165,
+     "Matara",
+     "Star Wars"
+    ],
+    [
+     1205,
+     "Matara",
+     "Star Wars"
+    ],
+    [
+     1245,
+     "Matara",
+     "Star Wars"
+    ],
+    [
+     1285,
+     "Kymm",
+     "Kk"
+    ],
+    [
+     1325,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     1365,
+     "Malandra Jr.",
+     "Texas Lady (feat. Jenna)"
+    ],
+    [
+     1405,
+     "Malandra Jr.",
+     "Ghostbusters"
+    ],
+    [
+     1445,
+     "Malandra Jr.",
+     "Texas Lady (feat. Jenna)"
+    ],
+    [
+     1485,
+     "Malandra Jr.",
+     "Texas Lady (feat. Jenna)"
+    ],
+    [
+     1525,
+     "Ajda Pekkan",
+     "Cool Kadın (Mahmut Orhan Remix)"
+    ],
+    [
+     1565,
+     "Calvin Harris & Sam Smith",
+     "Promises (Sonny Fodera Disco Mix)"
+    ],
+    [
+     1605,
+     "Malandra Jr.",
+     "Texas Lady (feat. Jenna)"
+    ],
+    [
+     1645,
+     "Weekend World",
+     "Trigger Finger, Pt. 1"
+    ],
+    [
+     1685,
+     "Ajda Pekkan",
+     "Cool Kadın (Mahmut Orhan Remix)"
+    ],
+    [
+     1725,
+     "Danny Tenaglia & Sasha Carassi",
+     "Automatik (Magdalena Remix)"
+    ],
+    [
+     1765,
+     "Danny Tenaglia & Sasha Carassi",
+     "Automatik (Magdalena Remix)"
+    ],
+    [
+     1805,
+     "Danny Tenaglia & Sasha Carassi",
+     "Automatik (Magdalena Remix)"
+    ],
+    [
+     1845,
+     "Danny Tenaglia & Sasha Carassi",
+     "Automatik (Magdalena Remix)"
+    ],
+    [
+     1885,
+     "Danny Tenaglia & Sasha Carassi",
+     "Automatik (Magdalena Remix)"
+    ],
+    [
+     1925,
+     "Danny Tenaglia & Sasha Carassi",
+     "Automatik (Magdalena Remix)"
+    ],
+    [
+     1965,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2005,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2045,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2085,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2125,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2165,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2205,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2245,
+     "Tokyo Fan Club",
+     "Seasons (Animal Print Remix)"
+    ],
+    [
+     2285,
+     "Paul Kalkbrenner",
+     "No Goodbye"
+    ],
+    [
+     2325,
+     "Tim Engelhardt",
+     "High Places"
+    ],
+    [
+     2365,
+     "Tim Engelhardt",
+     "High Places"
+    ],
+    [
+     2405,
+     "Tim Engelhardt",
+     "High Places"
+    ],
+    [
+     2445,
+     "Adam Ten & Rafael",
+     "Beat Goes On"
+    ],
+    [
+     2485,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     2525,
+     "Sean & Dee",
+     "Game Of Thrones Theme (Reinterpretation Mix)"
+    ],
+    [
+     2565,
+     "Nils Hoffmann",
+     "Far Behind (feat. Panama)"
+    ],
+    [
+     2605,
+     "Becky Hill & David Guetta",
+     "Remember (Benny Benassi Remix)"
+    ],
+    [
+     2645,
+     "Gio Correia",
+     "Rarash"
+    ],
+    [
+     2685,
+     "Sean & Dee",
+     "Game Of Thrones Theme (Reinterpretation Mix)"
+    ],
+    [
+     2725,
+     "Meduza",
+     "Lose Controlt (Amice Remix) (feat. Becky Hill & Goodboys)"
+    ],
+    [
+     2765,
+     "Nandu",
+     "Wasted"
+    ],
+    [
+     2805,
+     "Nandu",
+     "Wasted"
+    ],
+    [
+     2845,
+     "Nandu",
+     "Wasted"
+    ],
+    [
+     2925,
+     "H&R Project",
+     "House Riddm"
+    ],
+    [
+     2965,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     3005,
+     "Joezi & Lizwi",
+     "Amathole"
+    ],
+    [
+     3045,
+     "Myway (US)",
+     "NRG"
+    ],
+    [
+     3085,
+     "Fresco Dance",
+     "RIBEIRO"
+    ],
+    [
+     3125,
+     "Hopper & Carlos Pires",
+     "Thundrillium (Melosopher Remix)"
+    ],
+    [
+     3165,
+     "Emi Galvan",
+     "Distorsion"
+    ],
+    [
+     3205,
+     "Joezi & Lizwi",
+     "Amathole"
+    ],
+    [
+     3245,
+     "Magit Cacoon",
+     "Send Return"
+    ],
+    [
+     3285,
+     "Magit Cacoon",
+     "Send Return"
+    ],
+    [
+     3325,
+     "Magit Cacoon",
+     "Send Return"
+    ],
+    [
+     3365,
+     "Magit Cacoon",
+     "Send Return"
+    ],
+    [
+     3405,
+     "Magit Cacoon",
+     "Send Return"
+    ],
+    [
+     3445,
+     "Magit Cacoon",
+     "Send Return"
+    ],
+    [
+     3485,
+     "David Amo, Julio Navas & Mar-T",
+     "People from Ibiza (Main Floor Mix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 41.6
+}
