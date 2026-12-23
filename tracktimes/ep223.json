@@ -1,0 +1,1082 @@
+{
+ "ep": 223,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Desiree Nemcik",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    585,
+    785,
+    1185,
+    1465,
+    1745,
+    2065,
+    2265,
+    2585,
+    2865,
+    3305
+   ],
+   "ok": 12,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Rogelio González",
+     "Impetus"
+    ],
+    [
+     45,
+     "Rogelio González",
+     "Impetus"
+    ],
+    [
+     85,
+     "Rogelio González",
+     "Impetus"
+    ],
+    [
+     125,
+     "Rogelio González",
+     "Impetus"
+    ],
+    [
+     165,
+     "Rogelio González",
+     "Impetus"
+    ],
+    [
+     205,
+     "Jimi Jules",
+     "Touched By Silence"
+    ],
+    [
+     245,
+     "Jimi Jules",
+     "Touched By Silence"
+    ],
+    [
+     285,
+     "House of Gypsies",
+     "Samba"
+    ],
+    [
+     325,
+     "Rogelio González",
+     "Impetus"
+    ],
+    [
+     365,
+     "Rogelio González",
+     "Impetus"
+    ],
+    [
+     405,
+     "SKALA",
+     "Maze of Thoughts"
+    ],
+    [
+     445,
+     "SKALA",
+     "Maze of Thoughts"
+    ],
+    [
+     485,
+     "SKALA",
+     "Maze of Thoughts"
+    ],
+    [
+     525,
+     "SKALA",
+     "Maze of Thoughts"
+    ],
+    [
+     565,
+     "SKALA",
+     "Maze of Thoughts"
+    ],
+    [
+     605,
+     "Jimi Jules",
+     "My City's On Fire (Anyma & Cassian Remix)"
+    ],
+    [
+     645,
+     "Orion Syndicate",
+     "Gunslinger"
+    ],
+    [
+     685,
+     "Jimi Jules",
+     "My City's On Fire (Anyma & Cassian Remix)"
+    ],
+    [
+     725,
+     "Jimi Jules",
+     "My City's On Fire (Anyma & Cassian Remix)"
+    ],
+    [
+     765,
+     "Jimi Jules",
+     "My City's On Fire (Anyma & Cassian Remix)"
+    ],
+    [
+     805,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     845,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     885,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     925,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     965,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     1005,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     1045,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     1085,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     1125,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     1165,
+     "Stephan Bodzin",
+     "Earth (Mind Against Remix)"
+    ],
+    [
+     1205,
+     "Brigado Crew & AFFKT",
+     "Comeback (Guzy Remix)"
+    ],
+    [
+     1245,
+     "Brigado Crew & AFFKT",
+     "Comeback (Guzy Remix)"
+    ],
+    [
+     1285,
+     "Shouse",
+     "Won't Forget You (Felix Jaehn Remix Edit)"
+    ],
+    [
+     1325,
+     "Brigado Crew & AFFKT",
+     "Comeback (Guzy Remix)"
+    ],
+    [
+     1365,
+     "Brigado Crew & AFFKT",
+     "Comeback (Guzy Remix)"
+    ],
+    [
+     1405,
+     "Brigado Crew & AFFKT",
+     "Comeback (Guzy Remix)"
+    ],
+    [
+     1445,
+     "Brigado Crew & AFFKT",
+     "Comeback (Guzy Remix)"
+    ],
+    [
+     1485,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1525,
+     "RESTLESS RAVE",
+     "Sanity's edge"
+    ],
+    [
+     1565,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1605,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1645,
+     "RESTLESS RAVE",
+     "Sanity's edge"
+    ],
+    [
+     1685,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1765,
+     "ICEHOUSE",
+     "Great Southern Land"
+    ],
+    [
+     1805,
+     "Cassian & ICEHOUSE",
+     "Great Southern Land"
+    ],
+    [
+     1845,
+     "ICEHOUSE",
+     "Great Southern Land"
+    ],
+    [
+     1885,
+     "Elintseeker",
+     "City Horizons"
+    ],
+    [
+     1925,
+     "Cassian & ICEHOUSE",
+     "Great Southern Land"
+    ],
+    [
+     1965,
+     "Elintseeker",
+     "City Horizons"
+    ],
+    [
+     2005,
+     "Cassian & ICEHOUSE",
+     "Great Southern Land"
+    ],
+    [
+     2045,
+     "MCM Pillow",
+     "Beyond the Boundary"
+    ],
+    [
+     2085,
+     "Aikon",
+     "Take Off (Sascha Braemer Remix)"
+    ],
+    [
+     2125,
+     "Aikon",
+     "Take Off (Sascha Braemer Remix)"
+    ],
+    [
+     2165,
+     "Hijckd",
+     "The Captain"
+    ],
+    [
+     2205,
+     "Aikon",
+     "Take Off (Sascha Braemer Remix)"
+    ],
+    [
+     2245,
+     "KVPV",
+     "Damn"
+    ],
+    [
+     2285,
+     "Naeiiv",
+     "Where Did It All Go Wrong?"
+    ],
+    [
+     2325,
+     "Naeiiv",
+     "Where Did It All Go Wrong?"
+    ],
+    [
+     2365,
+     "Naeiiv",
+     "Where Did It All Go Wrong?"
+    ],
+    [
+     2405,
+     "Naeiiv",
+     "Where Did It All Go Wrong?"
+    ],
+    [
+     2445,
+     "Naeiiv",
+     "Where Did It All Go Wrong?"
+    ],
+    [
+     2485,
+     "Naeiiv",
+     "Where Did It All Go Wrong?"
+    ],
+    [
+     2525,
+     "Naeiiv",
+     "Where Did It All Go Wrong?"
+    ],
+    [
+     2565,
+     "Estarlik",
+     "La Lluvia"
+    ],
+    [
+     2605,
+     "Enai",
+     "This Is a Dream"
+    ],
+    [
+     2645,
+     "Enai",
+     "This Is a Dream"
+    ],
+    [
+     2685,
+     "Enai",
+     "This Is a Dream"
+    ],
+    [
+     2725,
+     "Enai",
+     "This Is a Dream"
+    ],
+    [
+     2765,
+     "Enai",
+     "This Is a Dream"
+    ],
+    [
+     2805,
+     "Iio",
+     "Rapture (Lametta Made2chill Remix) [feat. Nadia Ali]"
+    ],
+    [
+     2845,
+     "Sagi Kariv & Forever Tel Aviv",
+     "Spin (feat. Bjorn)"
+    ],
+    [
+     2885,
+     "Röyksopp",
+     "The Next Day (feat. Jamie Irrepressible) [Mixed]"
+    ],
+    [
+     2925,
+     "Röyksopp",
+     "The Next Day (feat. Jamie Irrepressible) [Mixed]"
+    ],
+    [
+     2965,
+     "Kino",
+     "Звезда по имени Солнце"
+    ],
+    [
+     3005,
+     "Röyksopp",
+     "The Next Day (feat. Jamie Irrepressible) [Mixed]"
+    ],
+    [
+     3045,
+     "Röyksopp",
+     "The Next Day (feat. Jamie Irrepressible) [Mixed]"
+    ],
+    [
+     3085,
+     "Frankie Knuckles",
+     "Your Love (Mixed)"
+    ],
+    [
+     3125,
+     "Röyksopp",
+     "The Next Day (feat. Jamie Irrepressible) [Mixed]"
+    ],
+    [
+     3165,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     3205,
+     "Alan Dixon",
+     "La Danza"
+    ],
+    [
+     3245,
+     "R.A.W.",
+     "Unbe (Erick 'More' Mix)"
+    ],
+    [
+     3285,
+     "LEON (Italy) & Shaf Huse",
+     "Can't Truss"
+    ],
+    [
+     3325,
+     "Third Culture (USA), Sacha Robotti & Sian",
+     "Paradise"
+    ],
+    [
+     3365,
+     "X-Press 2",
+     "Say What! (London Underground Mix)"
+    ],
+    [
+     3405,
+     "MK",
+     "Always (feat. Alana) [Route 94 Remix]"
+    ],
+    [
+     3445,
+     "Edward Maya & Vika Jigulina",
+     "Stereo Love (Quba Remix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Diego Dominguez",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    705,
+    945,
+    1425,
+    1825,
+    2265,
+    2545,
+    2865,
+    3385,
+    3705,
+    3945,
+    4305
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Davi & Definition",
+     "Désolé"
+    ],
+    [
+     45,
+     "DiMO (BG)",
+     "The Tribe (Diass Remix)"
+    ],
+    [
+     85,
+     "Axwell, Sebastian Ingrosso & Steve Angello",
+     "Leave The World Behind (feat. Laidback Luke, Deborah Cox) [Radio Edit]"
+    ],
+    [
+     125,
+     "The Neighbors",
+     "Unicorns"
+    ],
+    [
+     165,
+     "DiMO (BG)",
+     "The Tribe (Diass Remix)"
+    ],
+    [
+     205,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     245,
+     "The Neighbors",
+     "Unicorns"
+    ],
+    [
+     285,
+     "The Neighbors",
+     "Unicorns"
+    ],
+    [
+     325,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     365,
+     "HALO",
+     "Keep Reaching"
+    ],
+    [
+     405,
+     "Vibe Killers & Marie Berson",
+     "Let's Groove"
+    ],
+    [
+     445,
+     "So Inagawa",
+     "Logo Queen"
+    ],
+    [
+     485,
+     "K Loveski",
+     "Buanno Tenero"
+    ],
+    [
+     525,
+     "K Loveski",
+     "Buanno Tenero"
+    ],
+    [
+     565,
+     "Vibe Killers & Marie Berson",
+     "Let's Groove"
+    ],
+    [
+     605,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     645,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     685,
+     "David Morales & The Bad Yard Club",
+     "In De Ghetto (feat. Delta) [The Bad Yard Club Mix]"
+    ],
+    [
+     725,
+     "Donz",
+     "Yaraman"
+    ],
+    [
+     765,
+     "Donz",
+     "Yaraman"
+    ],
+    [
+     805,
+     "Donz",
+     "Yaraman"
+    ],
+    [
+     845,
+     "Donz",
+     "Yaraman"
+    ],
+    [
+     885,
+     "Donz",
+     "Nino (Extended Mix)"
+    ],
+    [
+     925,
+     "Donz",
+     "Yaraman"
+    ],
+    [
+     965,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1005,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1045,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1085,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1125,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1165,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1205,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1245,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1285,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1325,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1365,
+     "Sébastien Léger",
+     "Pamparis"
+    ],
+    [
+     1405,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     1445,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1485,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1525,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1565,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1605,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1645,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1685,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1725,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1765,
+     "Kalletti Klub",
+     "Polarlicht (Drauf & Dran Remix)"
+    ],
+    [
+     1805,
+     "Eli Nissan",
+     "Karnaval (Roy Rosenfeld Remix)"
+    ],
+    [
+     1845,
+     "Integral Bread, Lorena Moreno & Orijen",
+     "Lunar Eclipse (Rauschhaus Remix)"
+    ],
+    [
+     1885,
+     "Mpho.Wav & Bongi Dube",
+     "Go Around (Mpho.Wav Remix)"
+    ],
+    [
+     1925,
+     "Integral Bread, Lorena Moreno & Orijen",
+     "Lunar Eclipse (Rauschhaus Remix)"
+    ],
+    [
+     1965,
+     "Thomas Schumacher & Victor Ruiz",
+     "Apollo"
+    ],
+    [
+     2005,
+     "Integral Bread, Lorena Moreno & Orijen",
+     "Lunar Eclipse (Rauschhaus Remix)"
+    ],
+    [
+     2045,
+     "MansonQ, DRJOTA ON THE BEATS & DreamBig Records",
+     "AYO CLOUD"
+    ],
+    [
+     2085,
+     "Integral Bread, Lorena Moreno & Orijen",
+     "Lunar Eclipse (Rauschhaus Remix)"
+    ],
+    [
+     2125,
+     "Integral Bread, Lorena Moreno & Orijen",
+     "Lunar Eclipse (Rauschhaus Remix)"
+    ],
+    [
+     2165,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     2205,
+     "Sharon Phillips",
+     "Touch Me (Tiefschwarz Club Vocal Mix)"
+    ],
+    [
+     2245,
+     "Sharon Phillips",
+     "Touch Me (Tiefschwarz Club Vocal Mix)"
+    ],
+    [
+     2285,
+     "Mike Griego",
+     "Brothi"
+    ],
+    [
+     2325,
+     "Mike Griego",
+     "Brothi"
+    ],
+    [
+     2365,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2405,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2445,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     2485,
+     "Mike Griego",
+     "Brothi"
+    ],
+    [
+     2525,
+     "Mike Griego",
+     "Brothi"
+    ],
+    [
+     2565,
+     "Antrim",
+     "Hoffnung (Shai T Remix)"
+    ],
+    [
+     2605,
+     "Antrim",
+     "Hoffnung (Shai T Remix)"
+    ],
+    [
+     2645,
+     "Audioglider & Xspance",
+     "Lost in Shadow"
+    ],
+    [
+     2685,
+     "Antrim",
+     "Hoffnung (Shai T Remix)"
+    ],
+    [
+     2725,
+     "Funky",
+     "Intro Medley (Traigo Flow/Súbelo/Síguelo) [En Vivo]"
+    ],
+    [
+     2765,
+     "Antrim",
+     "Hoffnung (Shai T Remix)"
+    ],
+    [
+     2805,
+     "DJ Dax",
+     "Forever With Us"
+    ],
+    [
+     2845,
+     "Antrim",
+     "Hoffnung (Shai T Remix)"
+    ],
+    [
+     2885,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     2925,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     2965,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3005,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3045,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3085,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3125,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3165,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3205,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3245,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3285,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3325,
+     "Nail",
+     "Optimus"
+    ],
+    [
+     3365,
+     "Beije",
+     "Sigil (Emi Galvan Remix)"
+    ],
+    [
+     3405,
+     "Made In TLV",
+     "Something Special"
+    ],
+    [
+     3445,
+     "Made In TLV",
+     "Something Special"
+    ],
+    [
+     3485,
+     "Unconditional",
+     "Unconditional Megamix"
+    ],
+    [
+     3525,
+     "Made In TLV",
+     "Something Special"
+    ],
+    [
+     3565,
+     "Unconditional",
+     "Magic Fett (Nari & Milani 2006 Rmx)"
+    ],
+    [
+     3605,
+     "Made In TLV",
+     "Something Special"
+    ],
+    [
+     3645,
+     "Unconditional",
+     "Magic Fett (Original Mix)"
+    ],
+    [
+     3685,
+     "Made In TLV",
+     "Something Special"
+    ],
+    [
+     3725,
+     "Enzo Paradiso & Chär Spinelli",
+     "New Era"
+    ],
+    [
+     3765,
+     "Enzo Paradiso & Chär Spinelli",
+     "New Era"
+    ],
+    [
+     3805,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3845,
+     "Enzo Paradiso & Chär Spinelli",
+     "New Era"
+    ],
+    [
+     3885,
+     "Enzo Paradiso & Chär Spinelli",
+     "New Era"
+    ],
+    [
+     3925,
+     "Enzo Paradiso & Chär Spinelli",
+     "New Era"
+    ],
+    [
+     3965,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4005,
+     "Starkato",
+     "Python"
+    ],
+    [
+     4045,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4085,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4125,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4165,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4205,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4245,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4285,
+     "Emi Galvan",
+     "Crabo"
+    ],
+    [
+     4325,
+     "Guy J",
+     "Airborne"
+    ],
+    [
+     4365,
+     "Solo Thato & Hypaphonik",
+     "Akuvumi (feat. Salaminah & C. Ya)"
+    ],
+    [
+     4405,
+     "Guy J",
+     "Airborne"
+    ],
+    [
+     4445,
+     "Guy J",
+     "Airborne"
+    ],
+    [
+     4485,
+     "Andme & Bastian",
+     "Step Out"
+    ],
+    [
+     4525,
+     "Guy J",
+     "Airborne"
+    ],
+    [
+     4565,
+     "Guy J",
+     "Airborne"
+    ],
+    [
+     4605,
+     "Andme & Bastian",
+     "Step Out"
+    ],
+    [
+     4645,
+     "Anyma & Sevdaliza",
+     "Samsara"
+    ],
+    [
+     4685,
+     "Guy J",
+     "Airborne"
+    ],
+    [
+     4725,
+     "Guy J",
+     "Airborne"
+    ],
+    [
+     4765,
+     "Guy J",
+     "Airborne"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 97.8
+}

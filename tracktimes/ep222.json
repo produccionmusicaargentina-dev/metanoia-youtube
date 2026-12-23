@@ -1,0 +1,464 @@
+{
+ "ep": 222,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    585,
+    1185,
+    1385,
+    1625,
+    1745,
+    1865,
+    2225,
+    2505,
+    2785,
+    3185
+   ],
+   "ok": 10,
+   "n": 12,
+   "escuchado": [
+    [
+     45,
+     "Ben Techy",
+     "Like Flies"
+    ],
+    [
+     85,
+     "AndreiD",
+     "Voyage (Remix)"
+    ],
+    [
+     125,
+     "Sebastian Carter",
+     "Klangbild"
+    ],
+    [
+     165,
+     "Dizharmonia",
+     "Esoterica"
+    ],
+    [
+     205,
+     "Dizharmonia",
+     "Esoterica"
+    ],
+    [
+     245,
+     "Kalletti Klub",
+     "Polarlicht (Drauf & Dran Remix)"
+    ],
+    [
+     285,
+     "Ill-Boy Phil & Mehrklang",
+     "1982"
+    ],
+    [
+     325,
+     "Dizharmonia",
+     "Esoterica"
+    ],
+    [
+     365,
+     "TRITICUM",
+     "Get Lost"
+    ],
+    [
+     405,
+     "Anorre",
+     "We Got Lost"
+    ],
+    [
+     445,
+     "Anorre",
+     "We Got Lost"
+    ],
+    [
+     485,
+     "Anorre",
+     "We Got Lost"
+    ],
+    [
+     525,
+     "TRITICUM",
+     "Get Lost"
+    ],
+    [
+     565,
+     "Anorre",
+     "We Got Lost"
+    ],
+    [
+     605,
+     "Deciduous & Vaneama",
+     "Alumino"
+    ],
+    [
+     645,
+     "Elias Erium",
+     "Monarch"
+    ],
+    [
+     685,
+     "Deciduous & Vaneama",
+     "Alumino"
+    ],
+    [
+     725,
+     "Deciduous & Vaneama",
+     "Alumino"
+    ],
+    [
+     765,
+     "Deciduous & Vaneama",
+     "Alumino"
+    ],
+    [
+     805,
+     "Deciduous & Vaneama",
+     "Alumino"
+    ],
+    [
+     845,
+     "Vomee",
+     "Paradigma"
+    ],
+    [
+     885,
+     "Vomee",
+     "Paradigma"
+    ],
+    [
+     925,
+     "Vomee",
+     "Paradigma"
+    ],
+    [
+     965,
+     "Vomee",
+     "Paradigma"
+    ],
+    [
+     1005,
+     "Vomee",
+     "Paradigma"
+    ],
+    [
+     1045,
+     "Vomee",
+     "Paradigma"
+    ],
+    [
+     1085,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     1125,
+     "Art Alfie",
+     "Hideouts"
+    ],
+    [
+     1165,
+     "ZARO",
+     "Pacha"
+    ],
+    [
+     1205,
+     "Cary Crank",
+     "Sink Deeper (Extended Mix)"
+    ],
+    [
+     1245,
+     "Cary Crank",
+     "Sink Deeper (Extended Mix)"
+    ],
+    [
+     1285,
+     "Cary Crank",
+     "Sink Deeper (Extended Mix)"
+    ],
+    [
+     1325,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1365,
+     "Diplo & Miguel",
+     "Don’t Forget My Love"
+    ],
+    [
+     1405,
+     "Vakabular & Red Machine",
+     "Turn Off the Heat"
+    ],
+    [
+     1445,
+     "Vakabular & Red Machine",
+     "Turn Off the Heat"
+    ],
+    [
+     1485,
+     "Vakabular & Red Machine",
+     "Turn Off the Heat"
+    ],
+    [
+     1525,
+     "Vakabular & Red Machine",
+     "Turn Off the Heat"
+    ],
+    [
+     1565,
+     "Vakabular & Red Machine",
+     "Turn Off the Heat"
+    ],
+    [
+     1605,
+     "Vakabular & Red Machine",
+     "Turn Off the Heat"
+    ],
+    [
+     1645,
+     "Duke Dumont",
+     "Losing Control (feat. Nathan Nicholson)"
+    ],
+    [
+     1685,
+     "Duke Dumont",
+     "Losing Control (feat. Nathan Nicholson)"
+    ],
+    [
+     1725,
+     "Duke Dumont",
+     "Losing Control (feat. Nathan Nicholson)"
+    ],
+    [
+     1765,
+     "Art Alfie",
+     "Hideouts"
+    ],
+    [
+     1805,
+     "Duke Dumont",
+     "Losing Control (feat. Nathan Nicholson)"
+    ],
+    [
+     1845,
+     "Duke Dumont",
+     "Losing Control (feat. Nathan Nicholson)"
+    ],
+    [
+     1885,
+     "GRAZZE & AltReal",
+     "Alive (Rauschhaus Remix)"
+    ],
+    [
+     1925,
+     "GRAZZE & AltReal",
+     "Alive (Rauschhaus Remix)"
+    ],
+    [
+     1965,
+     "GRAZZE & AltReal",
+     "Alive (Rauschhaus Remix)"
+    ],
+    [
+     2005,
+     "GRAZZE & AltReal",
+     "Alive (Rauschhaus Remix)"
+    ],
+    [
+     2045,
+     "GRAZZE & AltReal",
+     "Alive (Rauschhaus Remix)"
+    ],
+    [
+     2085,
+     "GRAZZE & AltReal",
+     "Alive (Rauschhaus Remix)"
+    ],
+    [
+     2125,
+     "GRAZZE & AltReal",
+     "Alive (Rauschhaus Remix)"
+    ],
+    [
+     2165,
+     "Blazonique",
+     "Guardian Angel (Another Soul & Andrès Reyes Remix)"
+    ],
+    [
+     2205,
+     "mostafa ryad",
+     "Summer Vibes - CD 5"
+    ],
+    [
+     2245,
+     "Röyksopp",
+     "Control (Massano Remix)"
+    ],
+    [
+     2285,
+     "mostafa ryad",
+     "Summer Vibes - CD 5"
+    ],
+    [
+     2325,
+     "mostafa ryad",
+     "Summer Vibes - CD 5"
+    ],
+    [
+     2365,
+     "mostafa ryad",
+     "Summer Vibes - CD 5"
+    ],
+    [
+     2405,
+     "mostafa ryad",
+     "Summer Vibes - CD 5"
+    ],
+    [
+     2445,
+     "mostafa ryad",
+     "Summer Vibes - CD 5"
+    ],
+    [
+     2485,
+     "FM Attack",
+     "Memorex"
+    ],
+    [
+     2525,
+     "Mutehead",
+     "Slave"
+    ],
+    [
+     2565,
+     "Mutehead",
+     "Slave"
+    ],
+    [
+     2605,
+     "Synth.J",
+     "Classic Mode"
+    ],
+    [
+     2645,
+     "Teddy Pendergrass",
+     "I Don't Love You Anymore (Damian Lazarus Re-Shape)"
+    ],
+    [
+     2685,
+     "JAW",
+     "Pop (Stefan Vincent Remix)"
+    ],
+    [
+     2725,
+     "Mutehead",
+     "Slave"
+    ],
+    [
+     2765,
+     "Alberto Costas",
+     "Utopía"
+    ],
+    [
+     2805,
+     "Moby",
+     "Go (Victor Ruiz Remix)"
+    ],
+    [
+     2845,
+     "Alberto Costas",
+     "Utopía"
+    ],
+    [
+     2885,
+     "Adam Ten",
+     "I Never Knew"
+    ],
+    [
+     2925,
+     "Moby",
+     "Go"
+    ],
+    [
+     2965,
+     "Moby",
+     "Go"
+    ],
+    [
+     3005,
+     "Alberto Costas",
+     "Utopía"
+    ],
+    [
+     3045,
+     "Alexandra Stan",
+     "Mr. Saxobeat (Extended Version)"
+    ],
+    [
+     3085,
+     "Serite",
+     "Last Night (Radio)"
+    ],
+    [
+     3125,
+     "Soire",
+     "Everything Must Fade"
+    ],
+    [
+     3165,
+     "Girls of the Internet",
+     "Affirmations (feat. Anelisa Lamola) [Dennis Ferrer Remix]"
+    ],
+    [
+     3205,
+     "Victor Garde",
+     "Feel Your Touch (Mixed)"
+    ],
+    [
+     3245,
+     "Victor Garde",
+     "Feel Your Touch (Mixed)"
+    ],
+    [
+     3285,
+     "Noeisse",
+     "Coffin Dance"
+    ],
+    [
+     3325,
+     "Axwell & Errol Reid",
+     "Feel The Vibe"
+    ],
+    [
+     3365,
+     "MASHEE",
+     "Weekend Loading"
+    ],
+    [
+     3405,
+     "Aethron",
+     "Cold Frame"
+    ],
+    [
+     3445,
+     "dj.kordy-dj.magmo",
+     "SI AI Axion (remix)"
+    ],
+    [
+     3485,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 35.9
+}
