@@ -1,0 +1,508 @@
+{
+ "ep": 220,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Vicco Mol",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    745,
+    1025,
+    1505,
+    1745,
+    2065,
+    2425,
+    2785,
+    3145,
+    3425
+   ],
+   "ok": 11,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "DeepSon & Dave SA",
+     "Gross (Nostalgic Dub)"
+    ],
+    [
+     45,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     85,
+     "Duke",
+     "So in Love With You (Full Intention 7\"Remix)"
+    ],
+    [
+     125,
+     "Cromia",
+     "Moonlit Fields"
+    ],
+    [
+     165,
+     "Sleg",
+     "Galaxy (Vicco Mol Remix)"
+    ],
+    [
+     205,
+     "Ellementz",
+     "Rehab (Main Mix)"
+    ],
+    [
+     245,
+     "Project M.C.",
+     "Bromley Ave"
+    ],
+    [
+     285,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     325,
+     "Bringols",
+     "Endless Summer (The Generik Vocal Cut Mix)"
+    ],
+    [
+     365,
+     "Sleg",
+     "Galaxy (Vicco Mol Remix)"
+    ],
+    [
+     405,
+     "Sleg",
+     "Galaxy (Vicco Mol Remix)"
+    ],
+    [
+     445,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     485,
+     "Ric Niels",
+     "Finding Myself"
+    ],
+    [
+     525,
+     "Ric Niels",
+     "Finding Myself"
+    ],
+    [
+     565,
+     "Kebin van Reeken & Lucas Zarate",
+     "Skylin (Extended Mix)"
+    ],
+    [
+     605,
+     "Ric Niels",
+     "Finding Myself"
+    ],
+    [
+     645,
+     "Ric Niels",
+     "Finding Myself"
+    ],
+    [
+     685,
+     "Ric Niels",
+     "Finding Myself"
+    ],
+    [
+     725,
+     "Mr. Belt & Wezol, Bendah & LIMITED LIFE",
+     "I Feel Love"
+    ],
+    [
+     765,
+     "PROFF",
+     "Dark Magic"
+    ],
+    [
+     805,
+     "PROFF",
+     "Dark Magic"
+    ],
+    [
+     845,
+     "Maae",
+     "The Man"
+    ],
+    [
+     885,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     925,
+     "PROFF",
+     "Dark Magic"
+    ],
+    [
+     965,
+     "MEELA DJ",
+     "Magic Music (Extended Mix)"
+    ],
+    [
+     1005,
+     "PROFF",
+     "Dark Magic"
+    ],
+    [
+     1045,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1085,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1125,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1165,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1205,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1245,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1285,
+     "South Bloom",
+     "Let Me In"
+    ],
+    [
+     1325,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1365,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1405,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1445,
+     "South Bloom",
+     "Let Me In"
+    ],
+    [
+     1485,
+     "South Bloom",
+     "Let Me In"
+    ],
+    [
+     1525,
+     "Matan Caspi",
+     "Liquid Blue"
+    ],
+    [
+     1565,
+     "Matan Caspi",
+     "Liquid Blue"
+    ],
+    [
+     1605,
+     "Matan Caspi",
+     "Liquid Blue"
+    ],
+    [
+     1645,
+     "Matan Caspi",
+     "Liquid Blue"
+    ],
+    [
+     1685,
+     "Matan Caspi",
+     "Liquid Blue"
+    ],
+    [
+     1725,
+     "SOFI TUKKER & Nonô",
+     "Pick Up The Phone"
+    ],
+    [
+     1765,
+     "Marcan Liav",
+     "Short Life (Sasha Carassi Remix)"
+    ],
+    [
+     1805,
+     "Marcan Liav",
+     "Short Life (Sasha Carassi Remix)"
+    ],
+    [
+     1845,
+     "Dennis Ferrer",
+     "Touched the Sky (feat. Mia Tuttavilla) [Tony Barbato Remix]"
+    ],
+    [
+     1885,
+     "Marcan Liav",
+     "Short Life (Sasha Carassi Remix)"
+    ],
+    [
+     1925,
+     "Marcan Liav",
+     "Short Life (Sasha Carassi Remix)"
+    ],
+    [
+     1965,
+     "Marcan Liav",
+     "Short Life (Sasha Carassi Remix)"
+    ],
+    [
+     2005,
+     "Marcan Liav",
+     "Short Life (Sasha Carassi Remix)"
+    ],
+    [
+     2045,
+     "Marcan Liav",
+     "Short Life (Sasha Carassi Remix)"
+    ],
+    [
+     2085,
+     "Ric Niels & George Alhabel",
+     "Mentalism"
+    ],
+    [
+     2125,
+     "Ric Niels & George Alhabel",
+     "Mentalism"
+    ],
+    [
+     2165,
+     "Ric Niels & George Alhabel",
+     "Mentalism"
+    ],
+    [
+     2205,
+     "Ric Niels & George Alhabel",
+     "Mentalism"
+    ],
+    [
+     2245,
+     "Ric Niels & George Alhabel",
+     "Mentalism"
+    ],
+    [
+     2285,
+     "Ric Niels & George Alhabel",
+     "Mentalism"
+    ],
+    [
+     2325,
+     "Ivan Lozano",
+     "Redshift"
+    ],
+    [
+     2365,
+     "Loquace",
+     "Back Again"
+    ],
+    [
+     2405,
+     "St Germain",
+     "Thank U Mum (K&f Edit)"
+    ],
+    [
+     2445,
+     "Chris McNeill",
+     "State of Mind (D-Nox & Michael Hooker Remix)"
+    ],
+    [
+     2485,
+     "Chris McNeill",
+     "State of Mind (D-Nox & Michael Hooker Remix)"
+    ],
+    [
+     2525,
+     "Chris McNeill",
+     "State of Mind (D-Nox & Michael Hooker Remix)"
+    ],
+    [
+     2565,
+     "Chris McNeill",
+     "State of Mind (D-Nox & Michael Hooker Remix)"
+    ],
+    [
+     2605,
+     "Callum Vesper",
+     "Murmurs of a Half-Forgotten Tune"
+    ],
+    [
+     2645,
+     "Chris McNeill",
+     "State of Mind (D-Nox & Michael Hooker Remix)"
+    ],
+    [
+     2685,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     2725,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     2765,
+     "Mr Morek",
+     "Kreppa"
+    ],
+    [
+     2805,
+     "Forty Cats",
+     "Moscow Time (Greg Tomaz Remix)"
+    ],
+    [
+     2845,
+     "Lane 8",
+     "Loving You (feat. Lulu James) [Solee Remix]"
+    ],
+    [
+     2885,
+     "Forty Cats",
+     "Moscow Time (Greg Tomaz Remix)"
+    ],
+    [
+     2925,
+     "Forty Cats",
+     "Moscow Time (Greg Tomaz Remix)"
+    ],
+    [
+     2965,
+     "Sound Remedy",
+     "Paradise"
+    ],
+    [
+     3005,
+     "Kalletti Klub",
+     "Polarlicht (Drauf & Dran Remix)"
+    ],
+    [
+     3045,
+     "Sonny Kane",
+     "Never Leave U"
+    ],
+    [
+     3085,
+     "Ajda Pekkan",
+     "Cool Kadın (Mahmut Orhan Remix)"
+    ],
+    [
+     3125,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3165,
+     "Blanka Barbara",
+     "Betrayer Moon (Forty Cats Remix)"
+    ],
+    [
+     3205,
+     "Blanka Barbara",
+     "Betrayer Moon (Forty Cats Remix)"
+    ],
+    [
+     3245,
+     "Blanka Barbara",
+     "Betrayer Moon (Forty Cats Remix)"
+    ],
+    [
+     3285,
+     "Blanka Barbara",
+     "Betrayer Moon (Forty Cats Remix)"
+    ],
+    [
+     3325,
+     "Blanka Barbara",
+     "Betrayer Moon (Forty Cats Remix)"
+    ],
+    [
+     3365,
+     "Shouse & Robin Schulz",
+     "Love Tonight (Robin Schulz Remix)"
+    ],
+    [
+     3405,
+     "Blanka Barbara",
+     "Betrayer Moon (Forty Cats Remix)"
+    ],
+    [
+     3445,
+     "Kassey Voorn",
+     "Skyline (John Cosani Remix)"
+    ],
+    [
+     3485,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     3525,
+     "Kassey Voorn",
+     "Skyline (John Cosani Remix)"
+    ],
+    [
+     3565,
+     "Courtney Storm & Finley Brückner",
+     "What a Feeling"
+    ],
+    [
+     3605,
+     "Kassey Voorn",
+     "Skyline (John Cosani Remix)"
+    ],
+    [
+     3645,
+     "Kassey Voorn",
+     "Skyline (John Cosani Remix)"
+    ],
+    [
+     3685,
+     "Holly Rey",
+     "Deeper"
+    ],
+    [
+     3725,
+     "LEON (Italy) & Shaf Huse",
+     "Can't Truss"
+    ],
+    [
+     3765,
+     "Shouse",
+     "Love Tonight"
+    ],
+    [
+     3805,
+     "Kassey Voorn",
+     "Skyline (John Cosani Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 43.8
+}

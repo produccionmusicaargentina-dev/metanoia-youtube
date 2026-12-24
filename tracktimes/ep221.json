@@ -1,0 +1,521 @@
+{
+ "ep": 221,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Ana Feliciani",
+   "start": 0,
+   "times": [
+    0,
+    532,
+    1065,
+    1665,
+    1825,
+    2265,
+    2745,
+    3225,
+    3585
+   ],
+   "ok": 8,
+   "n": 9,
+   "escuchado": [
+    [
+     5,
+     "Ghostbusterz",
+     "Lose My Breath"
+    ],
+    [
+     45,
+     "Enzo Siragusa & Nima Gorji",
+     "Foreal (Seb Zito Remix)"
+    ],
+    [
+     85,
+     "Tim Green",
+     "To Know Nothing"
+    ],
+    [
+     125,
+     "Zuma Dionys & BENSHU[SB]",
+     "Changa"
+    ],
+    [
+     165,
+     "Davide Mazzilli",
+     "The Beat"
+    ],
+    [
+     205,
+     "Tim Green",
+     "To Know Nothing"
+    ],
+    [
+     245,
+     "Zuma Dionys & BENSHU[SB]",
+     "Changa"
+    ],
+    [
+     285,
+     "Zuma Dionys & BENSHU[SB]",
+     "Changa"
+    ],
+    [
+     325,
+     "Zuma Dionys & BENSHU[SB]",
+     "Changa"
+    ],
+    [
+     365,
+     "Zuma Dionys & BENSHU[SB]",
+     "Changa"
+    ],
+    [
+     405,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     445,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     485,
+     "Davide Mazzilli",
+     "The Beat"
+    ],
+    [
+     525,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     565,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     605,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     645,
+     "Curator Kitty (CKtheDJ)",
+     "Power to the People"
+    ],
+    [
+     685,
+     "Curator Kitty (CKtheDJ)",
+     "Power to the People"
+    ],
+    [
+     725,
+     "Sahar Z",
+     "Back in My Arms (Shai T Remix)"
+    ],
+    [
+     765,
+     "Curator Kitty (CKtheDJ)",
+     "Power to the People"
+    ],
+    [
+     805,
+     "Calvin Harris",
+     "I Need Your Love (feat. Ellie Goulding)"
+    ],
+    [
+     845,
+     "Curator Kitty (CKtheDJ)",
+     "Power to the People"
+    ],
+    [
+     885,
+     "Curator Kitty (CKtheDJ)",
+     "Power to the People"
+    ],
+    [
+     925,
+     "Sahar Z",
+     "Back in My Arms (Shai T Remix)"
+    ],
+    [
+     965,
+     "Dosem & Prok & Fitch",
+     "Doors"
+    ],
+    [
+     1005,
+     "Altraajamz",
+     "Starzo"
+    ],
+    [
+     1045,
+     "RAYE",
+     "Black Mascara."
+    ],
+    [
+     1085,
+     "Gorje Hewek, Hernán Cattáneo & Dulus",
+     "Kaleidoscope"
+    ],
+    [
+     1125,
+     "Gorje Hewek, Hernán Cattáneo & Dulus",
+     "Kaleidoscope"
+    ],
+    [
+     1165,
+     "G-Mix",
+     "Die With a Smile (Remix)"
+    ],
+    [
+     1205,
+     "Gorje Hewek, Hernán Cattáneo & Dulus",
+     "Kaleidoscope"
+    ],
+    [
+     1245,
+     "Gorje Hewek, Hernán Cattáneo & Dulus",
+     "Kaleidoscope"
+    ],
+    [
+     1285,
+     "Gorje Hewek, Hernán Cattáneo & Dulus",
+     "Kaleidoscope"
+    ],
+    [
+     1325,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1365,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     1405,
+     "DJ Remix Radio",
+     "Run Away with Me (Originally Performed By Carly Rae Jepsen) [Instrumental Version]"
+    ],
+    [
+     1445,
+     "Andme & Bastian",
+     "Step Out"
+    ],
+    [
+     1485,
+     "Ed Sheeran",
+     "Bad Habits"
+    ],
+    [
+     1525,
+     "DJ LAWY",
+     "LOVE IT (VIBE)"
+    ],
+    [
+     1565,
+     "Sounom & Sagou",
+     "Everyday Moments (Kamilo Sanclemente Remix)"
+    ],
+    [
+     1605,
+     "Andreas Gehm",
+     "Fire Department West"
+    ],
+    [
+     1645,
+     "Zairi Torrez",
+     "Progressive World (2Qimic Remix)"
+    ],
+    [
+     1685,
+     "Kamilo Sanclemente & André Moret",
+     "Infinity"
+    ],
+    [
+     1725,
+     "C+C Music Factory",
+     "Just A Touch Of Love (Everyday) [feat. Zelma Davis]"
+    ],
+    [
+     1765,
+     "Rune Sibiya",
+     "Sad Days, Happy Days (MacZito Remix)"
+    ],
+    [
+     1805,
+     "Rune Sibiya",
+     "Sad Days, Happy Days (MacZito Remix)"
+    ],
+    [
+     1845,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     1885,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     1925,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     1965,
+     "Oscar & Deep",
+     "After Love"
+    ],
+    [
+     2005,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     2045,
+     "Dua Lipa",
+     "New Rules (Knox House Of Soul Remix)"
+    ],
+    [
+     2085,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     2125,
+     "Vanda Vk Productions",
+     "Techno 01"
+    ],
+    [
+     2165,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     2205,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     2245,
+     "Kamilo Sanclemente",
+     "Honest (Leandro Murua Remix)"
+    ],
+    [
+     2285,
+     "Forty Cats",
+     "Ledokol (Cid Inc. Remix)"
+    ],
+    [
+     2325,
+     "Muzik By Oz",
+     "Rave On"
+    ],
+    [
+     2365,
+     "Anthony e Mario Productions",
+     "A' campagnola a modo mio (Base in SOL)"
+    ],
+    [
+     2405,
+     "Stephan Bodzin vs. Marc Romboy & Marc Romboy",
+     "Kerberos"
+    ],
+    [
+     2445,
+     "Alexandro Korzh",
+     "Night Life"
+    ],
+    [
+     2485,
+     "Shavonne",
+     "So, Tell Me, Tell Me (Vocal Mix)"
+    ],
+    [
+     2525,
+     "Alexandro Korzh",
+     "Night Life"
+    ],
+    [
+     2565,
+     "Forty Cats",
+     "Ledokol (Cid Inc. Remix)"
+    ],
+    [
+     2605,
+     "Forty Cats",
+     "Ledokol (Cid Inc. Remix)"
+    ],
+    [
+     2645,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     2685,
+     "Lucius Young",
+     "Tiempo (Mondragon Remix)"
+    ],
+    [
+     2725,
+     "Steve Levi",
+     "Yes! (Radio Edit)"
+    ],
+    [
+     2765,
+     "Mayro & Rodrigo Lapena",
+     "Asir (Blood Groove & Kikis Remix)"
+    ],
+    [
+     2805,
+     "Mayro & Rodrigo Lapena",
+     "Asir (Blood Groove & Kikis Remix)"
+    ],
+    [
+     2845,
+     "Mayro & Rodrigo Lapena",
+     "Asir (Blood Groove & Kikis Remix)"
+    ],
+    [
+     2885,
+     "Mayro & Rodrigo Lapena",
+     "Asir (Blood Groove & Kikis Remix)"
+    ],
+    [
+     2925,
+     "Mayro & Rodrigo Lapena",
+     "Asir (Blood Groove & Kikis Remix)"
+    ],
+    [
+     2965,
+     "Mayro & Rodrigo Lapena",
+     "Asir (Blood Groove & Kikis Remix)"
+    ],
+    [
+     3005,
+     "Mayro & Rodrigo Lapena",
+     "Asir (Blood Groove & Kikis Remix)"
+    ],
+    [
+     3045,
+     "St Germain",
+     "Thank U Mum (K&f Edit)"
+    ],
+    [
+     3085,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3125,
+     "Kudbeu",
+     "Lost Chant"
+    ],
+    [
+     3165,
+     "Unknown Artist ‎",
+     "Materie Prima (Nanel002)"
+    ],
+    [
+     3205,
+     "RÜFÜS DU SOL",
+     "You Were Right"
+    ],
+    [
+     3245,
+     "Hot Tuneik",
+     "Circles of You (Sebastian Sellares Remix)"
+    ],
+    [
+     3285,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3325,
+     "Hot Tuneik",
+     "Circles of You (Sebastian Sellares Remix)"
+    ],
+    [
+     3365,
+     "Hot Tuneik",
+     "Circles of You (Sebastian Sellares Remix)"
+    ],
+    [
+     3405,
+     "Hot Tuneik",
+     "Circles of You (Sebastian Sellares Remix)"
+    ],
+    [
+     3445,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     3485,
+     "Hot Tuneik",
+     "Circles of You (Sebastian Sellares Remix)"
+    ],
+    [
+     3525,
+     "DJKE",
+     "Die Ritch (Kasper Remix)"
+    ],
+    [
+     3565,
+     "Hot Tuneik",
+     "Circles of You (Sebastian Sellares Remix)"
+    ],
+    [
+     3605,
+     "Yahra",
+     "Fillmore"
+    ],
+    [
+     3645,
+     "Yahra",
+     "Fillmore"
+    ],
+    [
+     3685,
+     "Rafael & Millero",
+     "Say That"
+    ],
+    [
+     3725,
+     "Yahra",
+     "Fillmore"
+    ],
+    [
+     3765,
+     "Jayded",
+     "Epilogue"
+    ],
+    [
+     3805,
+     "Ninetoes",
+     "Finder (Carl Cox Remix Edit)"
+    ],
+    [
+     3845,
+     "Ninetoes",
+     "Finder (Carl Cox Remix Edit)"
+    ],
+    [
+     3885,
+     "BLR & POOK",
+     "Taj (Extended Mix)"
+    ],
+    [
+     3925,
+     "Yahra",
+     "Fillmore"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 40.3
+}
