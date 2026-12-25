@@ -1,0 +1,490 @@
+{
+ "ep": 215,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    665,
+    905,
+    1225,
+    1465,
+    1865,
+    2105,
+    2425,
+    2705,
+    2905,
+    3105,
+    3345
+   ],
+   "ok": 12,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Moloko",
+     "Sing It Back (Herbert's Tasteful Dub)"
+    ],
+    [
+     45,
+     "Darksidevinyl & Rancido",
+     "Omega"
+    ],
+    [
+     85,
+     "Arctic deep",
+     "Somewhere In Between (Nostalgic Mix)"
+    ],
+    [
+     125,
+     "Darksidevinyl & Rancido",
+     "Omega"
+    ],
+    [
+     165,
+     "Darksidevinyl & Rancido",
+     "Omega"
+    ],
+    [
+     205,
+     "Odagled",
+     "Delfos"
+    ],
+    [
+     245,
+     "Kungs & Cookin' On 3 Burners",
+     "This Girl"
+    ],
+    [
+     285,
+     "Sean & Dee",
+     "Game Of Thrones Theme (Reinterpretation Mix)"
+    ],
+    [
+     325,
+     "Tonic Walter",
+     "Into The Night"
+    ],
+    [
+     365,
+     "Wein",
+     "Happiness"
+    ],
+    [
+     405,
+     "Moshu & Mihai V",
+     "Shakedown & Boogie"
+    ],
+    [
+     445,
+     "Wein",
+     "Happiness"
+    ],
+    [
+     485,
+     "Wein",
+     "Happiness"
+    ],
+    [
+     525,
+     "Wein",
+     "Happiness"
+    ],
+    [
+     565,
+     "Tonic Walter",
+     "Into The Night"
+    ],
+    [
+     605,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     645,
+     "DJ Chus",
+     "Amapola"
+    ],
+    [
+     685,
+     "Röyksopp",
+     "How the Flowers Grow (feat. Pixx) [Jan Blomqvist Remix]"
+    ],
+    [
+     725,
+     "Röyksopp",
+     "How the Flowers Grow (feat. Pixx) [Jan Blomqvist Remix]"
+    ],
+    [
+     765,
+     "Röyksopp",
+     "How the Flowers Grow (feat. Pixx) [Jan Blomqvist Remix]"
+    ],
+    [
+     805,
+     "Röyksopp",
+     "How the Flowers Grow (feat. Pixx) [Jan Blomqvist Remix]"
+    ],
+    [
+     845,
+     "Röyksopp",
+     "How the Flowers Grow (feat. Pixx) [Jan Blomqvist Remix]"
+    ],
+    [
+     885,
+     "Röyksopp",
+     "How the Flowers Grow (feat. Pixx) [Jan Blomqvist Remix]"
+    ],
+    [
+     925,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     965,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     1005,
+     "Dua Lipa",
+     "Training Season"
+    ],
+    [
+     1045,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     1085,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     1125,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     1165,
+     "Tali Muss & Bondarev",
+     "Algorythm"
+    ],
+    [
+     1205,
+     "Djuma Soundsystem",
+     "Les Djinns (Trentemoeller Remix)"
+    ],
+    [
+     1245,
+     "Kimman",
+     "Hyperloop"
+    ],
+    [
+     1325,
+     "Kimman",
+     "Hyperloop"
+    ],
+    [
+     1365,
+     "Kimman",
+     "Hyperloop"
+    ],
+    [
+     1405,
+     "MC-ITTO Dj",
+     "Fujiyamos rmx"
+    ],
+    [
+     1445,
+     "Kimman",
+     "Hyperloop"
+    ],
+    [
+     1485,
+     "Van Bellen",
+     "Let Me Take You (On a Journey) [Sébastien Léger Remix]"
+    ],
+    [
+     1525,
+     "Lucius Young",
+     "Tiempo (Mondragon Remix)"
+    ],
+    [
+     1565,
+     "Lucius Young",
+     "Tiempo (Mondragon Remix)"
+    ],
+    [
+     1605,
+     "Eryon Flux",
+     "Signals cross in open air"
+    ],
+    [
+     1645,
+     "Bob Sinclar & Matia Bazar",
+     "Ti Sento (feat. Antonella Ruggiero)"
+    ],
+    [
+     1685,
+     "Van Bellen",
+     "Let Me Take You (On a Journey) [Sébastien Léger Remix]"
+    ],
+    [
+     1725,
+     "Van Bellen",
+     "Let Me Take You (On a Journey) [Sébastien Léger Remix]"
+    ],
+    [
+     1765,
+     "Van Bellen",
+     "Let Me Take You (On a Journey) [Sébastien Léger Remix]"
+    ],
+    [
+     1805,
+     "Lucius Young",
+     "Tiempo (Mondragon Remix)"
+    ],
+    [
+     1845,
+     "Lucius Young",
+     "Tiempo (Mondragon Remix)"
+    ],
+    [
+     1885,
+     "Pavel Petrov & Rafael Cerato",
+     "Reflections"
+    ],
+    [
+     1925,
+     "The Weeknd",
+     "Take My Breath (Instrumental)"
+    ],
+    [
+     1965,
+     "Pavel Petrov & Rafael Cerato",
+     "Reflections"
+    ],
+    [
+     2005,
+     "Pavel Petrov & Rafael Cerato",
+     "Reflections"
+    ],
+    [
+     2045,
+     "Pavel Petrov & Rafael Cerato",
+     "Reflections"
+    ],
+    [
+     2085,
+     "Pavel Petrov & Rafael Cerato",
+     "Reflections"
+    ],
+    [
+     2125,
+     "MPathy & Kadhem",
+     "Widder (Cary Crank Remix)"
+    ],
+    [
+     2165,
+     "Wehbba",
+     "Backlash"
+    ],
+    [
+     2205,
+     "MPathy & Kadhem",
+     "Widder (Cary Crank Remix)"
+    ],
+    [
+     2245,
+     "Wehbba",
+     "Backlash"
+    ],
+    [
+     2285,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     2325,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     2365,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     2405,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     2445,
+     "Levasseur",
+     "Dopamine"
+    ],
+    [
+     2485,
+     "Levasseur",
+     "Dopamine"
+    ],
+    [
+     2525,
+     "Levasseur",
+     "Dopamine"
+    ],
+    [
+     2565,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     2605,
+     "Jack Back",
+     "Survivor (Extended Mix)"
+    ],
+    [
+     2645,
+     "Jack Back",
+     "Survivor (Extended Mix)"
+    ],
+    [
+     2685,
+     "DJ Dax",
+     "Forever With Us"
+    ],
+    [
+     2725,
+     "Aalson",
+     "Machine's Reality"
+    ],
+    [
+     2765,
+     "Zoé",
+     "Hielo"
+    ],
+    [
+     2805,
+     "Aalson",
+     "Machine's Reality"
+    ],
+    [
+     2845,
+     "Aalson",
+     "Machine's Reality"
+    ],
+    [
+     2885,
+     "mostafa ryad",
+     "Five Years Celebration, Pt. 3"
+    ],
+    [
+     2925,
+     "mostafa ryad",
+     "Five Years Celebration, Pt. 3"
+    ],
+    [
+     2965,
+     "mostafa ryad",
+     "Five Years Celebration, Pt. 3"
+    ],
+    [
+     3005,
+     "mostafa ryad",
+     "Five Years Celebration, Pt. 3"
+    ],
+    [
+     3045,
+     "mostafa ryad",
+     "Five Years Celebration, Pt. 3"
+    ],
+    [
+     3085,
+     "mostafa ryad",
+     "Five Years Celebration, Pt. 3"
+    ],
+    [
+     3125,
+     "Graumann",
+     "Design"
+    ],
+    [
+     3165,
+     "Graumann",
+     "Design"
+    ],
+    [
+     3205,
+     "Graumann",
+     "Design"
+    ],
+    [
+     3245,
+     "Graumann",
+     "Design"
+    ],
+    [
+     3285,
+     "Syncom Data",
+     "Ekstasis"
+    ],
+    [
+     3325,
+     "Graumann",
+     "Design"
+    ],
+    [
+     3365,
+     "Th3 Oth3r, Leo Ferro & Space Food",
+     "Spiral (Space Food Remix)"
+    ],
+    [
+     3405,
+     "Th3 Oth3r, Leo Ferro & Space Food",
+     "Spiral (Space Food Remix)"
+    ],
+    [
+     3445,
+     "Th3 Oth3r, Leo Ferro & Space Food",
+     "Spiral (Space Food Remix)"
+    ],
+    [
+     3485,
+     "Double 99",
+     "RIP Groove (Mixed)"
+    ],
+    [
+     3525,
+     "Th3 Oth3r, Leo Ferro & Space Food",
+     "Spiral (Space Food Remix)"
+    ],
+    [
+     3565,
+     "úlvur",
+     "Call of the Ancient"
+    ],
+    [
+     3605,
+     "David Amo, Julio Navas & Mar-T",
+     "People from Ibiza (Main Floor Mix)"
+    ],
+    [
+     3645,
+     "Smol",
+     "Groove City"
+    ],
+    [
+     3685,
+     "Th3 Oth3r, Leo Ferro & Space Food",
+     "Spiral (Space Food Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 42.0
+}

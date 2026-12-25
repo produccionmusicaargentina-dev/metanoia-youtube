@@ -1,0 +1,959 @@
+{
+ "ep": 218,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    265,
+    505,
+    705,
+    1025,
+    1265,
+    1505,
+    1745,
+    2065,
+    2505,
+    2745,
+    3025,
+    3265
+   ],
+   "ok": 12,
+   "n": 13,
+   "escuchado": [
+    [
+     45,
+     "REBRN",
+     "Space Trip"
+    ],
+    [
+     85,
+     "REBRN",
+     "Space Trip"
+    ],
+    [
+     125,
+     "REBRN",
+     "Space Trip"
+    ],
+    [
+     165,
+     "REBRN",
+     "Space Trip"
+    ],
+    [
+     205,
+     "REBRN",
+     "Space Trip"
+    ],
+    [
+     245,
+     "REBRN",
+     "Space Trip"
+    ],
+    [
+     285,
+     "Leghet",
+     "Lions Inside (Malandra Jr. Remix)"
+    ],
+    [
+     325,
+     "Leghet",
+     "Lions Inside (Malandra Jr. Remix)"
+    ],
+    [
+     365,
+     "Leghet",
+     "Lions Inside (Malandra Jr. Remix)"
+    ],
+    [
+     405,
+     "Leghet",
+     "Lions Inside (Malandra Jr. Remix)"
+    ],
+    [
+     445,
+     "Leghet",
+     "Lions Inside (Malandra Jr. Remix)"
+    ],
+    [
+     485,
+     "Leghet",
+     "Lions Inside (Malandra Jr. Remix)"
+    ],
+    [
+     525,
+     "Moonglass & High Minds",
+     "Abstract"
+    ],
+    [
+     565,
+     "Moonglass & High Minds",
+     "Abstract"
+    ],
+    [
+     605,
+     "Moonglass & High Minds",
+     "Abstract"
+    ],
+    [
+     645,
+     "Housenatic",
+     "Follow The Light"
+    ],
+    [
+     685,
+     "Moonglass & High Minds",
+     "Abstract"
+    ],
+    [
+     725,
+     "Einmusik & Richard Judge",
+     "I'll Follow (Edit)"
+    ],
+    [
+     765,
+     "Christian Bloch",
+     "Mars"
+    ],
+    [
+     805,
+     "Einmusik & Richard Judge",
+     "I'll Follow (Edit)"
+    ],
+    [
+     845,
+     "Christian Bloch",
+     "Mars"
+    ],
+    [
+     885,
+     "Einmusik & Richard Judge",
+     "I'll Follow (Edit)"
+    ],
+    [
+     925,
+     "Einmusik & Richard Judge",
+     "I'll Follow (Edit)"
+    ],
+    [
+     965,
+     "Einmusik & Richard Judge",
+     "I'll Follow (Edit)"
+    ],
+    [
+     1005,
+     "Einmusik & Richard Judge",
+     "I'll Follow (Edit)"
+    ],
+    [
+     1045,
+     "Cosmic Gate & Andy Duguid",
+     "It's Simple (Wym466)"
+    ],
+    [
+     1085,
+     "Cosmic Gate & Andy Duguid",
+     "It's Simple (Wym466)"
+    ],
+    [
+     1125,
+     "Cosmic Gate & Andy Duguid",
+     "It's Simple (Wym466)"
+    ],
+    [
+     1165,
+     "Cosmic Gate & Andy Duguid",
+     "It's Simple (Wym466)"
+    ],
+    [
+     1205,
+     "Cosmic Gate & Andy Duguid",
+     "It's Simple (Wym466)"
+    ],
+    [
+     1245,
+     "Cosmic Gate & Andy Duguid",
+     "It's Simple (Wym466)"
+    ],
+    [
+     1285,
+     "Zafrir",
+     "Gate"
+    ],
+    [
+     1325,
+     "Zafrir",
+     "Gate"
+    ],
+    [
+     1365,
+     "Volière",
+     "A Madame Cottin"
+    ],
+    [
+     1405,
+     "Dayvi & Victor Cardenas",
+     "Baila Conmigo (feat. Kelly Ruiz) [Benny Benassi & BB Team Remix]"
+    ],
+    [
+     1445,
+     "Zafrir",
+     "Gate"
+    ],
+    [
+     1485,
+     "Zafrir",
+     "Gate"
+    ],
+    [
+     1525,
+     "sancha",
+     "Mistery"
+    ],
+    [
+     1565,
+     "sancha",
+     "Mistery"
+    ],
+    [
+     1605,
+     "sancha",
+     "Mistery"
+    ],
+    [
+     1645,
+     "sancha",
+     "Mistery"
+    ],
+    [
+     1685,
+     "Solid Spark",
+     "High Times"
+    ],
+    [
+     1725,
+     "sancha",
+     "Mistery"
+    ],
+    [
+     1765,
+     "Andrewboy",
+     "Journey (Mixed)"
+    ],
+    [
+     1805,
+     "Disco-Voyage & US-Global Deejays",
+     "Dance Fx"
+    ],
+    [
+     1845,
+     "Eric Smax & Terri B!",
+     "Must Be the Music (Club Mix)"
+    ],
+    [
+     1885,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     1925,
+     "Andrewboy",
+     "Journey (Mixed)"
+    ],
+    [
+     1965,
+     "Andrewboy",
+     "Journey (Mixed)"
+    ],
+    [
+     2005,
+     "Syncom Data",
+     "Ekstasis"
+    ],
+    [
+     2045,
+     "Jaceo",
+     "Ho-Up"
+    ],
+    [
+     2085,
+     "Lane 8",
+     "Rave"
+    ],
+    [
+     2125,
+     "Garji",
+     "Lights Off"
+    ],
+    [
+     2165,
+     "Mr ERDURAN",
+     "Analog Rain"
+    ],
+    [
+     2205,
+     "Lane 8",
+     "Rave"
+    ],
+    [
+     2245,
+     "Garji",
+     "Lights Off"
+    ],
+    [
+     2285,
+     "Lane 8",
+     "Rave"
+    ],
+    [
+     2325,
+     "Onlynumbers",
+     "Euphoric Night (feat. Lucie Hart)"
+    ],
+    [
+     2365,
+     "Noelia Blondes",
+     "Dark Voltage Tecno"
+    ],
+    [
+     2405,
+     "Babylene",
+     "My Man (Original Mix)"
+    ],
+    [
+     2445,
+     "Nosi",
+     "So Good"
+    ],
+    [
+     2485,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     2525,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     2565,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     2605,
+     "The DangerFeel Newbies",
+     "What Am I Here for? (Ndatl Vocal)"
+    ],
+    [
+     2645,
+     "DJ Sneak & Charlie Sputnik",
+     "Psycho Killer (Original Og Mix)"
+    ],
+    [
+     2685,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     2725,
+     "Emitr",
+     "Homologic (Gui Boratto Remix)"
+    ],
+    [
+     2765,
+     "Booka Shade & 8Kays",
+     "In White Rooms (2023 Remix)"
+    ],
+    [
+     2805,
+     "Booka Shade & 8Kays",
+     "In White Rooms (2023 Remix)"
+    ],
+    [
+     2845,
+     "Booka Shade & 8Kays",
+     "In White Rooms (2023 Remix)"
+    ],
+    [
+     2885,
+     "Booka Shade & 8Kays",
+     "In White Rooms (2023 Remix)"
+    ],
+    [
+     2925,
+     "Alex Progress",
+     "Stupid Impulse"
+    ],
+    [
+     2965,
+     "Volière",
+     "A Madame Cottin"
+    ],
+    [
+     3005,
+     "Booka Shade & 8Kays",
+     "In White Rooms (2023 Remix)"
+    ],
+    [
+     3045,
+     "Unique (CRO)",
+     "Arcade Paradise (Mixed) [Mixed]"
+    ],
+    [
+     3085,
+     "Unique (CRO)",
+     "Arcade Paradise (Mixed) [Mixed]"
+    ],
+    [
+     3125,
+     "Unique (CRO)",
+     "Arcade Paradise (Mixed) [Mixed]"
+    ],
+    [
+     3165,
+     "Unique (CRO)",
+     "Arcade Paradise (Mixed) [Mixed]"
+    ],
+    [
+     3205,
+     "Unique (CRO)",
+     "Arcade Paradise (Mixed) [Mixed]"
+    ],
+    [
+     3245,
+     "Unique (CRO)",
+     "Arcade Paradise (Mixed) [Mixed]"
+    ],
+    [
+     3285,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3325,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3365,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3405,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3445,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3485,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3525,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3565,
+     "Tomy Wahl",
+     "Sophia"
+    ],
+    [
+     3605,
+     "Tomy Wahl",
+     "Sophia"
+    ]
+   ]
+  },
+  {
+   "artist": "Lucas Ramos",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    825,
+    1185,
+    1785,
+    2185,
+    2425,
+    3025,
+    3265
+   ],
+   "ok": 9,
+   "n": 9,
+   "escuchado": [
+    [
+     5,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     45,
+     "HOPELE2",
+     "Why Not"
+    ],
+    [
+     85,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     125,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     165,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     205,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     245,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     285,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     325,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     365,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     405,
+     "GSEP & Rikki Sawyer",
+     "Love & Death"
+    ],
+    [
+     445,
+     "MAXXIM",
+     "Echoes"
+    ],
+    [
+     485,
+     "MAXXIM",
+     "Echoes"
+    ],
+    [
+     525,
+     "Angélique Kidjo",
+     "Agolo (Shimza Remix)"
+    ],
+    [
+     565,
+     "MAXXIM",
+     "Echoes"
+    ],
+    [
+     605,
+     "Aleksandar Pametar Djordjevic",
+     "Dark nights"
+    ],
+    [
+     645,
+     "Kilany M",
+     "Earth & People"
+    ],
+    [
+     685,
+     "Dua Lipa",
+     "New Rules (Freedo Remix)"
+    ],
+    [
+     725,
+     "Acidicloopz, Dlala Ceekai, Salga & METT4LIQ-151",
+     "Impumelelo (feat. Solo SA & Beekay Monalayzzar)"
+    ],
+    [
+     765,
+     "Robby Lovely",
+     "Orbital Groove"
+    ],
+    [
+     805,
+     "Qubiko",
+     "Desire"
+    ],
+    [
+     845,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     885,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     925,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     965,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     1005,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     1045,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     1085,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     1125,
+     "Ten Walls & Boy From Suburbs",
+     "Save Me"
+    ],
+    [
+     1165,
+     "Eli Nissan",
+     "Bambook"
+    ],
+    [
+     1205,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1245,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1285,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1325,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     1365,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1405,
+     "Soel",
+     "Persepolis"
+    ],
+    [
+     1445,
+     "Rameff & Cafe De Anatolia",
+     "Mithra"
+    ],
+    [
+     1485,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1525,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     1565,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1605,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1645,
+     "Alan Cerra",
+     "Coral"
+    ],
+    [
+     1685,
+     "Da Hool",
+     "Meet Her At The Love Parade (Dekova 2020 Rework)"
+    ],
+    [
+     1725,
+     "Alan Dixon",
+     "La Danza"
+    ],
+    [
+     1765,
+     "Allies for Everyone",
+     "Bunker (Jay Hill's Dreamy Tech Remix)"
+    ],
+    [
+     1805,
+     "Gonzalo Sacc & Rodrigo Lapena",
+     "Surrender"
+    ],
+    [
+     1845,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     1885,
+     "Gonzalo Sacc & Rodrigo Lapena",
+     "Surrender"
+    ],
+    [
+     1925,
+     "Gonzalo Sacc & Rodrigo Lapena",
+     "Surrender"
+    ],
+    [
+     1965,
+     "Gonzalo Sacc & Rodrigo Lapena",
+     "Surrender"
+    ],
+    [
+     2005,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     2045,
+     "Zimmie Gix",
+     "Absolute Chill"
+    ],
+    [
+     2085,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     2125,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     2165,
+     "Kudbeu",
+     "Lost Chant"
+    ],
+    [
+     2205,
+     "Meeting Molly",
+     "Outlaw (Not Demure Remix)"
+    ],
+    [
+     2245,
+     "Meeting Molly",
+     "Outlaw (Not Demure Remix)"
+    ],
+    [
+     2285,
+     "Meeting Molly",
+     "Outlaw (Not Demure Remix)"
+    ],
+    [
+     2325,
+     "Meeting Molly",
+     "Outlaw (Not Demure Remix)"
+    ],
+    [
+     2365,
+     "Meeting Molly",
+     "Outlaw (Not Demure Remix)"
+    ],
+    [
+     2405,
+     "Gaetano C & DePandis",
+     "Saw"
+    ],
+    [
+     2445,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2485,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2525,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2565,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2605,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2645,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2685,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2725,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2765,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2805,
+     "Kalletti Klub",
+     "Polarlicht (Drauf & Dran Remix)"
+    ],
+    [
+     2845,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2885,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2925,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     2965,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     3005,
+     "Mike Rish",
+     "Shoreditch Funk"
+    ],
+    [
+     3045,
+     "Gru V & Rockka",
+     "Closer (Vitaly Shturm Remix)"
+    ],
+    [
+     3085,
+     "Gru V & Rockka",
+     "Closer (Vitaly Shturm Remix)"
+    ],
+    [
+     3125,
+     "Gru V & Rockka",
+     "Closer (Vitaly Shturm Remix)"
+    ],
+    [
+     3165,
+     "Eryon Flux",
+     "Signals cross in open air"
+    ],
+    [
+     3205,
+     "Gru V & Rockka",
+     "Closer (Vitaly Shturm Remix)"
+    ],
+    [
+     3245,
+     "Saint Etienne",
+     "Hug My Soul (Sure Is Pure Mix)"
+    ],
+    [
+     3285,
+     "Oliver & Tom",
+     "Tokyo"
+    ],
+    [
+     3325,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     3365,
+     "Alan Dixon",
+     "La Danza"
+    ],
+    [
+     3405,
+     "Oliver & Tom",
+     "Tokyo"
+    ],
+    [
+     3445,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     3485,
+     "Oliver & Tom",
+     "Tokyo"
+    ],
+    [
+     3525,
+     "Caitto & Nico Servidio DJ",
+     "Café Con Ron"
+    ],
+    [
+     3565,
+     "Rhythm&Soul",
+     "1998"
+    ],
+    [
+     3605,
+     "Caitto & Nico Servidio DJ",
+     "Café Con Ron"
+    ],
+    [
+     3645,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 79.6
+}
