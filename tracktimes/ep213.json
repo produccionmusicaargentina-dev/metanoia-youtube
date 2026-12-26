@@ -1,0 +1,477 @@
+{
+ "ep": 213,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Cesar Herresuelo",
+   "start": 0,
+   "times": [
+    0,
+    665,
+    965,
+    1265,
+    1585,
+    1905,
+    2105,
+    2585,
+    3025,
+    3185
+   ],
+   "ok": 9,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     45,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     85,
+     "Luch",
+     "UH HUH"
+    ],
+    [
+     125,
+     "Alan Cerra",
+     "Leap of Faith (Tonaco Remix)"
+    ],
+    [
+     165,
+     "Swedish House Mafia",
+     "One (Your Name) [feat. Pharrell] [Lilian Bilotta & Mott Remix] [Mixed]"
+    ],
+    [
+     205,
+     "Alexandro Korzh",
+     "Night Life"
+    ],
+    [
+     245,
+     "Alan Cerra",
+     "Leap of Faith (Tonaco Remix)"
+    ],
+    [
+     285,
+     "Rino(IO)DJ",
+     "Cantaloop"
+    ],
+    [
+     325,
+     "Alan Cerra",
+     "Leap of Faith (Tonaco Remix)"
+    ],
+    [
+     365,
+     "Merlzar, Dustinho & EnoSoul",
+     "I Miss You (feat. Brandon Dhludhlu)"
+    ],
+    [
+     405,
+     "Alan Cerra",
+     "Leap of Faith (Tonaco Remix)"
+    ],
+    [
+     445,
+     "Enrico Sangiuliano",
+     "Astral Projection"
+    ],
+    [
+     485,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     525,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     565,
+     "VAIKON MUZYKA",
+     "Planetary Curvature"
+    ],
+    [
+     605,
+     "VAIKON MUZYKA",
+     "Planetary Curvature"
+    ],
+    [
+     645,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     685,
+     "Mike Koglin",
+     "The Silence (GMJ & Matter Remix)"
+    ],
+    [
+     725,
+     "Marco & Tarma",
+     "No Body"
+    ],
+    [
+     765,
+     "SOD",
+     "Cold Ones"
+    ],
+    [
+     805,
+     "Vibe Killers & Marie Berson",
+     "Let's Groove"
+    ],
+    [
+     845,
+     "The Jargons & ZuluMafia",
+     "Sinday"
+    ],
+    [
+     885,
+     "Dave Storm",
+     "Happy Endz (Deep Inc Remix)"
+    ],
+    [
+     925,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     965,
+     "Brav0",
+     "Habits (Stay High) (Cover Version)"
+    ],
+    [
+     1005,
+     "Vibe Killers & Marie Berson",
+     "Let's Groove"
+    ],
+    [
+     1045,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     1085,
+     "Bombay Traffic",
+     "Soul Brother (Superlover Remix)"
+    ],
+    [
+     1125,
+     "Allies for Everyone",
+     "Bunker (Jay Hill's Dreamy Tech Remix)"
+    ],
+    [
+     1165,
+     "Vibe Killers & Marie Berson",
+     "Let's Groove"
+    ],
+    [
+     1205,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     1245,
+     "Loquace",
+     "Back Again"
+    ],
+    [
+     1285,
+     "Ivan Aliaga",
+     "Blue Shade (EMPHI Remix)"
+    ],
+    [
+     1325,
+     "Ivan Aliaga",
+     "Blue Shade (EMPHI Remix)"
+    ],
+    [
+     1365,
+     "Dj Saturn",
+     "Cheri Cheri Lady (Melodic House)"
+    ],
+    [
+     1405,
+     "Ivan Aliaga",
+     "Blue Shade (EMPHI Remix)"
+    ],
+    [
+     1445,
+     "Ivan Aliaga",
+     "Blue Shade (EMPHI Remix)"
+    ],
+    [
+     1485,
+     "Gussy",
+     "Take It All"
+    ],
+    [
+     1525,
+     "Unknown Artist ‎",
+     "Materie Prima (Nanel002)"
+    ],
+    [
+     1565,
+     "Gasho & Maxi Raffone",
+     "Good News (Original)"
+    ],
+    [
+     1605,
+     "Taylan",
+     "Sin (Yonsh Remix)"
+    ],
+    [
+     1645,
+     "Taylan",
+     "Sin (Yonsh Remix)"
+    ],
+    [
+     1685,
+     "Taylan",
+     "Sin (Yonsh Remix)"
+    ],
+    [
+     1725,
+     "Taylan",
+     "Sin (Yonsh Remix)"
+    ],
+    [
+     1765,
+     "Taylan",
+     "Sin (Yonsh Remix)"
+    ],
+    [
+     1805,
+     "Taylan",
+     "Sin (Yonsh Remix)"
+    ],
+    [
+     1845,
+     "Music in the Desert",
+     "Solarae"
+    ],
+    [
+     1885,
+     "Alan Dixon",
+     "La Danza"
+    ],
+    [
+     1925,
+     "Luis Damora",
+     "Messio"
+    ],
+    [
+     1965,
+     "Luis Damora",
+     "Messio"
+    ],
+    [
+     2005,
+     "Luis Damora",
+     "Messio"
+    ],
+    [
+     2045,
+     "Luis Damora",
+     "Messio"
+    ],
+    [
+     2085,
+     "Luis Damora",
+     "Messio"
+    ],
+    [
+     2125,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2165,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2205,
+     "Santiago Luna",
+     "Free"
+    ],
+    [
+     2245,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2285,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2325,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2365,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2405,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2445,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2485,
+     "Sudhaus & The Wash",
+     "Spectron (DJ Ruby Remix)"
+    ],
+    [
+     2525,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     2565,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     2605,
+     "Hobin Rude",
+     "Bliss & Sorrow"
+    ],
+    [
+     2645,
+     "Hobin Rude",
+     "Bliss & Sorrow"
+    ],
+    [
+     2685,
+     "Hobin Rude",
+     "Bliss & Sorrow"
+    ],
+    [
+     2725,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     2765,
+     "Louie Vega & Jay 'Sinister' Sealee",
+     "Diamond Life (feat. Julie McKnight) [Dance Ritual Mix]"
+    ],
+    [
+     2805,
+     "Kudbeu",
+     "Give Me Love"
+    ],
+    [
+     2845,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     2885,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     2925,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     2965,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     3005,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     3045,
+     "Kebin van Reeken",
+     "Hypnotize"
+    ],
+    [
+     3085,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     3125,
+     "Jan Kost",
+     "Get Dumb"
+    ],
+    [
+     3165,
+     "Kebin van Reeken",
+     "Hypnotize"
+    ],
+    [
+     3205,
+     "Bondarev & Metranome",
+     "Digital Karma"
+    ],
+    [
+     3245,
+     "Bondarev & Metranome",
+     "Digital Karma"
+    ],
+    [
+     3285,
+     "Bondarev & Metranome",
+     "Digital Karma"
+    ],
+    [
+     3325,
+     "RÜFÜS DU SOL",
+     "Innerbloom (Radio Edit)"
+    ],
+    [
+     3365,
+     "Bondarev & Metranome",
+     "Digital Karma"
+    ],
+    [
+     3405,
+     "Bondarev & Metranome",
+     "Digital Karma"
+    ],
+    [
+     3445,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3485,
+     "Bondarev & Metranome",
+     "Digital Karma"
+    ],
+    [
+     3525,
+     "Weir",
+     "Innerbloom (feat. Tanner Fruit & Cassie Wilson)"
+    ],
+    [
+     3565,
+     "Gorje Hewek, Makebo & Amonita",
+     "Never Been"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 40.0
+}

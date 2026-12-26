@@ -1,0 +1,966 @@
+{
+ "ep": 214,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Recuero",
+   "start": 0,
+   "times": [
+    0,
+    392,
+    785,
+    1065,
+    1465,
+    1765,
+    2065,
+    2385,
+    2825,
+    3225,
+    3865
+   ],
+   "ok": 9,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     45,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     85,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     125,
+     "Donatello",
+     "Indigo (Extended Mix)"
+    ],
+    [
+     165,
+     "Donatello",
+     "Indigo (Extended Mix)"
+    ],
+    [
+     205,
+     "Donatello",
+     "Indigo (Extended Mix)"
+    ],
+    [
+     245,
+     "ParanoidSocialCollective",
+     "Ambient Sunday #3"
+    ],
+    [
+     285,
+     "Donatello",
+     "Indigo (Extended Mix)"
+    ],
+    [
+     325,
+     "Donatello",
+     "Indigo (Extended Mix)"
+    ],
+    [
+     365,
+     "Donatello",
+     "Indigo (Extended Mix)"
+    ],
+    [
+     405,
+     "OFFAIAH",
+     "Trouble"
+    ],
+    [
+     445,
+     "Block & Crown",
+     "Betty Davis"
+    ],
+    [
+     485,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     525,
+     "Solo Thato",
+     "Someday"
+    ],
+    [
+     605,
+     "kadocanz",
+     "ANXİETY KADOCANZ REMİX"
+    ],
+    [
+     645,
+     "Ohmme",
+     "Little Helper 341-5"
+    ],
+    [
+     685,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     725,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     765,
+     "Dave Storm",
+     "Happy Endz (Deep Inc Remix)"
+    ],
+    [
+     805,
+     "Recuero",
+     "Amanecer (Christ Malvin Remix)"
+    ],
+    [
+     845,
+     "Recuero",
+     "Amanecer (Christ Malvin Remix)"
+    ],
+    [
+     885,
+     "Maae",
+     "The Man"
+    ],
+    [
+     925,
+     "Recuero",
+     "Amanecer (Christ Malvin Remix)"
+    ],
+    [
+     965,
+     "Recuero",
+     "Amanecer (Christ Malvin Remix)"
+    ],
+    [
+     1005,
+     "Recuero",
+     "Amanecer (Christ Malvin Remix)"
+    ],
+    [
+     1045,
+     "Recuero",
+     "Amanecer (Christ Malvin Remix)"
+    ],
+    [
+     1085,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1125,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1165,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1205,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1245,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1285,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1325,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1365,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1405,
+     "Valeria Petz",
+     "Meraki (Arbey González Remix)"
+    ],
+    [
+     1445,
+     "Simon Vuarambon",
+     "Grey Area (Josh Wink vs. Simon Vuarambon)"
+    ],
+    [
+     1485,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     1525,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     1565,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     1605,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     1645,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     1685,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     1725,
+     "Solique & Ivory (IT)",
+     "Burn Through"
+    ],
+    [
+     2085,
+     "Recuero",
+     "Crossed Horizon"
+    ],
+    [
+     2125,
+     "The Motels",
+     "Suddenly Last Summer"
+    ],
+    [
+     2165,
+     "Recuero",
+     "Crossed Horizon"
+    ],
+    [
+     2205,
+     "Recuero",
+     "Crossed Horizon"
+    ],
+    [
+     2245,
+     "Recuero",
+     "Crossed Horizon"
+    ],
+    [
+     2285,
+     "Recuero",
+     "Crossed Horizon"
+    ],
+    [
+     2325,
+     "Ohmme",
+     "Excess (Original Mix)"
+    ],
+    [
+     2365,
+     "Artemis Glance",
+     "Earth Dreams"
+    ],
+    [
+     2405,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2445,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2485,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2525,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2565,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2605,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2645,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2685,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2725,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2765,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2805,
+     "BLOND:ISH & KeeQ",
+     "Remember Me (feat. Tamara Blessa)"
+    ],
+    [
+     2845,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     2885,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     2925,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     2965,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     3005,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     3045,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     3085,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     3125,
+     "Zakes Bantwini & Kasango",
+     "Osama"
+    ],
+    [
+     3165,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     3205,
+     "Tommy Vercetti",
+     "Pressure Drop"
+    ],
+    [
+     3245,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3285,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3325,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3365,
+     "Acill Djoxs",
+     "DJ I WANA FEEL LIKE MELODY PAP RANDOM Dj Trabas Selow+Reverb"
+    ],
+    [
+     3405,
+     "Acill Djoxs",
+     "DJ I WANA FEEL LIKE MELODY PAP RANDOM Dj Trabas Selow+Reverb"
+    ],
+    [
+     3445,
+     "Ezel",
+     "You Got Worked (feat. Mateo Senolia) [Casamena Stripped Remix]"
+    ],
+    [
+     3485,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3525,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3565,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3605,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3645,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     3685,
+     "Mariano Mellino",
+     "Moments of My Life (feat. Violeta Reynal)"
+    ],
+    [
+     3725,
+     "Mariano Mellino",
+     "Moments of My Life (feat. Violeta Reynal)"
+    ],
+    [
+     3765,
+     "Astral Dune",
+     "Electric Driftrix"
+    ],
+    [
+     3805,
+     "Mariano Mellino",
+     "Moments of My Life (feat. Violeta Reynal)"
+    ],
+    [
+     3845,
+     "Mariano Mellino",
+     "Moments of My Life (feat. Violeta Reynal)"
+    ],
+    [
+     3885,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     3925,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     3965,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4005,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4045,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4085,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4125,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4165,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4205,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4245,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ],
+    [
+     4285,
+     "Eelke Kleijn & Lee Cabrera",
+     "Self Control (Eelke Kleijn 12au Cosmic Aeroplane Mix)"
+    ]
+   ]
+  },
+  {
+   "artist": "COME TO ME",
+   "start": 0,
+   "times": [
+    0,
+    265,
+    545,
+    785,
+    1025,
+    1265,
+    1585,
+    1745,
+    2005,
+    2265,
+    2545,
+    2745,
+    3060
+   ],
+   "ok": 11,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     45,
+     "Hunter/Game & Hollt",
+     "Closure"
+    ],
+    [
+     85,
+     "Hunter/Game & Hollt",
+     "Closure"
+    ],
+    [
+     125,
+     "Hunter/Game & Hollt",
+     "Closure"
+    ],
+    [
+     165,
+     "Hunter/Game & Hollt",
+     "Closure"
+    ],
+    [
+     205,
+     "Hunter/Game & Hollt",
+     "Closure"
+    ],
+    [
+     245,
+     "Hunter/Game & Hollt",
+     "Closure"
+    ],
+    [
+     285,
+     "Paul Anthonee",
+     "We Are the Machines"
+    ],
+    [
+     325,
+     "Paul Anthonee",
+     "We Are the Machines"
+    ],
+    [
+     365,
+     "Paul Anthonee",
+     "We Are the Machines"
+    ],
+    [
+     405,
+     "Dj. Nico's 2.0",
+     "Máximo Voltaje 04D"
+    ],
+    [
+     445,
+     "Paul Anthonee",
+     "We Are the Machines"
+    ],
+    [
+     485,
+     "Paul Anthonee",
+     "We Are the Machines"
+    ],
+    [
+     525,
+     "Paul Anthonee",
+     "We Are the Machines"
+    ],
+    [
+     565,
+     "Final Request",
+     "All I Wanna Know Is"
+    ],
+    [
+     605,
+     "Final Request",
+     "All I Wanna Know Is"
+    ],
+    [
+     645,
+     "Final Request",
+     "All I Wanna Know Is"
+    ],
+    [
+     685,
+     "Final Request",
+     "All I Wanna Know Is"
+    ],
+    [
+     725,
+     "Final Request",
+     "All I Wanna Know Is"
+    ],
+    [
+     765,
+     "Final Request",
+     "All I Wanna Know Is"
+    ],
+    [
+     805,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     845,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     885,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     925,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     965,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     1005,
+     "Bigfett",
+     "Overload"
+    ],
+    [
+     1045,
+     "Thodoris Triantafillou",
+     "The Sun the Stars"
+    ],
+    [
+     1085,
+     "Thodoris Triantafillou",
+     "The Sun the Stars"
+    ],
+    [
+     1125,
+     "Thodoris Triantafillou",
+     "The Sun the Stars"
+    ],
+    [
+     1165,
+     "Thodoris Triantafillou",
+     "The Sun the Stars"
+    ],
+    [
+     1205,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     1245,
+     "Thodoris Triantafillou",
+     "The Sun the Stars"
+    ],
+    [
+     1285,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     1325,
+     "NM",
+     "Home"
+    ],
+    [
+     1365,
+     "Rjz King",
+     "MIKITO"
+    ],
+    [
+     1405,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     1445,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     1485,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     1525,
+     "DJ JOSE GARCIA HERNANDEZ",
+     "France in Trance"
+    ],
+    [
+     1565,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     1605,
+     "Sascha Braemer",
+     "Geiger (19:26 Remix)"
+    ],
+    [
+     1645,
+     "Sascha Braemer",
+     "Geiger (19:26 Remix)"
+    ],
+    [
+     1685,
+     "Osman Solis",
+     "All Electric"
+    ],
+    [
+     1725,
+     "Sascha Braemer",
+     "Geiger (19:26 Remix)"
+    ],
+    [
+     1765,
+     "Fatum & Bigfett",
+     "Evolve"
+    ],
+    [
+     1805,
+     "Fatum & Bigfett",
+     "Evolve"
+    ],
+    [
+     1845,
+     "Fatum & Bigfett",
+     "Evolve"
+    ],
+    [
+     1885,
+     "Fatum & Bigfett",
+     "Evolve"
+    ],
+    [
+     1925,
+     "Fatum & Bigfett",
+     "Evolve"
+    ],
+    [
+     1965,
+     "Fatum & Bigfett",
+     "Evolve"
+    ],
+    [
+     2005,
+     "Mood II Swing",
+     "All Night Long"
+    ],
+    [
+     2045,
+     "mostafa ryad",
+     "Part 9"
+    ],
+    [
+     2085,
+     "mostafa ryad",
+     "Part 9"
+    ],
+    [
+     2125,
+     "mostafa ryad",
+     "Part 9"
+    ],
+    [
+     2165,
+     "David Guetta, Anne-Marie & Coi Leray",
+     "Baby Don't Hurt Me (Sofi Tukker Remix)"
+    ],
+    [
+     2205,
+     "mostafa ryad",
+     "Part 9"
+    ],
+    [
+     2245,
+     "Chaluz",
+     "Life"
+    ],
+    [
+     2285,
+     "Moeaike",
+     "Propagation"
+    ],
+    [
+     2325,
+     "Moeaike",
+     "Propagation"
+    ],
+    [
+     2365,
+     "Lissat & Voltaxx & Marc Fisher",
+     "Groovejet (Lissat & Voltaxx vs. Marc Fisher) [Andrey Exx & Fomichev Radio Edit]"
+    ],
+    [
+     2405,
+     "Moeaike",
+     "Propagation"
+    ],
+    [
+     2445,
+     "Moeaike",
+     "Propagation"
+    ],
+    [
+     2485,
+     "Golden Boy with Miss Kittin",
+     "Rippin Kittin"
+    ],
+    [
+     2525,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     2565,
+     "Mariz & Fabian B.",
+     "Resilience"
+    ],
+    [
+     2605,
+     "Mariz & Fabian B.",
+     "Resilience"
+    ],
+    [
+     2645,
+     "Mariz & Fabian B.",
+     "Resilience"
+    ],
+    [
+     2685,
+     "Mariz & Fabian B.",
+     "Resilience"
+    ],
+    [
+     2725,
+     "Mariz & Fabian B.",
+     "Resilience"
+    ],
+    [
+     2765,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     2805,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     2845,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     2885,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     2925,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     2965,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     3005,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     3045,
+     "Abuk & GESPONA",
+     "Komenko"
+    ],
+    [
+     3085,
+     "Baime",
+     "Machine"
+    ],
+    [
+     3125,
+     "Baime",
+     "Machine"
+    ],
+    [
+     3165,
+     "Baime",
+     "Machine"
+    ],
+    [
+     3205,
+     "Baime",
+     "Machine"
+    ],
+    [
+     3245,
+     "Baime",
+     "Machine"
+    ],
+    [
+     3285,
+     "Baime",
+     "Machine"
+    ],
+    [
+     3325,
+     "Dylhen",
+     "Wanderlust"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 88.6
+}
