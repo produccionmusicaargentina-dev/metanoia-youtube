@@ -1,0 +1,881 @@
+{
+ "ep": 209,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    665,
+    985,
+    1305,
+    1545,
+    1745,
+    1945,
+    2265,
+    2625,
+    2905,
+    3305
+   ],
+   "ok": 12,
+   "n": 12,
+   "escuchado": [
+    [
+     45,
+     "The Weeknd",
+     "Take My Breath (Instrumental)"
+    ],
+    [
+     85,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     125,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     165,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     205,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     245,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     285,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     325,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     365,
+     "Paradoks",
+     "Always"
+    ],
+    [
+     405,
+     "Space Motion & Angel Sanchez",
+     "Moonlight (Space Motion Remix Radio Edit) [feat. MAGNUS]"
+    ],
+    [
+     445,
+     "Space Motion & Angel Sanchez",
+     "Moonlight (Space Motion Remix Radio Edit) [feat. MAGNUS]"
+    ],
+    [
+     485,
+     "Space Motion & Angel Sanchez",
+     "Moonlight (Radio Edit) [feat. MAGNUS]"
+    ],
+    [
+     525,
+     "Space Motion & Angel Sanchez",
+     "Moonlight (Radio Edit) [feat. MAGNUS]"
+    ],
+    [
+     565,
+     "Space Motion & Angel Sanchez",
+     "Moonlight (Radio Edit) [feat. MAGNUS]"
+    ],
+    [
+     605,
+     "Space Motion & Angel Sanchez",
+     "Moonlight (Radio Edit) [feat. MAGNUS]"
+    ],
+    [
+     645,
+     "Space Motion & Angel Sanchez",
+     "Moonlight (Space Motion Remix Radio Edit) [feat. MAGNUS]"
+    ],
+    [
+     685,
+     "Gai Barone",
+     "MoMa"
+    ],
+    [
+     725,
+     "Guy J",
+     "State of Trance"
+    ],
+    [
+     765,
+     "Guy J",
+     "State of Trance"
+    ],
+    [
+     805,
+     "Gai Barone",
+     "MoMa"
+    ],
+    [
+     845,
+     "Gai Barone",
+     "MoMa"
+    ],
+    [
+     885,
+     "Gai Barone",
+     "MoMa"
+    ],
+    [
+     925,
+     "Jean Pierre Fässler",
+     "Soothing Soundscapes"
+    ],
+    [
+     965,
+     "Gai Barone",
+     "MoMa"
+    ],
+    [
+     1005,
+     "Damon Jee",
+     "Afterhour"
+    ],
+    [
+     1045,
+     "Damon Jee",
+     "Afterhour"
+    ],
+    [
+     1085,
+     "Damon Jee",
+     "Afterhour"
+    ],
+    [
+     1125,
+     "Le Voix Du Monde",
+     "Time"
+    ],
+    [
+     1165,
+     "Ludicin",
+     "Fallen Symphony"
+    ],
+    [
+     1205,
+     "Will Sparks & CLUBWRK",
+     "Blow Your Mind"
+    ],
+    [
+     1245,
+     "Rem Siman",
+     "Face the Music"
+    ],
+    [
+     1285,
+     "Rem Siman",
+     "Face the Music"
+    ],
+    [
+     1325,
+     "REBRN",
+     "Going Back"
+    ],
+    [
+     1365,
+     "VAIKON MUZYKA",
+     "Planetary Curvature"
+    ],
+    [
+     1405,
+     "Disco Incorporated",
+     "Blondes Have More Funk"
+    ],
+    [
+     1445,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1485,
+     "REBRN",
+     "Going Back"
+    ],
+    [
+     1525,
+     "REBRN",
+     "Going Back"
+    ],
+    [
+     1565,
+     "Samer Soltan",
+     "Chkoun"
+    ],
+    [
+     1605,
+     "Samer Soltan",
+     "Chkoun"
+    ],
+    [
+     1645,
+     "Samer Soltan",
+     "Chkoun"
+    ],
+    [
+     1685,
+     "Samer Soltan",
+     "Chkoun"
+    ],
+    [
+     1725,
+     "Samer Soltan",
+     "Chkoun"
+    ],
+    [
+     1765,
+     "Weekend Heroes",
+     "Yamanah"
+    ],
+    [
+     1805,
+     "Weekend Heroes",
+     "Yamanah"
+    ],
+    [
+     1845,
+     "Weekend Heroes",
+     "Yamanah"
+    ],
+    [
+     1885,
+     "Weekend Heroes",
+     "Yamanah"
+    ],
+    [
+     1925,
+     "Weekend Heroes",
+     "Yamanah"
+    ],
+    [
+     1965,
+     "Olivier Giacomotto",
+     "On My Own"
+    ],
+    [
+     2005,
+     "Red Eyes",
+     "Long Ago"
+    ],
+    [
+     2045,
+     "Olivier Giacomotto",
+     "On My Own"
+    ],
+    [
+     2085,
+     "Olivier Giacomotto",
+     "On My Own"
+    ],
+    [
+     2125,
+     "Olivier Giacomotto",
+     "On My Own"
+    ],
+    [
+     2165,
+     "Olivier Giacomotto",
+     "On My Own"
+    ],
+    [
+     2205,
+     "Olivier Giacomotto",
+     "On My Own"
+    ],
+    [
+     2245,
+     "Olivier Giacomotto",
+     "On My Own"
+    ],
+    [
+     2285,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2325,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2365,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2405,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2445,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2485,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2525,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2565,
+     "Pao Calderon",
+     "Universe (Extended Mix)"
+    ],
+    [
+     2645,
+     "Helsloot",
+     "Take Care (Maz Remix)"
+    ],
+    [
+     2685,
+     "CamelPhat & Josh Gigante",
+     "So Good (feat. Kuuda)"
+    ],
+    [
+     2725,
+     "Helsloot",
+     "Take Care (Maz Remix)"
+    ],
+    [
+     2765,
+     "Helsloot",
+     "Take Care (Maz Remix)"
+    ],
+    [
+     2805,
+     "Helsloot",
+     "Take Care (Maz Remix)"
+    ],
+    [
+     2845,
+     "Helsloot",
+     "Take Care (Maz Remix)"
+    ],
+    [
+     2885,
+     "Helsloot",
+     "Take Care (Maz Remix)"
+    ],
+    [
+     2925,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     2965,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     3005,
+     "Angy Kore",
+     "My Case"
+    ],
+    [
+     3045,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     3085,
+     "Dimenloop",
+     "Astral Rhythm"
+    ],
+    [
+     3125,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     3165,
+     "Jonas Saalbach",
+     "Cormoran"
+    ],
+    [
+     3205,
+     "Bastille",
+     "Pompeii (Audien Remix)"
+    ],
+    [
+     3245,
+     "Bastille",
+     "Pompeii (Audien Remix)"
+    ],
+    [
+     3285,
+     "Bastille",
+     "Pompeii (Audien Remix)"
+    ],
+    [
+     3325,
+     "Alex Blond (ITA)",
+     "Voyage"
+    ],
+    [
+     3365,
+     "George Ellinas",
+     "Rainmaker (Extended Club Mix)"
+    ],
+    [
+     3405,
+     "Bastille",
+     "Pompeii (Audien Remix)"
+    ],
+    [
+     3445,
+     "JoyfulHeadSpace",
+     "Havana After Dark"
+    ],
+    [
+     3485,
+     "Bastille",
+     "Pompeii (Audien Remix)"
+    ],
+    [
+     3525,
+     "Bastille",
+     "Pompeii (Audien Remix)"
+    ],
+    [
+     3565,
+     "Alex Blond (ITA)",
+     "Voyage"
+    ]
+   ]
+  },
+  {
+   "artist": "DJ Ruby",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    625,
+    945,
+    1225,
+    1505,
+    1845,
+    2185,
+    2585,
+    2745,
+    2905,
+    3185
+   ],
+   "ok": 8,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Gastón Sosa",
+     "San Luis"
+    ],
+    [
+     45,
+     "Easttown",
+     "Balancing"
+    ],
+    [
+     85,
+     "Gastón Sosa",
+     "San Luis"
+    ],
+    [
+     125,
+     "Gastón Sosa",
+     "San Luis"
+    ],
+    [
+     165,
+     "Gastón Sosa",
+     "San Luis"
+    ],
+    [
+     205,
+     "Gastón Sosa",
+     "San Luis"
+    ],
+    [
+     245,
+     "Gastón Sosa",
+     "San Luis"
+    ],
+    [
+     285,
+     "Gastón Sosa",
+     "San Luis"
+    ],
+    [
+     325,
+     "Rockka",
+     "Spark Plug"
+    ],
+    [
+     365,
+     "Rockka",
+     "Spark Plug"
+    ],
+    [
+     405,
+     "Rockka",
+     "Spark Plug"
+    ],
+    [
+     445,
+     "DJ Jose",
+     "Bring Me Back (Alex H Dub Mix)"
+    ],
+    [
+     485,
+     "Rockka",
+     "Spark Plug"
+    ],
+    [
+     525,
+     "Rockka",
+     "Spark Plug"
+    ],
+    [
+     565,
+     "Rockka",
+     "Spark Plug"
+    ],
+    [
+     605,
+     "Starkato",
+     "Python"
+    ],
+    [
+     645,
+     "Rockka",
+     "Spark Plug"
+    ],
+    [
+     685,
+     "Vince Anthony",
+     "Shout"
+    ],
+    [
+     725,
+     "Everything But the Girl",
+     "Missing (Live, London, 1997)"
+    ],
+    [
+     765,
+     "Fisz Emade Tworzywo",
+     "Jestem w niebie"
+    ],
+    [
+     805,
+     "Masters At Work",
+     "Virus Ruff Mutes (Sax Dub)"
+    ],
+    [
+     885,
+     "Ezel",
+     "You Got Worked (feat. Mateo Senolia) [Casamena Stripped Remix]"
+    ],
+    [
+     925,
+     "Dylan Maurin",
+     "We Are the People"
+    ],
+    [
+     965,
+     "Ruben Karapetyan",
+     "Amberd (DJ Ruby Remix)"
+    ],
+    [
+     1005,
+     "Crusy & Karretero",
+     "Feels Much Better"
+    ],
+    [
+     1045,
+     "Olivier Giacomotto",
+     "Bipolar Star"
+    ],
+    [
+     1085,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     1125,
+     "Ruben Karapetyan",
+     "Amberd (DJ Ruby Remix)"
+    ],
+    [
+     1165,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     1205,
+     "Ruben Karapetyan",
+     "Amberd (DJ Ruby Remix)"
+    ],
+    [
+     1245,
+     "Jeff Ozmits & Miguel Ante",
+     "Crossing the Styx (ULF034) [DJ Ruby Remix]"
+    ],
+    [
+     1285,
+     "Alan Cerra",
+     "Blackout"
+    ],
+    [
+     1325,
+     "Alan Cerra",
+     "Blackout"
+    ],
+    [
+     1365,
+     "Alan Cerra",
+     "Blackout"
+    ],
+    [
+     1405,
+     "Alan Cerra",
+     "Blackout"
+    ],
+    [
+     1445,
+     "Alan Cerra",
+     "Blackout"
+    ],
+    [
+     1485,
+     "Gay Party People",
+     "San Francisco (Best House Gay Songs)"
+    ],
+    [
+     1525,
+     "Gru V",
+     "The Void"
+    ],
+    [
+     1565,
+     "Gru V",
+     "The Void"
+    ],
+    [
+     1605,
+     "Gru V",
+     "The Void"
+    ],
+    [
+     1645,
+     "Gru V",
+     "The Void"
+    ],
+    [
+     1685,
+     "Gru V",
+     "The Void"
+    ],
+    [
+     1725,
+     "kalm",
+     "find you once"
+    ],
+    [
+     1765,
+     "Síntese",
+     "Diffraction"
+    ],
+    [
+     1805,
+     "Gru V",
+     "The Void"
+    ],
+    [
+     1925,
+     "O.B.I",
+     "Trust"
+    ],
+    [
+     2005,
+     "Josh Sinclair",
+     "The Uncertainty Principle"
+    ],
+    [
+     2125,
+     "Angel Rodriguez",
+     "ISLA (Progressive House Remix)"
+    ],
+    [
+     2205,
+     "Sanula",
+     "Misterious Wind"
+    ],
+    [
+     2245,
+     "Sanula",
+     "Misterious Wind"
+    ],
+    [
+     2285,
+     "Sanula",
+     "Misterious Wind"
+    ],
+    [
+     2325,
+     "Sanula",
+     "Misterious Wind"
+    ],
+    [
+     2365,
+     "Sanula",
+     "Misterious Wind"
+    ],
+    [
+     2405,
+     "Pelagiel Wave",
+     "3.5 Hz Cloud Cradle (Bi-naural Sleep)"
+    ],
+    [
+     2445,
+     "Euphoric Tides",
+     "Sunset Reverie"
+    ],
+    [
+     2485,
+     "Sanula",
+     "Misterious Wind"
+    ],
+    [
+     2525,
+     "Sanula",
+     "Misterious Wind"
+    ],
+    [
+     2565,
+     "Rick Grossmann",
+     "Arpejo"
+    ],
+    [
+     2605,
+     "Paul Hamilton",
+     "Bunker"
+    ],
+    [
+     2645,
+     "Amir Telem",
+     "Keep It Up (Paul Hamilton Rmx)"
+    ],
+    [
+     2765,
+     "KIDY & Deniz Reno",
+     "Everybody's Free"
+    ],
+    [
+     2885,
+     "Velvet Venom Music",
+     "Melodic Techno & Progressive House Mix | heavy bass | car music"
+    ],
+    [
+     2925,
+     "Pimi",
+     "Mantra"
+    ],
+    [
+     2965,
+     "BLR & POOK",
+     "Taj (Extended Mix)"
+    ],
+    [
+     3005,
+     "MOOB",
+     "They Never Sleep Again"
+    ],
+    [
+     3045,
+     "SYNTHWAVE AGENT",
+     "ELECTRIC RUIN"
+    ],
+    [
+     3125,
+     "Pimi",
+     "Mantra"
+    ],
+    [
+     3165,
+     "Pimi",
+     "Mantra"
+    ],
+    [
+     3205,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3245,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3285,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3325,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3365,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3405,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3445,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3485,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     3525,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ],
+    [
+     3565,
+     "Mind Of Us",
+     "Paradise (Aman Anand & Priya Sen Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 86.9
+}

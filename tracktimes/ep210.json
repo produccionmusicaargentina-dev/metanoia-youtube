@@ -1,0 +1,914 @@
+{
+ "ep": 210,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "DJ AudiVita",
+   "start": 0,
+   "times": [
+    0,
+    185,
+    345,
+    665,
+    1105,
+    1385,
+    1705,
+    2025,
+    2345,
+    2705,
+    2985,
+    3385
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "ZA. & PSYCHEDELIC KUROSHIRO",
+     "Flowers in the Mirror (Short Version)"
+    ],
+    [
+     205,
+     "Adam Stacks & Luis Baltes",
+     "Waterfall"
+    ],
+    [
+     245,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     285,
+     "Eduardo Alvarado",
+     "Cerveza Especial"
+    ],
+    [
+     325,
+     "Eduardo Alvarado",
+     "Cerveza Especial"
+    ],
+    [
+     365,
+     "Secret Factory",
+     "Dimension"
+    ],
+    [
+     405,
+     "Secret Factory",
+     "Dimension"
+    ],
+    [
+     445,
+     "Secret Factory",
+     "Dimension"
+    ],
+    [
+     485,
+     "Secret Factory",
+     "Dimension"
+    ],
+    [
+     525,
+     "Secret Factory",
+     "Dimension"
+    ],
+    [
+     565,
+     "Secret Factory",
+     "Dimension"
+    ],
+    [
+     605,
+     "Secret Factory",
+     "Dimension"
+    ],
+    [
+     685,
+     "Fat Sushi",
+     "Timeless (Mees Salomé Remix)"
+    ],
+    [
+     725,
+     "Fat Sushi",
+     "Timeless (Mees Salomé Remix)"
+    ],
+    [
+     765,
+     "Fat Sushi",
+     "Timeless (Mees Salomé Remix)"
+    ],
+    [
+     805,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     845,
+     "Fat Sushi",
+     "Timeless (Mees Salomé Remix)"
+    ],
+    [
+     885,
+     "Fat Sushi",
+     "Timeless (Mees Salomé Remix)"
+    ],
+    [
+     925,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     965,
+     "Sound Remedy",
+     "Paradise"
+    ],
+    [
+     1005,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     1045,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     1085,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1125,
+     "Lunar Plane",
+     "Sakato (Turkey)"
+    ],
+    [
+     1165,
+     "Lunar Plane",
+     "Sakato (Turkey)"
+    ],
+    [
+     1205,
+     "Artbattle",
+     "Return to Oz"
+    ],
+    [
+     1245,
+     "Faiz",
+     "Bedrock"
+    ],
+    [
+     1285,
+     "Lunar Plane",
+     "Sakato (Turkey)"
+    ],
+    [
+     1325,
+     "Lunar Plane",
+     "Sakato (Turkey)"
+    ],
+    [
+     1365,
+     "Ziger",
+     "Feel the Bass"
+    ],
+    [
+     1405,
+     "Goom Gum & 3gger",
+     "Vision"
+    ],
+    [
+     1445,
+     "Anthony e Mario Productions",
+     "A' campagnola a modo mio (Base in SOL)"
+    ],
+    [
+     1485,
+     "Goom Gum & 3gger",
+     "Vision"
+    ],
+    [
+     1525,
+     "Goom Gum & 3gger",
+     "Vision"
+    ],
+    [
+     1565,
+     "Goom Gum & 3gger",
+     "Vision"
+    ],
+    [
+     1605,
+     "DJ Peretse",
+     "Звенит январская вьюга (Из к/ф Иван васильевич меняет профессию) [feat. Нина Бродская]"
+    ],
+    [
+     1645,
+     "Goom Gum & 3gger",
+     "Vision"
+    ],
+    [
+     1685,
+     "Goom Gum & 3gger",
+     "Vision"
+    ],
+    [
+     1725,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     1765,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     1805,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     1845,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     1885,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     1925,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     1965,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     2005,
+     "Matthias Meyer & Budakid",
+     "System"
+    ],
+    [
+     2045,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2085,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2125,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2165,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2205,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2245,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2285,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2325,
+     "REBRN",
+     "Shake"
+    ],
+    [
+     2365,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     2405,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     2445,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     2485,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     2525,
+     "Jamie Principle",
+     "Your Love"
+    ],
+    [
+     2565,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     2605,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     2645,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     2685,
+     "Matthias Tanzmann",
+     "Keep On (2015 Version)"
+    ],
+    [
+     2725,
+     "GHEIST",
+     "Unusual"
+    ],
+    [
+     2765,
+     "GHEIST",
+     "Unusual"
+    ],
+    [
+     2805,
+     "GHEIST",
+     "Unusual"
+    ],
+    [
+     2845,
+     "GHEIST",
+     "Unusual"
+    ],
+    [
+     2885,
+     "GHEIST",
+     "Unusual"
+    ],
+    [
+     2925,
+     "GHEIST",
+     "Unusual"
+    ],
+    [
+     2965,
+     "BAYKER & GHEIST",
+     "Howl"
+    ],
+    [
+     3005,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3045,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3085,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3125,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3165,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3205,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3245,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3285,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3325,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3365,
+     "Brina Knauss",
+     "Births (David Mayer Remix)"
+    ],
+    [
+     3405,
+     "A.M.R",
+     "Sailor's Cry"
+    ],
+    [
+     3445,
+     "A.M.R",
+     "Sailor's Cry (Cressida Remix)"
+    ],
+    [
+     3485,
+     "MEDITATIVE LOUNGE Music",
+     "Rügen"
+    ],
+    [
+     3525,
+     "A.M.R",
+     "Sailor's Cry (Cressida Remix)"
+    ],
+    [
+     3565,
+     "A.M.R",
+     "Sailor's Cry (Cressida Remix)"
+    ],
+    [
+     3605,
+     "A.M.R",
+     "Sailor's Cry (Cressida Remix)"
+    ],
+    [
+     3645,
+     "A.M.R",
+     "Sailor's Cry (Cressida Remix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Yellow Space",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    705,
+    1065,
+    1465,
+    1745,
+    2145,
+    2465,
+    2785,
+    3105
+   ],
+   "ok": 10,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     45,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     85,
+     "Yellow Space",
+     "Stargate"
+    ],
+    [
+     125,
+     "Yellow Space",
+     "Stargate"
+    ],
+    [
+     165,
+     "Yellow Space",
+     "Stargate"
+    ],
+    [
+     205,
+     "Yellow Space",
+     "Stargate"
+    ],
+    [
+     245,
+     "Yellow Space",
+     "Stargate"
+    ],
+    [
+     285,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     325,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     365,
+     "Cristoph",
+     "Alone"
+    ],
+    [
+     405,
+     "Da Vynalist",
+     "Made by Africa"
+    ],
+    [
+     445,
+     "Blue Amazon & Zak Gee",
+     "Nutcracker (Nihil Young Less Hate Remix)"
+    ],
+    [
+     485,
+     "Yellow Space",
+     "Galactic Theater"
+    ],
+    [
+     525,
+     "ID",
+     "ID7 (from Contact: DJ Kentaro) [Mixed]"
+    ],
+    [
+     565,
+     "Yellow Space",
+     "Galactic Theater"
+    ],
+    [
+     605,
+     "Blue Amazon & Zak Gee",
+     "Nutcracker (Nihil Young Less Hate Remix)"
+    ],
+    [
+     645,
+     "Djuma Soundsystem",
+     "Les Djinns (Trentemoeller Remix)"
+    ],
+    [
+     685,
+     "Yellow Space",
+     "Galactic Theater"
+    ],
+    [
+     725,
+     "Yellow Space",
+     "Nebula (Erdem Senel Remix)"
+    ],
+    [
+     765,
+     "Yellow Space",
+     "Nebula (Erdem Senel Remix)"
+    ],
+    [
+     805,
+     "Yellow Space",
+     "Nebula (Erdem Senel Remix)"
+    ],
+    [
+     845,
+     "Yellow Space",
+     "Nebula (Erdem Senel Remix)"
+    ],
+    [
+     885,
+     "Yellow Space",
+     "Nebula (Erdem Senel Remix)"
+    ],
+    [
+     925,
+     "Yellow Space",
+     "Nebula (Erdem Senel Remix)"
+    ],
+    [
+     965,
+     "Yellow Space",
+     "Nebula (Erdem Senel Remix)"
+    ],
+    [
+     1005,
+     "Olivier BOUDJEMA",
+     "Stag"
+    ],
+    [
+     1045,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1085,
+     "Yellow Space",
+     "Cosmic Night"
+    ],
+    [
+     1125,
+     "Yellow Space",
+     "Cosmic Night"
+    ],
+    [
+     1165,
+     "Becky Hill & David Guetta",
+     "Remember (Benny Benassi Remix)"
+    ],
+    [
+     1205,
+     "Yellow Space",
+     "Cosmic Night"
+    ],
+    [
+     1245,
+     "Yellow Space",
+     "Cosmic Night"
+    ],
+    [
+     1285,
+     "Yellow Space",
+     "Cosmic Night"
+    ],
+    [
+     1325,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1405,
+     "Andain",
+     "Beautiful Things (Gabriel & Dresden Radio Edit)"
+    ],
+    [
+     1445,
+     "Andain",
+     "Beautiful Things (Gabriel & Dresden Radio Edit)"
+    ],
+    [
+     1485,
+     "Andain",
+     "Beautiful Things (Dapa Deep Remix)"
+    ],
+    [
+     1525,
+     "Los Rejected",
+     "Darko Rabbit (Cristian Leon Remix)"
+    ],
+    [
+     1605,
+     "Andain",
+     "Beautiful Things (Dapa Deep Remix)"
+    ],
+    [
+     1645,
+     "Andain",
+     "Beautiful Things (Kastis Torrau & Donatello Remix)"
+    ],
+    [
+     1685,
+     "Aethron",
+     "Cold Frame"
+    ],
+    [
+     1725,
+     "The 2en",
+     "LG"
+    ],
+    [
+     1765,
+     "Teklix & Yellow Space",
+     "Mystery (Erdem Senel Remix)"
+    ],
+    [
+     1805,
+     "Teklix & Yellow Space",
+     "Mystery (Erdem Senel Remix)"
+    ],
+    [
+     1845,
+     "Teklix & Yellow Space",
+     "Mystery (Erdem Senel Remix)"
+    ],
+    [
+     1885,
+     "Teklix & Yellow Space",
+     "Mystery (Erdem Senel Remix)"
+    ],
+    [
+     1925,
+     "Teklix & Yellow Space",
+     "Mystery (Erdem Senel Remix)"
+    ],
+    [
+     1965,
+     "Silva IA",
+     "MÚSICA ELETRÔNICA 2024 ELETRÔNICAS 2024 MAIS TOCADAS MUSICA PARA ACADEMIA"
+    ],
+    [
+     2005,
+     "Teklix & Yellow Space",
+     "Mystery (Erdem Senel Remix)"
+    ],
+    [
+     2045,
+     "C+C Music Factory",
+     "Just A Touch Of Love (Everyday) [feat. Zelma Davis]"
+    ],
+    [
+     2085,
+     "Teklix & Yellow Space",
+     "Mystery (Erdem Senel Remix)"
+    ],
+    [
+     2125,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     2165,
+     "Yellow Space",
+     "Forever"
+    ],
+    [
+     2205,
+     "Yellow Space",
+     "Forever"
+    ],
+    [
+     2245,
+     "Yellow Space",
+     "Forever"
+    ],
+    [
+     2285,
+     "Yellow Space",
+     "Forever"
+    ],
+    [
+     2325,
+     "Yellow Space",
+     "Forever"
+    ],
+    [
+     2365,
+     "Yellow Space",
+     "Forever"
+    ],
+    [
+     2405,
+     "Todd Terry",
+     "Keep On Jumpin' (feat. Martha Wash & Jocelyn Brown) [Original Edit]"
+    ],
+    [
+     2445,
+     "Yellow Space",
+     "Forever"
+    ],
+    [
+     2485,
+     "Andrewboy",
+     "Far Away (Yellow Space Remix)"
+    ],
+    [
+     2525,
+     "Sidekick",
+     "Deep Fear (Glauko & Neil Amarey Afro Extended Remix)"
+    ],
+    [
+     2565,
+     "Sidekick",
+     "Deep Fear (Glauko & Neil Amarey Afro Extended Remix)"
+    ],
+    [
+     2605,
+     "Andrewboy",
+     "Far Away (Yellow Space Remix)"
+    ],
+    [
+     2645,
+     "Andrewboy",
+     "Far Away (Yellow Space Remix)"
+    ],
+    [
+     2685,
+     "Andrewboy",
+     "Far Away (Yellow Space Remix)"
+    ],
+    [
+     2725,
+     "Andrewboy",
+     "Far Away (Yellow Space Remix)"
+    ],
+    [
+     2765,
+     "Sidekick",
+     "Deep Fear (Glauko & Neil Amarey Afro Extended Remix)"
+    ],
+    [
+     2805,
+     "Yellow Space & Mylamix",
+     "Don't Afraid"
+    ],
+    [
+     2845,
+     "Yellow Space & Mylamix",
+     "Don't Afraid"
+    ],
+    [
+     2885,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     2925,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     2965,
+     "Paul Keeley",
+     "A Sort of Homecoming (Michael Cassette Remix)"
+    ],
+    [
+     3005,
+     "Ale F",
+     "Xperience"
+    ],
+    [
+     3045,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     3085,
+     "Yellow Space & Mylamix",
+     "Don't Afraid"
+    ],
+    [
+     3125,
+     "Yellow Space",
+     "Venus (Erdem Senel Remix)"
+    ],
+    [
+     3165,
+     "Yellow Space",
+     "Venus (Erdem Senel Remix)"
+    ],
+    [
+     3205,
+     "Yellow Space",
+     "Venus (Erdem Senel Remix)"
+    ],
+    [
+     3245,
+     "The Distance",
+     "Just A Fool (feat. Riddick)"
+    ],
+    [
+     3285,
+     "Thomas Schumacher & Victor Ruiz",
+     "Apollo"
+    ],
+    [
+     3325,
+     "Zairi Torrez",
+     "Progressive World (2Qimic Remix)"
+    ],
+    [
+     3365,
+     "Ed Napoli",
+     "Just a Fool"
+    ],
+    [
+     3405,
+     "Space Motion & REVOL(ofc)",
+     "Rico (Radio Edit)"
+    ],
+    [
+     3445,
+     "Space Motion & REVOL(ofc)",
+     "Rico (Radio Edit)"
+    ],
+    [
+     3485,
+     "Technotronic & Hugo Cantarra",
+     "Pump Up The Jam (Hugo Cantarra Remix Edit)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 80.3
+}
