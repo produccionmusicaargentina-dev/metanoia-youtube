@@ -1,0 +1,468 @@
+{
+ "ep": 207,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Lupe Republic",
+   "start": 0,
+   "times": [
+    0,
+    505,
+    665,
+    825,
+    1132,
+    1438,
+    1745,
+    2025,
+    2305,
+    3145,
+    3425
+   ],
+   "ok": 7,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Rem Siman & Juan Brizuela",
+     "Possibility"
+    ],
+    [
+     45,
+     "Huricane Xperience",
+     "Do U Wanna Dance"
+    ],
+    [
+     85,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     125,
+     "Ion Ludwig",
+     "Classilion"
+    ],
+    [
+     165,
+     "Bodaishin & Lupe Republic",
+     "Hunting Souls"
+    ],
+    [
+     205,
+     "Bodaishin & Lupe Republic",
+     "Hunting Souls"
+    ],
+    [
+     245,
+     "Robin S.",
+     "Show Me Love (New Club Mix)"
+    ],
+    [
+     285,
+     "Bodaishin & Lupe Republic",
+     "Hunting Souls"
+    ],
+    [
+     325,
+     "Bodaishin & Lupe Republic",
+     "Hunting Souls"
+    ],
+    [
+     365,
+     "DJ LAWY",
+     "LOVE IT (VIBE)"
+    ],
+    [
+     405,
+     "Bodaishin & Lupe Republic",
+     "Hunting Souls"
+    ],
+    [
+     445,
+     "Bodaishin & Lupe Republic",
+     "Hunting Souls"
+    ],
+    [
+     485,
+     "Panos Pissitelis & Junior Mi",
+     "Freaky"
+    ],
+    [
+     525,
+     "Mariano Montori & Lupe Republic",
+     "Illusion"
+    ],
+    [
+     565,
+     "Mariano Montori & Lupe Republic",
+     "Illusion"
+    ],
+    [
+     605,
+     "Mariano Montori & Lupe Republic",
+     "Illusion"
+    ],
+    [
+     645,
+     "Mariano Montori & Lupe Republic",
+     "Illusion"
+    ],
+    [
+     685,
+     "Mariano Montori & Lupe Republic",
+     "Illusion"
+    ],
+    [
+     725,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     765,
+     "MEDUZA & Goodboys",
+     "Piece Of Your Heart"
+    ],
+    [
+     845,
+     "Haft, Bodaishin & Lupe Republic",
+     "Vagalume"
+    ],
+    [
+     885,
+     "Haft, Bodaishin & Lupe Republic",
+     "Vagalume"
+    ],
+    [
+     925,
+     "DESIREE & Marieme",
+     "Heartbreaker"
+    ],
+    [
+     1005,
+     "Altraajamz & SGVO",
+     "Ezam'durana"
+    ],
+    [
+     1045,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     1085,
+     "Davi & Definition",
+     "Désolé"
+    ],
+    [
+     1125,
+     "Bodaishin & Lupe Republic",
+     "Peace on Earth"
+    ],
+    [
+     1165,
+     "Bodaishin & Lupe Republic",
+     "Peace on Earth"
+    ],
+    [
+     1205,
+     "Bodaishin & Lupe Republic",
+     "Peace on Earth"
+    ],
+    [
+     1245,
+     "Bodaishin & Lupe Republic",
+     "Peace on Earth"
+    ],
+    [
+     1285,
+     "Bodaishin & Lupe Republic",
+     "Peace on Earth"
+    ],
+    [
+     1325,
+     "Bodaishin & Lupe Republic",
+     "Peace on Earth"
+    ],
+    [
+     1365,
+     "Shouse",
+     "Love Tonight"
+    ],
+    [
+     1405,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1445,
+     "Chronical Deep",
+     "God's Play Piano"
+    ],
+    [
+     1485,
+     "Robbie Williams",
+     "Feel (Disla & Danis Afro House Remix)"
+    ],
+    [
+     1525,
+     "Bohem & Lupe Republic",
+     "Despertar"
+    ],
+    [
+     1565,
+     "Bohem & Lupe Republic",
+     "Despertar"
+    ],
+    [
+     1605,
+     "Bohem & Lupe Republic",
+     "Despertar"
+    ],
+    [
+     1645,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     1685,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1725,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     1765,
+     "Lupe Republic & Manu López Sound",
+     "Shift Waves"
+    ],
+    [
+     1805,
+     "Lupe Republic & Manu López Sound",
+     "Shift Waves"
+    ],
+    [
+     1845,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     1885,
+     "Lupe Republic & Manu López Sound",
+     "Shift Waves"
+    ],
+    [
+     1925,
+     "Lupe Republic & Manu López Sound",
+     "Shift Waves"
+    ],
+    [
+     1965,
+     "FISHER",
+     "Losing It"
+    ],
+    [
+     2005,
+     "FISHER",
+     "Losing It"
+    ],
+    [
+     2045,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     2085,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     2125,
+     "Hang Mos & DFM",
+     "Mwaki (Radio DFM Mix)"
+    ],
+    [
+     2165,
+     "Stego",
+     "Pa-Ri-Ra-Pa"
+    ],
+    [
+     2205,
+     "Mariano Montori & Lupe Republic",
+     "Mirage"
+    ],
+    [
+     2245,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     2285,
+     "Mariano Montori & Lupe Republic",
+     "Mirage"
+    ],
+    [
+     2325,
+     "Lupe Republic & Chustek",
+     "Lost In Translate"
+    ],
+    [
+     2365,
+     "Lupe Republic & Chustek",
+     "Lost In Translate"
+    ],
+    [
+     2405,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     2445,
+     "Lupe Republic & Chustek",
+     "Lost In Translate"
+    ],
+    [
+     2485,
+     "Azidanius",
+     "Archangel(1)"
+    ],
+    [
+     2525,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     2565,
+     "Lupe Republic & Chustek",
+     "Lost In Translate"
+    ],
+    [
+     2605,
+     "Mariano Montori & Lupe Republic",
+     "Jungle"
+    ],
+    [
+     2645,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     2685,
+     "Mariano Montori & Lupe Republic",
+     "Jungle"
+    ],
+    [
+     2725,
+     "Mariano Montori & Lupe Republic",
+     "Jungle"
+    ],
+    [
+     2765,
+     "Mariano Montori & Lupe Republic",
+     "Jungle"
+    ],
+    [
+     2805,
+     "Mariano Montori & Lupe Republic",
+     "Jungle"
+    ],
+    [
+     2845,
+     "Mariano Montori & Lupe Republic",
+     "Jungle"
+    ],
+    [
+     2885,
+     "Mariano Montori & Lupe Republic",
+     "Jungle"
+    ],
+    [
+     2925,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2965,
+     "Guille Placencia & George Privatti",
+     "What a Bam"
+    ],
+    [
+     3005,
+     "Fabio Orru",
+     "I'm Nothing (Ivanshee Remix)"
+    ],
+    [
+     3045,
+     "RÜFÜS DU SOL",
+     "Innerbloom (Mixed)"
+    ],
+    [
+     3085,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     3125,
+     "Agoria, NOEMIE & Rami Khalife",
+     "Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+    ],
+    [
+     3165,
+     "Oliver & Tom & Lupe Republic",
+     "React"
+    ],
+    [
+     3205,
+     "Oliver & Tom & Lupe Republic",
+     "React"
+    ],
+    [
+     3245,
+     "Oliver & Tom & Lupe Republic",
+     "React"
+    ],
+    [
+     3285,
+     "Mafitsotso, Mlooda, Donald & Miikey Ndlovu",
+     "Hey"
+    ],
+    [
+     3325,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     3365,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3405,
+     "Nora En Pure",
+     "Spring Embers"
+    ],
+    [
+     3445,
+     "Superpitcher",
+     "In My Head (feat. Fantastic Twins)"
+    ],
+    [
+     3485,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3525,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     3565,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.1
+}

@@ -1,0 +1,961 @@
+{
+ "ep": 208,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Nobilis",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    665,
+    1025,
+    1345,
+    1705,
+    2145,
+    2425,
+    2805,
+    3185
+   ],
+   "ok": 9,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Monuloku",
+     "Masquerade (Billion Watchers Remix)"
+    ],
+    [
+     45,
+     "Monuloku",
+     "Masquerade (Billion Watchers Remix)"
+    ],
+    [
+     85,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     125,
+     "Monuloku",
+     "Masquerade (Billion Watchers Remix)"
+    ],
+    [
+     165,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     205,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     245,
+     "Silicon Sound",
+     "African Daydream (Suduaya Remix)"
+    ],
+    [
+     285,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     325,
+     "Argento",
+     "Red Light"
+    ],
+    [
+     365,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     405,
+     "Plicherss",
+     "Waterfalls (Cami'L Remix)"
+    ],
+    [
+     445,
+     "Plicherss",
+     "Waterfalls (Cami'L Remix)"
+    ],
+    [
+     485,
+     "Plicherss",
+     "Waterfalls (Cami'L Remix)"
+    ],
+    [
+     525,
+     "Plicherss",
+     "Waterfalls (Cami'L Remix)"
+    ],
+    [
+     565,
+     "Plicherss",
+     "Waterfalls (Cami'L Remix)"
+    ],
+    [
+     605,
+     "Plicherss",
+     "Waterfalls (Cami'L Remix)"
+    ],
+    [
+     645,
+     "Plicherss",
+     "Waterfalls (Cami'L Remix)"
+    ],
+    [
+     685,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     725,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     765,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     805,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     845,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     885,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     925,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     965,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     1005,
+     "Victor Crain",
+     "Crystals"
+    ],
+    [
+     1045,
+     "Velveta, Lupe Republic & Rivellino",
+     "The Call (Radio Edit)"
+    ],
+    [
+     1085,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     1125,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     1165,
+     "Ohmme",
+     "Fashion"
+    ],
+    [
+     1205,
+     "Velveta, Lupe Republic & Rivellino",
+     "The Call (Radio Edit)"
+    ],
+    [
+     1245,
+     "Sounom & Sagou",
+     "Everyday Moments (Kamilo Sanclemente Remix)"
+    ],
+    [
+     1285,
+     "Velveta, Lupe Republic & Rivellino",
+     "The Call (Radio Edit)"
+    ],
+    [
+     1325,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1365,
+     "Ismail M & Redspace",
+     "Don't Sleep"
+    ],
+    [
+     1405,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1445,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1485,
+     "Gorje Hewek, Makebo & Amonita",
+     "Never Been"
+    ],
+    [
+     1525,
+     "nordjkpl, DJ CRAZY 013, DJ GK7 Original & lipe da zn",
+     "Dilatação Hipnótica 5.0 (Slowed & Remastered) [Slowed & Remastered]"
+    ],
+    [
+     1565,
+     "Gorje Hewek, Makebo & Amonita",
+     "Never Been"
+    ],
+    [
+     1605,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1645,
+     "Ismail M & Redspace",
+     "Don't Sleep"
+    ],
+    [
+     1685,
+     "Ismail M & Redspace",
+     "Don't Sleep"
+    ],
+    [
+     1725,
+     "Ashkan Dian",
+     "Consciousness"
+    ],
+    [
+     1765,
+     "Ashkan Dian",
+     "Consciousness"
+    ],
+    [
+     1805,
+     "Manjit Makhni",
+     "Technobot"
+    ],
+    [
+     1845,
+     "Ashkan Dian",
+     "Consciousness"
+    ],
+    [
+     1885,
+     "Bad Queen",
+     "Incident"
+    ],
+    [
+     1925,
+     "Danekoo1",
+     "Amenoo (Remastered 2025)"
+    ],
+    [
+     1965,
+     "Danekoo1",
+     "Amenoo (Remastered 2025)"
+    ],
+    [
+     2005,
+     "Ashkan Dian",
+     "Consciousness"
+    ],
+    [
+     2045,
+     "Ashkan Dian",
+     "Consciousness"
+    ],
+    [
+     2085,
+     "Richie Rich",
+     "Salsa House (Remix)"
+    ],
+    [
+     2125,
+     "beetrooz",
+     "Take Me Anywhere"
+    ],
+    [
+     2165,
+     "Schormann",
+     "Berg Walks (Lucio Gastaldo Remix)"
+    ],
+    [
+     2205,
+     "Schormann",
+     "Berg Walks (Lucio Gastaldo Remix)"
+    ],
+    [
+     2245,
+     "Schormann",
+     "Berg Walks (Lucio Gastaldo Remix)"
+    ],
+    [
+     2285,
+     "Schormann",
+     "Berg Walks (Lucio Gastaldo Remix)"
+    ],
+    [
+     2325,
+     "Schormann",
+     "Berg Walks (Lucio Gastaldo Remix)"
+    ],
+    [
+     2365,
+     "Funky Family",
+     "Last Xmass"
+    ],
+    [
+     2405,
+     "beetrooz",
+     "Take Me Anywhere"
+    ],
+    [
+     2445,
+     "Fran Baigo",
+     "Duat"
+    ],
+    [
+     2485,
+     "Fran Baigo",
+     "Duat"
+    ],
+    [
+     2525,
+     "Fran Baigo",
+     "Duat"
+    ],
+    [
+     2565,
+     "Christos Fourkis",
+     "Hale"
+    ],
+    [
+     2605,
+     "Fran Baigo",
+     "Duat"
+    ],
+    [
+     2645,
+     "Fran Baigo",
+     "Duat"
+    ],
+    [
+     2685,
+     "TECH IT DEEP",
+     "Maria Maria (Casa Mata Remix)"
+    ],
+    [
+     2725,
+     "ANQA",
+     "EMBER VEIL"
+    ],
+    [
+     2765,
+     "Fran Baigo",
+     "Duat"
+    ],
+    [
+     2805,
+     "Fran Baigo",
+     "Duat"
+    ],
+    [
+     2845,
+     "Techno DJ Project",
+     "Santa Anita Session #1"
+    ],
+    [
+     2885,
+     "Techno DJ Project",
+     "Santa Anita Session #1"
+    ],
+    [
+     2925,
+     "Techno DJ Project",
+     "Santa Anita Session #1"
+    ],
+    [
+     2965,
+     "Techno DJ Project",
+     "Santa Anita Session #1"
+    ],
+    [
+     3005,
+     "Techno DJ Project",
+     "Santa Anita Session #1"
+    ],
+    [
+     3045,
+     "Techno DJ Project",
+     "Santa Anita Session #1"
+    ],
+    [
+     3085,
+     "Dj__j.jr",
+     "Tanin rangarang 65"
+    ],
+    [
+     3125,
+     "Techno DJ Project",
+     "Santa Anita Session #1"
+    ],
+    [
+     3165,
+     "Marc Marzenit",
+     "Perron (Wehbba Remix)"
+    ],
+    [
+     3205,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     3245,
+     "Nicolas Viana",
+     "In the Dark"
+    ],
+    [
+     3285,
+     "Calvin Harris & Sam Smith",
+     "Promises (OFFAIAH Remix)"
+    ],
+    [
+     3325,
+     "Nicolas Viana",
+     "In the Dark"
+    ],
+    [
+     3365,
+     "Nicolas Viana",
+     "In the Dark"
+    ],
+    [
+     3405,
+     "Nicolas Viana",
+     "In the Dark"
+    ],
+    [
+     3445,
+     "Nicolas Viana",
+     "In the Dark"
+    ],
+    [
+     3485,
+     "Face Off",
+     "Cloudburst (Dub Mix)"
+    ],
+    [
+     3525,
+     "IN / ROTATION",
+     "Best of in / Rotation: 2022 (DJ Mix)"
+    ],
+    [
+     3565,
+     "Nicolas Viana",
+     "In the Dark"
+    ],
+    [
+     3605,
+     "Nicolas Viana",
+     "In the Dark"
+    ]
+   ]
+  },
+  {
+   "artist": "KIM COU",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    585,
+    945,
+    1065,
+    1305,
+    1545,
+    1745,
+    2185,
+    2265,
+    2625,
+    2865,
+    3105,
+    3305
+   ],
+   "ok": 14,
+   "n": 14,
+   "escuchado": [
+    [
+     5,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     45,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     85,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     125,
+     "Alex Kennon & Pete Tong",
+     "Apache"
+    ],
+    [
+     165,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     205,
+     "David Glass",
+     "In My Heart"
+    ],
+    [
+     245,
+     "Mondragon",
+     "Vertigo"
+    ],
+    [
+     285,
+     "Alex Kennon & Pete Tong",
+     "Apache"
+    ],
+    [
+     325,
+     "Fred again.., Duoteque & Orion Sun",
+     "ItsNotREEAALLLLLLLL"
+    ],
+    [
+     365,
+     "Betoko & Aaron Suiss",
+     "Intuition"
+    ],
+    [
+     405,
+     "Betoko & Aaron Suiss",
+     "Intuition"
+    ],
+    [
+     445,
+     "Betoko & Aaron Suiss",
+     "Intuition"
+    ],
+    [
+     485,
+     "Betoko & Aaron Suiss",
+     "Intuition"
+    ],
+    [
+     525,
+     "Betoko & Aaron Suiss",
+     "Intuition"
+    ],
+    [
+     565,
+     "Betoko & Aaron Suiss",
+     "Intuition"
+    ],
+    [
+     605,
+     "Speaking In Tongues",
+     "Burning"
+    ],
+    [
+     645,
+     "Speaking In Tongues",
+     "Burning"
+    ],
+    [
+     685,
+     "Speaking In Tongues",
+     "Burning"
+    ],
+    [
+     725,
+     "Speaking In Tongues",
+     "Burning"
+    ],
+    [
+     765,
+     "Aubrey Joshua",
+     "Peaceful Sleep"
+    ],
+    [
+     805,
+     "Speaking In Tongues",
+     "Burning"
+    ],
+    [
+     845,
+     "DavidF",
+     "My Dreams"
+    ],
+    [
+     885,
+     "Vlada Asanin & Joe Red",
+     "Losing You"
+    ],
+    [
+     925,
+     "Selma",
+     "Sympathie"
+    ],
+    [
+     965,
+     "Himszlow",
+     "Custo (Olivier Giacomotto Remix)"
+    ],
+    [
+     1005,
+     "JTVX",
+     "In My Mind"
+    ],
+    [
+     1045,
+     "Himszlow",
+     "Custo (Olivier Giacomotto Remix)"
+    ],
+    [
+     1085,
+     "CamelPhat & Josh Gigante",
+     "Your Mind"
+    ],
+    [
+     1125,
+     "mostafa ryad",
+     "London Eye, Pt. 2"
+    ],
+    [
+     1165,
+     "CamelPhat & Josh Gigante",
+     "Your Mind"
+    ],
+    [
+     1205,
+     "mostafa ryad",
+     "London Eye, Pt. 2"
+    ],
+    [
+     1245,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1285,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     1325,
+     "Joachim Pastor",
+     "Green Washer"
+    ],
+    [
+     1365,
+     "Joachim Pastor",
+     "Green Washer"
+    ],
+    [
+     1405,
+     "Joachim Pastor",
+     "Green Washer"
+    ],
+    [
+     1445,
+     "Joachim Pastor",
+     "Green Washer"
+    ],
+    [
+     1485,
+     "Joachim Pastor",
+     "Green Washer"
+    ],
+    [
+     1525,
+     "Joachim Pastor",
+     "Green Washer"
+    ],
+    [
+     1565,
+     "Vita V",
+     "Sorioneku (Edone Remix)"
+    ],
+    [
+     1605,
+     "Vita V",
+     "Sorioneku (Edone Remix)"
+    ],
+    [
+     1645,
+     "Vita V",
+     "Sorioneku (Edone Remix)"
+    ],
+    [
+     1685,
+     "Vita V",
+     "Sorioneku (Edone Remix)"
+    ],
+    [
+     1725,
+     "Vita V",
+     "Sorioneku (Edone Remix)"
+    ],
+    [
+     1765,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1805,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1845,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1885,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1925,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     1965,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     2005,
+     "AON",
+     "Drift"
+    ],
+    [
+     2045,
+     "Jonas Saalbach",
+     "Alive (feat. SBSTN)"
+    ],
+    [
+     2085,
+     "DJ SADO",
+     "Seduccion (Remix)"
+    ],
+    [
+     2125,
+     "DJ SADO",
+     "Seduccion (Remix)"
+    ],
+    [
+     2165,
+     "Nirvana",
+     "Smells Like Teen Spirit"
+    ],
+    [
+     2205,
+     "Henri Bergmann",
+     "Solar"
+    ],
+    [
+     2245,
+     "DJ SADO",
+     "Seduccion (Remix)"
+    ],
+    [
+     2285,
+     "Binaryh",
+     "Izar"
+    ],
+    [
+     2325,
+     "Marco Carola",
+     "Night And Day"
+    ],
+    [
+     2365,
+     "Binaryh",
+     "Izar"
+    ],
+    [
+     2405,
+     "Binaryh",
+     "Izar"
+    ],
+    [
+     2445,
+     "Maximin Neustado",
+     "Dark Matter Disco"
+    ],
+    [
+     2485,
+     "New Order",
+     "Blue Monday (2020 Digital Master)"
+    ],
+    [
+     2525,
+     "Dance Spirit & Adisyn",
+     "Portal From Mars"
+    ],
+    [
+     2565,
+     "Florian Tonträger",
+     "Stripper"
+    ],
+    [
+     2605,
+     "Ikyoto",
+     "Mathematics"
+    ],
+    [
+     2645,
+     "Kevin Paul",
+     "Dance Again"
+    ],
+    [
+     2685,
+     "Kevin Paul",
+     "Dance Again"
+    ],
+    [
+     2725,
+     "Mzbel",
+     "Asibolanga"
+    ],
+    [
+     2765,
+     "Fred again.., Duoteque & Orion Sun",
+     "ItsNotREEAALLLLLLLL"
+    ],
+    [
+     2805,
+     "Art Alfie",
+     "Hideouts"
+    ],
+    [
+     2845,
+     "Enrique Gongora",
+     "XTC (Serge Gee Remix)"
+    ],
+    [
+     2885,
+     "Aaron Suiss & Marcus Meinhardt",
+     "2Gether (Matan Caspi Remix)"
+    ],
+    [
+     2925,
+     "Mr. V",
+     "Jus Dance (Quentin Harris Re-Production)"
+    ],
+    [
+     2965,
+     "Pato Pescio",
+     "Wired to Oblivion"
+    ],
+    [
+     3005,
+     "Sadrican",
+     "Find Your Way"
+    ],
+    [
+     3045,
+     "Quantum-P & Solarya",
+     "Hypnosis"
+    ],
+    [
+     3085,
+     "TECH IT DEEP",
+     "Maria Maria (Casa Mata Remix)"
+    ],
+    [
+     3125,
+     "Carlos Marquez",
+     "The Sound of Violence"
+    ],
+    [
+     3165,
+     "Carlos Marquez",
+     "The Sound of Violence"
+    ],
+    [
+     3205,
+     "Cassius",
+     "The Sound of Violence (Narcotic Thrust Remix)"
+    ],
+    [
+     3245,
+     "Carlos Marquez",
+     "The Sound of Violence"
+    ],
+    [
+     3285,
+     "Cassius",
+     "The Sound of Violence (Narcotic Thrust Remix)"
+    ],
+    [
+     3325,
+     "Ivory (IT)",
+     "Try (Club Edit)"
+    ],
+    [
+     3365,
+     "Ivory (IT)",
+     "Try (Club Edit)"
+    ],
+    [
+     3405,
+     "Ivory (IT)",
+     "Try (Club Edit)"
+    ],
+    [
+     3445,
+     "Ivory (IT)",
+     "Try (Club Edit)"
+    ],
+    [
+     3485,
+     "Ivory (IT)",
+     "Try (Club Edit)"
+    ],
+    [
+     3525,
+     "Ivory (IT)",
+     "Try (Club Edit)"
+    ],
+    [
+     3565,
+     "Ivory (IT)",
+     "Try (Club Edit)"
+    ],
+    [
+     3605,
+     "Argy & Son of Son",
+     "Faust"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 87.5
+}
