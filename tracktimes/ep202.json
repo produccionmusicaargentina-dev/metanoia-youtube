@@ -1,0 +1,489 @@
+{
+ "ep": 202,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Monostone",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    625,
+    1025,
+    1265,
+    1745,
+    2025,
+    2185,
+    2465,
+    2825,
+    3105,
+    3345
+   ],
+   "ok": 12,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Ewan Rill",
+     "Flowing Happiness (Marway Remix)"
+    ],
+    [
+     45,
+     "Ewan Rill",
+     "Flowing Happiness (Marway Remix)"
+    ],
+    [
+     85,
+     "Ewan Rill",
+     "Flowing Happiness (Marway Remix)"
+    ],
+    [
+     125,
+     "John Summit & Guz",
+     "What a Life (feat. Stevie Appleton)"
+    ],
+    [
+     165,
+     "Davi & Definition",
+     "Désolé"
+    ],
+    [
+     205,
+     "Naum Gabo",
+     "Hantas"
+    ],
+    [
+     245,
+     "Ewan Rill",
+     "Flowing Happiness (Marway Remix)"
+    ],
+    [
+     285,
+     "Ewan Rill",
+     "Flowing Happiness (Marway Remix)"
+    ],
+    [
+     325,
+     "moonbooter",
+     "sequenzer 9 (dark night studio mix)"
+    ],
+    [
+     365,
+     "Alvaro Albarran",
+     "Tubah - Single"
+    ],
+    [
+     405,
+     "Davide Mazzilli",
+     "The Beat"
+    ],
+    [
+     445,
+     "Under Sanctions",
+     "Party On Tattooine"
+    ],
+    [
+     485,
+     "Under Sanctions",
+     "Party On Tattooine"
+    ],
+    [
+     525,
+     "Under Sanctions",
+     "Party On Tattooine"
+    ],
+    [
+     565,
+     "Under Sanctions",
+     "Party On Tattooine"
+    ],
+    [
+     605,
+     "Dj Afonso de Vic",
+     "Shake It"
+    ],
+    [
+     645,
+     "Silver Panda, G.O.D.A. & Maze 28",
+     "Mosaic (QDream Remix)"
+    ],
+    [
+     685,
+     "Iio",
+     "Rapture (Lametta Made2chill Remix) [feat. Nadia Ali]"
+    ],
+    [
+     725,
+     "Silver Panda, G.O.D.A. & Maze 28",
+     "Mosaic (QDream Remix)"
+    ],
+    [
+     765,
+     "JazzRak & Rafique",
+     "Believe in God"
+    ],
+    [
+     805,
+     "Silver Panda, G.O.D.A. & Maze 28",
+     "Mosaic (QDream Remix)"
+    ],
+    [
+     845,
+     "Silver Panda, G.O.D.A. & Maze 28",
+     "Mosaic"
+    ],
+    [
+     885,
+     "Silver Panda, G.O.D.A. & Maze 28",
+     "Mosaic (QDream Remix)"
+    ],
+    [
+     925,
+     "Somebody Hear Me",
+     "True Love"
+    ],
+    [
+     965,
+     "JazzRak & Rafique",
+     "Believe in God"
+    ],
+    [
+     1005,
+     "KREAM",
+     "Arrival"
+    ],
+    [
+     1045,
+     "Pysh",
+     "Pojde (feat. Zazula) [Marcus Meinhardt Remix]"
+    ],
+    [
+     1085,
+     "KREAM",
+     "Arrival"
+    ],
+    [
+     1125,
+     "Pysh",
+     "Pojde (feat. Zazula) [Marcus Meinhardt Remix]"
+    ],
+    [
+     1165,
+     "Pysh",
+     "Pojde (feat. Zazula) [Marcus Meinhardt Remix]"
+    ],
+    [
+     1205,
+     "Pysh",
+     "Pojde (feat. Zazula) [Marcus Meinhardt Remix]"
+    ],
+    [
+     1245,
+     "Pysh",
+     "Pojde (feat. Zazula) [Marcus Meinhardt Remix]"
+    ],
+    [
+     1285,
+     "Marco Bedini",
+     "Shaira"
+    ],
+    [
+     1325,
+     "Marco Bedini",
+     "Shaira"
+    ],
+    [
+     1365,
+     "Y-Project",
+     "Migration"
+    ],
+    [
+     1405,
+     "Marco Bedini",
+     "Shaira"
+    ],
+    [
+     1445,
+     "Electro Blues",
+     "Deborah'S Theme (Electro Blues Jet Set Mix)"
+    ],
+    [
+     1485,
+     "Marco Bedini",
+     "Shaira"
+    ],
+    [
+     1525,
+     "Three Drives",
+     "Greece 2000 (Sequ3l 2am Remix)"
+    ],
+    [
+     1565,
+     "Marco Bedini",
+     "Shaira"
+    ],
+    [
+     1605,
+     "Sqnc",
+     "Quasar"
+    ],
+    [
+     1645,
+     "Sqnc",
+     "Quasar"
+    ],
+    [
+     1685,
+     "Dj Piligrim",
+     "Дед на стиле"
+    ],
+    [
+     1725,
+     "Auggie & Ivory (IT)",
+     "Promise"
+    ],
+    [
+     1765,
+     "Manu Cerasa & Q.U.A.K.E",
+     "Critical"
+    ],
+    [
+     1805,
+     "Manu Cerasa & Q.U.A.K.E",
+     "Critical"
+    ],
+    [
+     1845,
+     "Manu Cerasa & Q.U.A.K.E",
+     "Critical"
+    ],
+    [
+     1885,
+     "Manu Cerasa & Q.U.A.K.E",
+     "Critical"
+    ],
+    [
+     1925,
+     "Manu Cerasa & Q.U.A.K.E",
+     "Critical"
+    ],
+    [
+     1965,
+     "Martin KOSS & Cafe De Anatolia",
+     "Shiva"
+    ],
+    [
+     2005,
+     "Marcos Barrios, Len Mora & Joaquin Postigo",
+     "Tribaile (Len Mora & Joaquin Postigo)"
+    ],
+    [
+     2045,
+     "Alper Yigit & Two-Gun",
+     "Vulpecula"
+    ],
+    [
+     2085,
+     "Alper Yigit & Two-Gun",
+     "Vulpecula"
+    ],
+    [
+     2125,
+     "Alper Yigit & Two-Gun",
+     "Vulpecula"
+    ],
+    [
+     2165,
+     "Adam Ten & Rafael",
+     "Beat Goes On"
+    ],
+    [
+     2205,
+     "Gabriel Boni, Tolex & Leo Gussem",
+     "Party in Peace (Radio Mix)"
+    ],
+    [
+     2245,
+     "Gabriel Boni, Tolex & Leo Gussem",
+     "Party in Peace (Radio Mix)"
+    ],
+    [
+     2285,
+     "Gabriel Boni, Tolex & Leo Gussem",
+     "Party in Peace (Radio Mix)"
+    ],
+    [
+     2325,
+     "Gabriel Boni, Tolex & Leo Gussem",
+     "Party in Peace (Radio Mix)"
+    ],
+    [
+     2365,
+     "Gabriel Boni, Tolex & Leo Gussem",
+     "Party in Peace (Radio Mix)"
+    ],
+    [
+     2405,
+     "Kudbeu & Kana",
+     "Hypnotic"
+    ],
+    [
+     2445,
+     "Planet Funk",
+     "Chase the Sun (Makebo Remix - Extended Mix)"
+    ],
+    [
+     2485,
+     "Influence",
+     "Undercover"
+    ],
+    [
+     2525,
+     "Influence",
+     "Undercover"
+    ],
+    [
+     2565,
+     "Carl Cox",
+     "I Want You (Josh Butler Remix - Mixed)"
+    ],
+    [
+     2605,
+     "Influence",
+     "Undercover"
+    ],
+    [
+     2645,
+     "Influence",
+     "Undercover"
+    ],
+    [
+     2685,
+     "Dj Vaxtor",
+     "Dancing With Pain"
+    ],
+    [
+     2725,
+     "Influence",
+     "Undercover"
+    ],
+    [
+     2765,
+     "Influence",
+     "Undercover"
+    ],
+    [
+     2805,
+     "Influence",
+     "Undercover"
+    ],
+    [
+     2845,
+     "Patrick Ruprecht",
+     "There Is No Reality"
+    ],
+    [
+     2885,
+     "Patrick Ruprecht",
+     "There Is No Reality"
+    ],
+    [
+     2925,
+     "Patrick Ruprecht",
+     "There Is No Reality"
+    ],
+    [
+     2965,
+     "Patrick Ruprecht",
+     "There Is No Reality"
+    ],
+    [
+     3005,
+     "Patrick Ruprecht",
+     "There Is No Reality"
+    ],
+    [
+     3045,
+     "Patrick Ruprecht",
+     "There Is No Reality"
+    ],
+    [
+     3085,
+     "Blackchild (ITA)",
+     "Te Conoci"
+    ],
+    [
+     3125,
+     "Cherry (UA)",
+     "Apollo"
+    ],
+    [
+     3165,
+     "Gareth Stirling",
+     "Wallop"
+    ],
+    [
+     3205,
+     "Cherry (UA)",
+     "Apollo"
+    ],
+    [
+     3245,
+     "Daniel Bruns",
+     "Physical Dynamics"
+    ],
+    [
+     3285,
+     "NOWLAYDOWN",
+     "Eagle"
+    ],
+    [
+     3325,
+     "Cherry (UA)",
+     "Apollo"
+    ],
+    [
+     3365,
+     "Eynka",
+     "Beyond Us (Adriatique Remix)"
+    ],
+    [
+     3405,
+     "Eynka",
+     "Beyond Us (Adriatique Remix)"
+    ],
+    [
+     3445,
+     "Eynka",
+     "Beyond Us (Adriatique Remix)"
+    ],
+    [
+     3485,
+     "Eynka",
+     "Beyond Us (Adriatique Remix)"
+    ],
+    [
+     3525,
+     "Eynka",
+     "Beyond Us (Adriatique Remix)"
+    ],
+    [
+     3565,
+     "Eynka",
+     "Beyond Us (Adriatique Remix)"
+    ],
+    [
+     3605,
+     "Eynka",
+     "Beyond Us (Adriatique Remix)"
+    ],
+    [
+     3645,
+     "Madonna",
+     "Jump"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.1
+}

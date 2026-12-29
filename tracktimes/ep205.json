@@ -1,0 +1,972 @@
+{
+ "ep": 205,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Karly K",
+   "start": 0,
+   "times": [
+    0,
+    385,
+    785,
+    1105,
+    1465,
+    1625,
+    1905,
+    2245,
+    2585,
+    2985,
+    3345
+   ],
+   "ok": 10,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Dj Mario Andretti",
+     "Flowers"
+    ],
+    [
+     45,
+     "Sound Quelle",
+     "Meifeng"
+    ],
+    [
+     85,
+     "Sound Quelle",
+     "Meifeng"
+    ],
+    [
+     125,
+     "Sound Quelle",
+     "Meifeng"
+    ],
+    [
+     165,
+     "Sound Quelle",
+     "Meifeng"
+    ],
+    [
+     205,
+     "Sound Quelle",
+     "Meifeng"
+    ],
+    [
+     285,
+     "Sound Quelle",
+     "Meifeng"
+    ],
+    [
+     405,
+     "Sound Quelle",
+     "Ilelle-Lakele"
+    ],
+    [
+     445,
+     "Sound Quelle",
+     "Ilelle-Lakele"
+    ],
+    [
+     485,
+     "Sound Quelle",
+     "Ilelle-Lakele"
+    ],
+    [
+     565,
+     "Sound Quelle",
+     "Ilelle-Lakele"
+    ],
+    [
+     605,
+     "Sound Quelle",
+     "Ilelle-Lakele"
+    ],
+    [
+     645,
+     "Sound Quelle",
+     "Ilelle-Lakele"
+    ],
+    [
+     685,
+     "Munir Amastha",
+     "Can You Feel the Night (One Opinion Remix) [feat. Sauli Harper]"
+    ],
+    [
+     805,
+     "PROFF & Idd Aziz",
+     "Mipango"
+    ],
+    [
+     845,
+     "PROFF & Idd Aziz",
+     "Mipango"
+    ],
+    [
+     885,
+     "PROFF & Idd Aziz",
+     "Mipango"
+    ],
+    [
+     965,
+     "PROFF & Idd Aziz",
+     "Mipango"
+    ],
+    [
+     1005,
+     "PROFF & Idd Aziz",
+     "Mipango"
+    ],
+    [
+     1045,
+     "PROFF & Idd Aziz",
+     "Mipango"
+    ],
+    [
+     1085,
+     "PROFF & Idd Aziz",
+     "Mipango"
+    ],
+    [
+     1125,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1165,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1205,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1245,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1285,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1325,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1365,
+     "DJ Lopetoms",
+     "Aereo Mix Vol #2"
+    ],
+    [
+     1405,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1445,
+     "Felipe Novaes",
+     "Void"
+    ],
+    [
+     1485,
+     "Chris Cargo",
+     "Ascension"
+    ],
+    [
+     1525,
+     "Chris Cargo",
+     "Ascension"
+    ],
+    [
+     1565,
+     "Chris Cargo",
+     "Ascension"
+    ],
+    [
+     1605,
+     "Chris Cargo",
+     "Ascension"
+    ],
+    [
+     1645,
+     "Coeus",
+     "Homecoming"
+    ],
+    [
+     1685,
+     "Coeus",
+     "Homecoming"
+    ],
+    [
+     1725,
+     "Coeus",
+     "Homecoming"
+    ],
+    [
+     1765,
+     "Coeus",
+     "Homecoming"
+    ],
+    [
+     1805,
+     "Coeus",
+     "Homecoming"
+    ],
+    [
+     1845,
+     "Coeus",
+     "Homecoming"
+    ],
+    [
+     1885,
+     "Coeus",
+     "Homecoming"
+    ],
+    [
+     1925,
+     "Sound Quelle & Jiminy Hop",
+     "Luce"
+    ],
+    [
+     1965,
+     "Sound Quelle & Jiminy Hop",
+     "Luce"
+    ],
+    [
+     2005,
+     "Sound Quelle & Jiminy Hop",
+     "Luce"
+    ],
+    [
+     2045,
+     "Ahmed Spins",
+     "Anchor Point (feat. Stevo Atambire)"
+    ],
+    [
+     2085,
+     "DJ Jose",
+     "Bring Me Back (Alex H Dub Mix)"
+    ],
+    [
+     2125,
+     "Sound Quelle & Jiminy Hop",
+     "Luce"
+    ],
+    [
+     2165,
+     "Sound Quelle & Jiminy Hop",
+     "Luce"
+    ],
+    [
+     2205,
+     "Lee North",
+     "Speed of Light"
+    ],
+    [
+     2285,
+     "Dipolair",
+     "Orbit (Mixed)"
+    ],
+    [
+     2325,
+     "Dipolair",
+     "Orbit (Mixed)"
+    ],
+    [
+     2365,
+     "Dipolair",
+     "Orbit (Mixed)"
+    ],
+    [
+     2405,
+     "DJ Amadeus",
+     "Berlin (feat. Mario Sebastian) [Swab & Joey Mova Radio Edit]"
+    ],
+    [
+     2445,
+     "deadmau5",
+     "Strobe"
+    ],
+    [
+     2485,
+     "Elderbrook & Emmit Fenn",
+     "I’ll Find My Way To You"
+    ],
+    [
+     2525,
+     "Danekoo1",
+     "Amenoo (Remastered 2025)"
+    ],
+    [
+     2565,
+     "Atlantik",
+     "Gezeitenkoenig"
+    ],
+    [
+     2605,
+     "Khåen",
+     "Ferdinand"
+    ],
+    [
+     2645,
+     "Khåen",
+     "Ferdinand"
+    ],
+    [
+     2685,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2725,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2765,
+     "Khåen",
+     "Ferdinand"
+    ],
+    [
+     2805,
+     "Khåen",
+     "Ferdinand"
+    ],
+    [
+     2845,
+     "Khåen",
+     "Ferdinand"
+    ],
+    [
+     2885,
+     "Khåen",
+     "Ferdinand"
+    ],
+    [
+     2925,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     2965,
+     "OZBEK",
+     "Rooftop"
+    ],
+    [
+     3005,
+     "Rauschhaus",
+     "Mindworm (Ruben Karapetyan Remix)"
+    ],
+    [
+     3045,
+     "Rauschhaus",
+     "Mindworm"
+    ],
+    [
+     3085,
+     "Rauschhaus",
+     "Mindworm (Ruben Karapetyan Remix)"
+    ],
+    [
+     3125,
+     "M5K",
+     "Marcy Ave Parlay"
+    ],
+    [
+     3165,
+     "Rauschhaus",
+     "Mindworm"
+    ],
+    [
+     3205,
+     "Rauschhaus",
+     "Mindworm"
+    ],
+    [
+     3245,
+     "Disclosure",
+     "Expressing What Matters"
+    ],
+    [
+     3285,
+     "Weir",
+     "Innerbloom (feat. Tanner Fruit & Cassie Wilson)"
+    ],
+    [
+     3325,
+     "Spiky Cactus",
+     "No Limits"
+    ],
+    [
+     3365,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3405,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3445,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3485,
+     "Estiva",
+     "Via Infinita (Extended Mix)"
+    ],
+    [
+     3525,
+     "Red Eyes",
+     "Long Ago"
+    ],
+    [
+     3565,
+     "Andrea Toma & Bongoloverz",
+     "Master Loop / Power of Music (feat. An-Tonic) [Mixed]"
+    ]
+   ]
+  },
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    665,
+    905,
+    1105,
+    1305,
+    1645,
+    1985,
+    2265,
+    2505,
+    2825,
+    3145,
+    3385,
+    3705
+   ],
+   "ok": 13,
+   "n": 14,
+   "escuchado": [
+    [
+     5,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     45,
+     "Garsi",
+     "Life On Mars"
+    ],
+    [
+     85,
+     "Garsi",
+     "Life On Mars"
+    ],
+    [
+     125,
+     "Garsi",
+     "Life On Mars"
+    ],
+    [
+     165,
+     "Garsi",
+     "Life On Mars"
+    ],
+    [
+     205,
+     "Eric Prydz & Floyd",
+     "Proper Education (Radio Edit)"
+    ],
+    [
+     245,
+     "Garsi",
+     "Life On Mars"
+    ],
+    [
+     285,
+     "Garsi",
+     "Life On Mars"
+    ],
+    [
+     325,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     365,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     405,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     445,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     485,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     525,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     565,
+     "Starkato",
+     "Python"
+    ],
+    [
+     605,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     645,
+     "Hidden Empire",
+     "Alright"
+    ],
+    [
+     685,
+     "Alon Halperin",
+     "Mescaline"
+    ],
+    [
+     725,
+     "Hypaton & David Guetta",
+     "Be My Lover (feat. La Bouche) [2023 Mix] [Extended Mix]"
+    ],
+    [
+     765,
+     "Alon Halperin",
+     "Mescaline"
+    ],
+    [
+     805,
+     "Alon Halperin",
+     "Mescaline"
+    ],
+    [
+     845,
+     "Taylor Swift",
+     "Is It Over Now? (Taylor's Version) [From The Vault]"
+    ],
+    [
+     885,
+     "Alon Halperin",
+     "Mescaline"
+    ],
+    [
+     925,
+     "Lessovsky",
+     "Freaky Roses (Rebrn Remix)"
+    ],
+    [
+     965,
+     "Lessovsky",
+     "Freaky Roses (Rebrn Remix)"
+    ],
+    [
+     1005,
+     "Lessovsky",
+     "Freaky Roses (Rebrn Remix)"
+    ],
+    [
+     1045,
+     "Lessovsky",
+     "Freaky Roses (Rebrn Remix)"
+    ],
+    [
+     1085,
+     "Lessovsky",
+     "Freaky Roses (Rebrn Remix)"
+    ],
+    [
+     1125,
+     "GRAZZE",
+     "Maya!"
+    ],
+    [
+     1165,
+     "RÜFÜS DU SOL",
+     "On My Knees (Cassian Remix)"
+    ],
+    [
+     1205,
+     "Trilucid",
+     "Atomised"
+    ],
+    [
+     1245,
+     "GRAZZE",
+     "Maya!"
+    ],
+    [
+     1285,
+     "GRAZZE",
+     "Maya!"
+    ],
+    [
+     1325,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1365,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1405,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1445,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1485,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1525,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1565,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1605,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1645,
+     "Pelace",
+     "Kali (Hollt Remix)"
+    ],
+    [
+     1685,
+     "Unknown Artist ‎",
+     "Materie Prima (Nanel002)"
+    ],
+    [
+     1725,
+     "Becky Hill & David Guetta",
+     "Remember (Benny Benassi Remix)"
+    ],
+    [
+     1765,
+     "mostafa ryad",
+     "London's Eye"
+    ],
+    [
+     1805,
+     "mostafa ryad",
+     "London's Eye"
+    ],
+    [
+     1845,
+     "mostafa ryad",
+     "London's Eye"
+    ],
+    [
+     1885,
+     "mostafa ryad",
+     "London's Eye"
+    ],
+    [
+     1925,
+     "Shouse",
+     "Love Tonight (DEE-VISION, Victor Martelli Remix)"
+    ],
+    [
+     1965,
+     "Guille Placencia & George Privatti",
+     "What a Bam"
+    ],
+    [
+     2005,
+     "DJ Chus & Olly Klars",
+     "To The Moon (feat. Tosz) [Radio Edit]"
+    ],
+    [
+     2045,
+     "DJ Chus & Olly Klars",
+     "To The Moon (feat. Tosz) [Radio Edit]"
+    ],
+    [
+     2085,
+     "Asad Sheikh",
+     "Along Came Polly (Mixed)"
+    ],
+    [
+     2125,
+     "Iker Jiménez",
+     "Horizoon"
+    ],
+    [
+     2165,
+     "DJ Chus & Olly Klars",
+     "To The Moon (feat. Tosz) [Radio Edit]"
+    ],
+    [
+     2205,
+     "Starkato",
+     "Python"
+    ],
+    [
+     2245,
+     "DJ Chus & Olly Klars",
+     "To The Moon (feat. Tosz) [Radio Edit]"
+    ],
+    [
+     2285,
+     "Anturage & Alexey Union",
+     "Love Over Hate (Ivory Remix) [feat. Aves Volare]"
+    ],
+    [
+     2325,
+     "Anturage & Alexey Union",
+     "Love Over Hate (Ivory Remix) [feat. Aves Volare]"
+    ],
+    [
+     2365,
+     "Anturage & Alexey Union",
+     "Love Over Hate (Ivory Remix) [feat. Aves Volare]"
+    ],
+    [
+     2405,
+     "LumoCore",
+     "Stronger Than Yesterday"
+    ],
+    [
+     2445,
+     "Anturage & Alexey Union",
+     "Love Over Hate (Ivory Remix) [feat. Aves Volare]"
+    ],
+    [
+     2485,
+     "Anturage & Alexey Union",
+     "Love Over Hate (Ivory Remix) [feat. Aves Volare]"
+    ],
+    [
+     2525,
+     "ARTBAT & Dino Lenny",
+     "Our Space"
+    ],
+    [
+     2565,
+     "ARTBAT & Dino Lenny",
+     "Our Space"
+    ],
+    [
+     2605,
+     "ARTBAT & Dino Lenny",
+     "Our Space"
+    ],
+    [
+     2645,
+     "ARTBAT & Dino Lenny",
+     "Our Space"
+    ],
+    [
+     2685,
+     "ARTBAT & Dino Lenny",
+     "Our Space"
+    ],
+    [
+     2725,
+     "ARTBAT & Dino Lenny",
+     "Our Space"
+    ],
+    [
+     2765,
+     "ARTBAT & Dino Lenny",
+     "Our Space"
+    ],
+    [
+     2805,
+     "Biscits",
+     "Wait A Minute"
+    ],
+    [
+     2845,
+     "Ruben Karapetyan",
+     "Meteorite (Jerome Isma-Ae Remix)"
+    ],
+    [
+     2885,
+     "Ruben Karapetyan",
+     "Meteorite (Jerome Isma-Ae Remix)"
+    ],
+    [
+     2925,
+     "Ruben Karapetyan",
+     "Meteorite (Jerome Isma-Ae Remix)"
+    ],
+    [
+     2965,
+     "Ruben Karapetyan",
+     "Meteorite (Jerome Isma-Ae Remix)"
+    ],
+    [
+     3005,
+     "Ruben Karapetyan",
+     "Meteorite (Jerome Isma-Ae Remix)"
+    ],
+    [
+     3045,
+     "Ruben Karapetyan",
+     "Meteorite (Jerome Isma-Ae Remix)"
+    ],
+    [
+     3085,
+     "Alex Dolby",
+     "Sintesi (Original)"
+    ],
+    [
+     3125,
+     "Ruben Karapetyan",
+     "Meteorite (Jerome Isma-Ae Remix)"
+    ],
+    [
+     3165,
+     "Cherry (UA)",
+     "Medea"
+    ],
+    [
+     3205,
+     "Cherry (UA)",
+     "Medea"
+    ],
+    [
+     3245,
+     "Cherry (UA)",
+     "Medea"
+    ],
+    [
+     3285,
+     "Cherry (UA)",
+     "Medea"
+    ],
+    [
+     3325,
+     "Cherry (UA)",
+     "Medea"
+    ],
+    [
+     3365,
+     "Cherry (UA)",
+     "Medea"
+    ],
+    [
+     3405,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3445,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3485,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3525,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3565,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3605,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3645,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3685,
+     "Rafael Cerato & ID ID",
+     "Failure"
+    ],
+    [
+     3725,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     3765,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     3805,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     3845,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     3885,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     3925,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     3965,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     4005,
+     "Anyma",
+     "The Answer"
+    ],
+    [
+     4045,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 82.6
+}
