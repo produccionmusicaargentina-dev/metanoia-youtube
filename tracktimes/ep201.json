@@ -1,0 +1,487 @@
+{
+ "ep": 201,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Vicco Mol",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    745,
+    1045,
+    1345,
+    1545,
+    2025,
+    2385,
+    2825,
+    3425
+   ],
+   "ok": 8,
+   "n": 10,
+   "escuchado": [
+    [
+     5,
+     "Altraajamz & Black Desciple",
+     "Inside Job"
+    ],
+    [
+     45,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     85,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     125,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     165,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     205,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     245,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     285,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     325,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     365,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     405,
+     "Dance Spirit",
+     "Kindisch Stories (Continuous Mix)"
+    ],
+    [
+     445,
+     "Ultravizion",
+     "House's Chimney"
+    ],
+    [
+     485,
+     "Da Vynalist",
+     "Made by Africa"
+    ],
+    [
+     525,
+     "Kostakis",
+     "Telos (Matchy Remix)"
+    ],
+    [
+     565,
+     "Ultravizion",
+     "House's Chimney"
+    ],
+    [
+     605,
+     "Blue Amazon & Zak Gee",
+     "Nutcracker (Nihil Young Less Hate Remix)"
+    ],
+    [
+     645,
+     "Deep Essentials & L.A. DAVE",
+     "Tembisa to Nairobi (HD Mix)"
+    ],
+    [
+     685,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     725,
+     "Krankbrother",
+     "Dreamscape (Fort Romeau Remix)"
+    ],
+    [
+     765,
+     "Evren Furtuna",
+     "So Far Away"
+    ],
+    [
+     805,
+     "Evren Furtuna",
+     "So Far Away"
+    ],
+    [
+     845,
+     "BOKANG BUHLE & Chef Charman Syd",
+     "Inkundla"
+    ],
+    [
+     885,
+     "Evren Furtuna",
+     "So Far Away"
+    ],
+    [
+     925,
+     "Evren Furtuna",
+     "So Far Away"
+    ],
+    [
+     965,
+     "Vlad Caia",
+     "Sidepoint"
+    ],
+    [
+     1005,
+     "Mphow Nine2wo & Gabriel RSA",
+     "Dopeness"
+    ],
+    [
+     1125,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     1165,
+     "Raw",
+     "Unbe (Erick 'More' Mix)"
+    ],
+    [
+     1205,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     1245,
+     "Dj Nariman",
+     "Dreams"
+    ],
+    [
+     1285,
+     "Kelvin Momo & Stixx",
+     "Umhlaba (feat. MKeyz, Chley & Nvcho)"
+    ],
+    [
+     1325,
+     "Time Of His Temptations",
+     "Small Fish, Small Pond"
+    ],
+    [
+     1365,
+     "Jelly For The Babies",
+     "Sleepless"
+    ],
+    [
+     1405,
+     "Jelly For The Babies",
+     "Sleepless"
+    ],
+    [
+     1445,
+     "Jelly For The Babies",
+     "Sleepless"
+    ],
+    [
+     1485,
+     "Jelly For The Babies",
+     "Sleepless"
+    ],
+    [
+     1525,
+     "Jelly For The Babies",
+     "Sleepless"
+    ],
+    [
+     1565,
+     "Hot Tuneik",
+     "Lalalang"
+    ],
+    [
+     1605,
+     "Purple Disco Machine & ÁSDÍS",
+     "Beat Of Your Heart"
+    ],
+    [
+     1645,
+     "Hot Tuneik",
+     "Lalalang"
+    ],
+    [
+     1685,
+     "Hot Tuneik",
+     "Lalalang"
+    ],
+    [
+     1725,
+     "Solo Thato",
+     "Someday"
+    ],
+    [
+     1765,
+     "Hot Tuneik",
+     "Lalalang"
+    ],
+    [
+     1805,
+     "Hot Tuneik",
+     "Lalalang"
+    ],
+    [
+     1845,
+     "Hot Tuneik",
+     "Lalalang"
+    ],
+    [
+     1885,
+     "Hot Tuneik",
+     "Lalalang"
+    ],
+    [
+     1925,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     1965,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     2005,
+     "Tobias Schulz",
+     "Ah Johnny"
+    ],
+    [
+     2045,
+     "Francisco Allendes & Felipe Venegas",
+     "Llovizna"
+    ],
+    [
+     2125,
+     "Francisco Allendes & Felipe Venegas",
+     "Llovizna"
+    ],
+    [
+     2165,
+     "Francisco Allendes & Felipe Venegas",
+     "Llovizna"
+    ],
+    [
+     2205,
+     "Francisco Allendes & Felipe Venegas",
+     "Llovizna"
+    ],
+    [
+     2285,
+     "T.Markakis",
+     "Desire"
+    ],
+    [
+     2325,
+     "T.Markakis",
+     "Desire"
+    ],
+    [
+     2365,
+     "T.Markakis",
+     "Desire"
+    ],
+    [
+     2405,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2445,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2485,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2525,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2565,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2605,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2645,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2685,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2725,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2765,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2805,
+     "Krav",
+     "So Deep"
+    ],
+    [
+     2845,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     2885,
+     "Astral Dune",
+     "Electric Driftrix"
+    ],
+    [
+     2925,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     2965,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     3005,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     3045,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     3085,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     3125,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     3165,
+     "Nhar",
+     "Appel Lointain"
+    ],
+    [
+     3205,
+     "Dawn Deep",
+     "BAIANA (DAWN DEEP REVISION)"
+    ],
+    [
+     3245,
+     "Jelly For The Babies",
+     "Pretend (feat. Veliko) [Mass Digital Remix]"
+    ],
+    [
+     3285,
+     "Jelly For The Babies",
+     "Pretend (feat. Veliko) [Mass Digital Remix]"
+    ],
+    [
+     3325,
+     "Jelly For The Babies",
+     "Pretend (feat. Veliko) [Mass Digital Remix]"
+    ],
+    [
+     3365,
+     "Jelly For The Babies",
+     "Pretend (feat. Veliko) [Mass Digital Remix]"
+    ],
+    [
+     3405,
+     "Jelly For The Babies",
+     "Pretend (feat. Veliko) [Mass Digital Remix]"
+    ],
+    [
+     3445,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3485,
+     "Altraajamz, Da Vynalist & EnoSoul",
+     "For Rhey"
+    ],
+    [
+     3525,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3565,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3605,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3645,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3685,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3725,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3765,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ],
+    [
+     3805,
+     "A. Rassevich",
+     "Colour Me Out (Arco Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.4
+}

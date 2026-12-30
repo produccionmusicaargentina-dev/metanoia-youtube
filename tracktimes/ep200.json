@@ -1,0 +1,1023 @@
+{
+ "ep": 200,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "LANNA",
+   "start": 0,
+   "times": [
+    0,
+    665,
+    865,
+    1225,
+    1585,
+    1945,
+    2145,
+    2585,
+    2825,
+    3185,
+    3505,
+    3745
+   ],
+   "ok": 11,
+   "n": 12,
+   "escuchado": [
+    [
+     5,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     45,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     85,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     125,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     165,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     205,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     245,
+     "Laughing Man & Viktor Udvari",
+     "Shades"
+    ],
+    [
+     285,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     325,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     365,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     405,
+     "Beanfield",
+     "Tides (Beanfield Chant Mix)"
+    ],
+    [
+     445,
+     "Beanfield",
+     "Tides (feat. Bajka) [Toto Chiavetta Edition 2022]"
+    ],
+    [
+     485,
+     "Philipp Neubert",
+     "Early in the Morning"
+    ],
+    [
+     525,
+     "Spiky Cactus",
+     "No Limits"
+    ],
+    [
+     565,
+     "Luch",
+     "Shepard's Tone"
+    ],
+    [
+     605,
+     "Luch",
+     "Shepard's Tone"
+    ],
+    [
+     645,
+     "Kerri Chandler",
+     "Atmosphere (The Lost Dubs)"
+    ],
+    [
+     685,
+     "Sebastian Haas & Lanna M",
+     "White Shadows"
+    ],
+    [
+     725,
+     "Betoko",
+     "Jupiterness"
+    ],
+    [
+     765,
+     "Luch",
+     "Shepard's Tone"
+    ],
+    [
+     805,
+     "Kerri Chandler",
+     "Atmosphere (The Lost Dubs)"
+    ],
+    [
+     845,
+     "Paolo Rocco",
+     "People Say (Nic Fanciulli Remix)"
+    ],
+    [
+     885,
+     "Sebastian Haas & Lanna M",
+     "Endless Nights"
+    ],
+    [
+     925,
+     "Sebastian Haas & Lanna M",
+     "Endless Nights"
+    ],
+    [
+     965,
+     "Sebastian Carter",
+     "Klangbild"
+    ],
+    [
+     1005,
+     "Vintage Culture",
+     "Space"
+    ],
+    [
+     1045,
+     "Sebastian Haas & Lanna M",
+     "Endless Nights"
+    ],
+    [
+     1085,
+     "Patrice Bäumel",
+     "Serpent"
+    ],
+    [
+     1125,
+     "Patrice Bäumel",
+     "Serpent"
+    ],
+    [
+     1165,
+     "Sebastian Haas & Lanna M",
+     "Endless Nights"
+    ],
+    [
+     1205,
+     "Duke Dumont",
+     "Ocean Drive (Purple Disco Machine Remix)"
+    ],
+    [
+     1245,
+     "St Germain",
+     "Thank U Mum (K&f Edit)"
+    ],
+    [
+     1285,
+     "Exposé",
+     "Come Go With Me"
+    ],
+    [
+     1325,
+     "Duke Dumont",
+     "Ocean Drive (Purple Disco Machine Remix)"
+    ],
+    [
+     1365,
+     "Afrika Bambaataa",
+     "Soul Makossa"
+    ],
+    [
+     1405,
+     "St Germain",
+     "Thank U Mum (K&f Edit)"
+    ],
+    [
+     1445,
+     "Josef Lupo",
+     "Lumiere (Josef Lupo's \"Always 12\" Mix)"
+    ],
+    [
+     1485,
+     "Josef Lupo",
+     "Lumiere (Josef Lupo's \"Always 12\" Mix)"
+    ],
+    [
+     1525,
+     "Duke Dumont",
+     "Ocean Drive (Purple Disco Machine Remix)"
+    ],
+    [
+     1565,
+     "Exposé",
+     "Come Go With Me"
+    ],
+    [
+     1605,
+     "DJ Chus",
+     "Underwater"
+    ],
+    [
+     1645,
+     "DJ Chus",
+     "Underwater (Jats Ofc Remix)"
+    ],
+    [
+     1685,
+     "DJ Chus",
+     "Underwater (Jørd Remix)"
+    ],
+    [
+     1725,
+     "DJ Chus",
+     "Underwater (Jats Ofc Remix)"
+    ],
+    [
+     1765,
+     "DJ Chus",
+     "Underwater (Jats Ofc Remix)"
+    ],
+    [
+     1805,
+     "DJ Chus",
+     "Underwater"
+    ],
+    [
+     1845,
+     "DJ Chus",
+     "Underwater"
+    ],
+    [
+     1885,
+     "Silver Panda",
+     "Human Heart"
+    ],
+    [
+     1925,
+     "Truth Hayes",
+     "Gangsta Shit"
+    ],
+    [
+     1965,
+     "Martin Magal",
+     "Disco Maniac"
+    ],
+    [
+     2005,
+     "Martin Magal",
+     "Disco Maniac"
+    ],
+    [
+     2045,
+     "Martin Magal",
+     "Disco Maniac"
+    ],
+    [
+     2085,
+     "Syncom Data",
+     "Ekstasis"
+    ],
+    [
+     2125,
+     "Arias",
+     "Majoris (Radio Edit)"
+    ],
+    [
+     2165,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2205,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2245,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2285,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2325,
+     "Gareth Stirling",
+     "Wallop"
+    ],
+    [
+     2365,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2405,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2445,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2485,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2525,
+     "Ismail M",
+     "Sabertooth"
+    ],
+    [
+     2565,
+     "Ground 96",
+     "Don't You Wanna?"
+    ],
+    [
+     2605,
+     "Sharam Jey",
+     "Understand Me (Kinky Sound Remix)"
+    ],
+    [
+     2645,
+     "Sharam Jey & Teenage Mutants",
+     "Understand Me!"
+    ],
+    [
+     2685,
+     "Sharam Jey & Teenage Mutants",
+     "Understand Me!"
+    ],
+    [
+     2725,
+     "SHOWA RETORO BOY",
+     "Digital horizon"
+    ],
+    [
+     2765,
+     "Vibe Killers & Marie Berson",
+     "Let's Groove"
+    ],
+    [
+     2805,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     2845,
+     "Space Motion & Stylo",
+     "Raver"
+    ],
+    [
+     2885,
+     "Space Motion & Stylo",
+     "Raver"
+    ],
+    [
+     2925,
+     "Space Motion & Stylo",
+     "Raver"
+    ],
+    [
+     2965,
+     "Space Motion & Stylo",
+     "Raver"
+    ],
+    [
+     3005,
+     "Space Motion & Stylo",
+     "Raver"
+    ],
+    [
+     3045,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     3085,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     3125,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     3165,
+     "Paul Morena",
+     "Hands Up"
+    ],
+    [
+     3205,
+     "Dobrov & Gar1sson",
+     "Analogic"
+    ],
+    [
+     3245,
+     "Dobrov & Gar1sson",
+     "Analogic (SparroX Remix)"
+    ],
+    [
+     3285,
+     "Dobrov & Gar1sson",
+     "Analogic (Redspace Remix)"
+    ],
+    [
+     3325,
+     "Jonny Calypso",
+     "Teenager 2K15"
+    ],
+    [
+     3365,
+     "Sean & Dee",
+     "Game Of Thrones Theme (Reinterpretation Mix)"
+    ],
+    [
+     3405,
+     "Maxic",
+     "Desert Rose"
+    ],
+    [
+     3445,
+     "ORSAY",
+     "Let You Go"
+    ],
+    [
+     3485,
+     "Laus",
+     "Ruach"
+    ],
+    [
+     3525,
+     "Miss Monique",
+     "Concorde"
+    ],
+    [
+     3565,
+     "Miss Monique",
+     "Concorde"
+    ],
+    [
+     3605,
+     "Starkato",
+     "Python"
+    ],
+    [
+     3645,
+     "ORSAY",
+     "Let You Go"
+    ],
+    [
+     3685,
+     "ORSAY",
+     "Let You Go"
+    ],
+    [
+     3725,
+     "Victor Vera",
+     "Pressure (Daniel Sbert Remix)"
+    ],
+    [
+     3765,
+     "Disfreq",
+     "Como"
+    ],
+    [
+     3805,
+     "Victor Vera",
+     "Pressure (Daniel Sbert Remix)"
+    ],
+    [
+     3845,
+     "Disfreq",
+     "Como"
+    ],
+    [
+     3885,
+     "Disfreq",
+     "Como"
+    ],
+    [
+     3925,
+     "Victor Vera",
+     "Pressure (Daniel Sbert Remix)"
+    ],
+    [
+     3965,
+     "Disfreq",
+     "Como"
+    ],
+    [
+     4005,
+     "Victor Vera",
+     "Pressure (Daniel Sbert Remix)"
+    ]
+   ]
+  },
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    465,
+    665,
+    865,
+    1185,
+    1385,
+    1745,
+    2065,
+    2345,
+    2505,
+    2745,
+    2865,
+    3185,
+    3385
+   ],
+   "ok": 14,
+   "n": 14,
+   "escuchado": [
+    [
+     5,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     45,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     85,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     125,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     165,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     205,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     245,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     285,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     325,
+     "NOBE & Dani El",
+     "Wounchpounch"
+    ],
+    [
+     365,
+     "Makebo & Volen Sentir",
+     "Alchemist"
+    ],
+    [
+     405,
+     "Nina93",
+     "Hariel"
+    ],
+    [
+     445,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     485,
+     "Nopopstar & An Rosen",
+     "Uzor (Seething Flow Remix)"
+    ],
+    [
+     525,
+     "Muzungu",
+     "7:12"
+    ],
+    [
+     565,
+     "Nopopstar & An Rosen",
+     "Uzor (Seething Flow Remix)"
+    ],
+    [
+     605,
+     "Sidekick",
+     "Deep Fear (Glauko & Neil Amarey Afro Extended Remix)"
+    ],
+    [
+     645,
+     "The Jargons & ZuluMafia",
+     "Sinday"
+    ],
+    [
+     685,
+     "Thirsty Eyes",
+     "Hush Hush (Auggië Translate Version)"
+    ],
+    [
+     725,
+     "Thirsty Eyes",
+     "Hush Hush (Auggië Translate Version)"
+    ],
+    [
+     765,
+     "Thirsty Eyes",
+     "Hush Hush (Auggië Translate Version)"
+    ],
+    [
+     805,
+     "Thirsty Eyes",
+     "Hush Hush (Auggië Translate Version)"
+    ],
+    [
+     845,
+     "Thirsty Eyes",
+     "Hush Hush (Auggië Translate Version)"
+    ],
+    [
+     885,
+     "HIGHLITE & REBRN",
+     "Back & Forth"
+    ],
+    [
+     925,
+     "HIGHLITE & REBRN",
+     "Back & Forth"
+    ],
+    [
+     965,
+     "HIGHLITE & REBRN",
+     "Back & Forth"
+    ],
+    [
+     1005,
+     "HIGHLITE & REBRN",
+     "Back & Forth"
+    ],
+    [
+     1045,
+     "HIGHLITE & REBRN",
+     "Back & Forth"
+    ],
+    [
+     1085,
+     "HIGHLITE & REBRN",
+     "Back & Forth"
+    ],
+    [
+     1125,
+     "HIGHLITE & REBRN",
+     "Back & Forth"
+    ],
+    [
+     1165,
+     "Purple Disco Machine",
+     "Body Funk"
+    ],
+    [
+     1205,
+     "Veljko Jovic & Forniva",
+     "Aurora"
+    ],
+    [
+     1245,
+     "Veljko Jovic & Forniva",
+     "Aurora"
+    ],
+    [
+     1285,
+     "Veljko Jovic & Forniva",
+     "Aurora"
+    ],
+    [
+     1325,
+     "Veljko Jovic & Forniva",
+     "Aurora"
+    ],
+    [
+     1365,
+     "Veljko Jovic & Forniva",
+     "Aurora"
+    ],
+    [
+     1405,
+     "Monostone",
+     "Hollow"
+    ],
+    [
+     1445,
+     "Monostone",
+     "Hollow"
+    ],
+    [
+     1485,
+     "Dj Piligrim",
+     "Дед на стиле"
+    ],
+    [
+     1525,
+     "Monostone",
+     "Hollow"
+    ],
+    [
+     1565,
+     "Monostone",
+     "Hollow"
+    ],
+    [
+     1605,
+     "Monostone",
+     "Hollow"
+    ],
+    [
+     1645,
+     "Trend",
+     "Imagine"
+    ],
+    [
+     1685,
+     "Miss Kittin & The Hacker",
+     "Hometown"
+    ],
+    [
+     1725,
+     "Monostone",
+     "Hollow"
+    ],
+    [
+     1765,
+     "Roman Kyn",
+     "Take It (Mixed)"
+    ],
+    [
+     1805,
+     "Roman Kyn",
+     "Take It (Mixed)"
+    ],
+    [
+     1845,
+     "Roman Kyn",
+     "Take It (Mixed)"
+    ],
+    [
+     1885,
+     "Roman Kyn",
+     "Take It (Mixed)"
+    ],
+    [
+     1925,
+     "Monolink",
+     "Sinner (Edit)"
+    ],
+    [
+     1965,
+     "Roman Kyn",
+     "Take It (Mixed)"
+    ],
+    [
+     2005,
+     "Roman Kyn",
+     "Take It (Mixed)"
+    ],
+    [
+     2045,
+     "Roman Kyn",
+     "Take It (Mixed)"
+    ],
+    [
+     2085,
+     "Dos Locos",
+     "Pink Dream"
+    ],
+    [
+     2125,
+     "Dos Locos",
+     "Pink Dream"
+    ],
+    [
+     2165,
+     "Dos Locos",
+     "Pink Dream"
+    ],
+    [
+     2205,
+     "Dos Locos",
+     "Pink Dream"
+    ],
+    [
+     2245,
+     "Khalid",
+     "Heatstroke"
+    ],
+    [
+     2285,
+     "LÖVI",
+     "Sweet Reminder"
+    ],
+    [
+     2325,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     2365,
+     "Tayga",
+     "Liquid Scales (Kadosh Interpretation)"
+    ],
+    [
+     2405,
+     "Tayga",
+     "Liquid Scales (Kadosh Interpretation)"
+    ],
+    [
+     2445,
+     "Tayga",
+     "Liquid Scales (Kadosh Interpretation)"
+    ],
+    [
+     2485,
+     "Tayga",
+     "Liquid Scales (Kadosh Interpretation)"
+    ],
+    [
+     2525,
+     "REBRN & Shagy",
+     "Electric Zone"
+    ],
+    [
+     2565,
+     "REBRN & Shagy",
+     "Electric Zone"
+    ],
+    [
+     2605,
+     "REBRN & Shagy",
+     "Electric Zone"
+    ],
+    [
+     2645,
+     "REBRN & Shagy",
+     "Electric Zone"
+    ],
+    [
+     2685,
+     "REBRN & Shagy",
+     "Electric Zone"
+    ],
+    [
+     2725,
+     "REBRN & Shagy",
+     "Electric Zone"
+    ],
+    [
+     2765,
+     "Jan Blomqvist",
+     "Same Old Road (Booka Shade Remix)"
+    ],
+    [
+     2805,
+     "Jan Blomqvist",
+     "Same Old Road (Booka Shade Remix)"
+    ],
+    [
+     2845,
+     "Jan Blomqvist",
+     "Same Old Road"
+    ],
+    [
+     2885,
+     "SKALA",
+     "Dare"
+    ],
+    [
+     2925,
+     "SKALA",
+     "Dare"
+    ],
+    [
+     2965,
+     "SKALA",
+     "Dare"
+    ],
+    [
+     3005,
+     "SKALA",
+     "Dare"
+    ],
+    [
+     3045,
+     "SKALA",
+     "Dare"
+    ],
+    [
+     3085,
+     "SKALA",
+     "Dare"
+    ],
+    [
+     3125,
+     "SKALA",
+     "Dare"
+    ],
+    [
+     3165,
+     "Stazam",
+     "Os estoy esperando"
+    ],
+    [
+     3205,
+     "Kapibara & Thodoris Triantafillou",
+     "Aves (Thodoris Triantafillou Remix)"
+    ],
+    [
+     3245,
+     "Kapibara & Thodoris Triantafillou",
+     "Aves (Thodoris Triantafillou Remix)"
+    ],
+    [
+     3285,
+     "Yolan & Kenia",
+     "Budu S Toboy (Atlantis Ocean Remix)"
+    ],
+    [
+     3325,
+     "Kapibara & Thodoris Triantafillou",
+     "Aves (Thodoris Triantafillou Remix)"
+    ],
+    [
+     3365,
+     "Kapibara & Thodoris Triantafillou",
+     "Aves (Thodoris Triantafillou Remix)"
+    ],
+    [
+     3405,
+     "Marcus Meinhardt",
+     "Time Is Now (GIGEE Remix)"
+    ],
+    [
+     3445,
+     "Marcus Meinhardt",
+     "Time Is Now (GIGEE Remix)"
+    ],
+    [
+     3485,
+     "Marcus Meinhardt",
+     "Time Is Now (GIGEE Remix)"
+    ],
+    [
+     3525,
+     "Marcus Meinhardt",
+     "Time Is Now (GIGEE Remix)"
+    ],
+    [
+     3565,
+     "Marcus Meinhardt",
+     "Time Is Now (GIGEE Remix)"
+    ],
+    [
+     3605,
+     "Marcus Meinhardt",
+     "Time Is Now (GIGEE Remix)"
+    ],
+    [
+     3645,
+     "Marcus Meinhardt",
+     "Time Is Now (GIGEE Remix)"
+    ],
+    [
+     3685,
+     "OTIOT",
+     "Let The People Shout"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 84.3
+}
