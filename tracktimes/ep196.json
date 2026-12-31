@@ -1,0 +1,505 @@
+{
+ "ep": 196,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    305,
+    625,
+    945,
+    1145,
+    1545,
+    1745,
+    1985,
+    2305,
+    2585,
+    2905,
+    3185,
+    3425
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Guy Gerber",
+     "What To Do"
+    ],
+    [
+     45,
+     "ØBLVN & BadWolf",
+     "Marble 2"
+    ],
+    [
+     85,
+     "ØBLVN & BadWolf",
+     "Marble 2"
+    ],
+    [
+     125,
+     "ØBLVN & BadWolf",
+     "Marble 2"
+    ],
+    [
+     165,
+     "ØBLVN & BadWolf",
+     "Marble 2"
+    ],
+    [
+     205,
+     "ØBLVN & BadWolf",
+     "Marble 2"
+    ],
+    [
+     245,
+     "ØBLVN & BadWolf",
+     "Marble 2"
+    ],
+    [
+     285,
+     "Modern Talking",
+     "Brother Louie Mix '98 (feat. Eric Singleton) [Radio Edit]"
+    ],
+    [
+     325,
+     "Veljko Jovic & Forniva",
+     "Magnitude"
+    ],
+    [
+     365,
+     "Veljko Jovic & Forniva",
+     "Magnitude"
+    ],
+    [
+     405,
+     "Veljko Jovic & Forniva",
+     "Magnitude"
+    ],
+    [
+     445,
+     "TuraniQa & Airsand",
+     "Better of Alone"
+    ],
+    [
+     485,
+     "Veljko Jovic & Forniva",
+     "Magnitude"
+    ],
+    [
+     525,
+     "Veljko Jovic & Forniva",
+     "Magnitude"
+    ],
+    [
+     565,
+     "Veljko Jovic & Forniva",
+     "Magnitude"
+    ],
+    [
+     605,
+     "Veljko Jovic & Forniva",
+     "Magnitude"
+    ],
+    [
+     645,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     685,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     725,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     765,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     805,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     845,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     885,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     925,
+     "Yubik",
+     "Delusions Are Inexhaustible"
+    ],
+    [
+     965,
+     "Spada",
+     "Latex (Extended Mix)"
+    ],
+    [
+     1005,
+     "Daft Punk",
+     "One More Time (Mixed)"
+    ],
+    [
+     1045,
+     "Spada",
+     "Latex (Extended Mix)"
+    ],
+    [
+     1085,
+     "Spada",
+     "Latex (Extended Mix)"
+    ],
+    [
+     1125,
+     "Spada",
+     "Latex (Extended Mix)"
+    ],
+    [
+     1165,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     1205,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     1245,
+     "Kygo & Sandro Cavazza",
+     "Hold On Me"
+    ],
+    [
+     1285,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     1325,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     1365,
+     "Huminal",
+     "Moon Man"
+    ],
+    [
+     1405,
+     "SweatyThaiFood",
+     "Who Are You"
+    ],
+    [
+     1445,
+     "Art Alfie",
+     "Hideouts"
+    ],
+    [
+     1485,
+     "Art Alfie",
+     "Hideouts"
+    ],
+    [
+     1525,
+     "Art Alfie",
+     "Hideouts"
+    ],
+    [
+     1565,
+     "Braxton, Jody Wisternoff & James Grant",
+     "SpaceTime (Ezequiel Arias Remix)"
+    ],
+    [
+     1605,
+     "Braxton, Jody Wisternoff & James Grant",
+     "SpaceTime (Ezequiel Arias Remix)"
+    ],
+    [
+     1645,
+     "Bambook",
+     "Give It Up (Audiofly Remix)"
+    ],
+    [
+     1685,
+     "Braxton, Jody Wisternoff & James Grant",
+     "SpaceTime (Ezequiel Arias Remix)"
+    ],
+    [
+     1725,
+     "Angel Stoxx",
+     "Breadholes (Stefano Kosa Remix)"
+    ],
+    [
+     1765,
+     "Innellea",
+     "Reflected Wisdom - Five Phases Project (4 / 5)"
+    ],
+    [
+     1805,
+     "Innellea",
+     "Reflected Wisdom - Five Phases Project (4 / 5)"
+    ],
+    [
+     1845,
+     "Innellea",
+     "Reflected Wisdom - Five Phases Project (4 / 5)"
+    ],
+    [
+     1885,
+     "Innellea",
+     "Reflected Wisdom - Five Phases Project (4 / 5)"
+    ],
+    [
+     1925,
+     "Innellea",
+     "Reflected Wisdom - Five Phases Project (4 / 5)"
+    ],
+    [
+     1965,
+     "Innellea",
+     "Reflected Wisdom - Five Phases Project (4 / 5)"
+    ],
+    [
+     2005,
+     "Stereo Underground & Leo Ferro",
+     "Behind the Moon (Sasha Carassi Remix)"
+    ],
+    [
+     2045,
+     "Stereo Underground & Leo Ferro",
+     "Behind the Moon (Sasha Carassi Remix)"
+    ],
+    [
+     2085,
+     "Stereo Underground & Leo Ferro",
+     "Behind the Moon (Sasha Carassi Remix)"
+    ],
+    [
+     2125,
+     "Stereo Underground & Leo Ferro",
+     "Behind the Moon (Sasha Carassi Remix)"
+    ],
+    [
+     2165,
+     "Stereo Underground & Leo Ferro",
+     "Behind the Moon (Sasha Carassi Remix)"
+    ],
+    [
+     2205,
+     "Disco Chicken",
+     "You Got the 80s in My Butt"
+    ],
+    [
+     2245,
+     "Stereo Underground & Leo Ferro",
+     "Behind the Moon (Sasha Carassi Remix)"
+    ],
+    [
+     2285,
+     "Theeburn",
+     "Gas Mask (Nightbob Remix)"
+    ],
+    [
+     2325,
+     "Dole & Kom & Peter Makto",
+     "Ardani (Peter Makto Ibiza Remix - Edit)"
+    ],
+    [
+     2365,
+     "James Kahle",
+     "The Light Stayed Soft"
+    ],
+    [
+     2405,
+     "Lutzenhouse",
+     "Deep World (Rings of Neptune Remix)"
+    ],
+    [
+     2485,
+     "CosmoSong",
+     "We Tried to Follow Our Footprints"
+    ],
+    [
+     2525,
+     "Blaze",
+     "Lovelee Dae"
+    ],
+    [
+     2565,
+     "Dole & Kom & Peter Makto",
+     "Ardani (Peter Makto Ibiza Remix - Edit)"
+    ],
+    [
+     2605,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2645,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2685,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2725,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2765,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2805,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2845,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2885,
+     "Victor Pilava & Township Rebellion",
+     "Mephisto (feat. Roemisch)"
+    ],
+    [
+     2925,
+     "Stoneface & Terminal & Roger Shah",
+     "Poise"
+    ],
+    [
+     2965,
+     "Martin Garrix",
+     "Catharina (Surf Mesa Remix)"
+    ],
+    [
+     3005,
+     "Stoneface & Terminal & Roger Shah",
+     "Poise"
+    ],
+    [
+     3045,
+     "Stoneface & Terminal & Roger Shah",
+     "Poise"
+    ],
+    [
+     3085,
+     "Stoneface & Terminal & Roger Shah",
+     "Poise"
+    ],
+    [
+     3125,
+     "Stoneface & Terminal & Roger Shah",
+     "Poise"
+    ],
+    [
+     3165,
+     "Stoneface & Terminal & Roger Shah",
+     "Poise"
+    ],
+    [
+     3205,
+     "Avidus",
+     "Anatevka"
+    ],
+    [
+     3245,
+     "2UP",
+     "Microcosmos"
+    ],
+    [
+     3285,
+     "Avidus",
+     "Anatevka"
+    ],
+    [
+     3325,
+     "Avidus",
+     "Anatevka"
+    ],
+    [
+     3365,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     3405,
+     "Approaching Nirvana",
+     "Stop"
+    ],
+    [
+     3445,
+     "Jan Blomqvist",
+     "Carry On (Adana Twins Remix)"
+    ],
+    [
+     3485,
+     "Jan Blomqvist",
+     "Carry On (Adana Twins Remix)"
+    ],
+    [
+     3525,
+     "Jan Blomqvist",
+     "Carry On (Adana Twins Remix)"
+    ],
+    [
+     3565,
+     "Jan Blomqvist",
+     "Carry On (Adana Twins Remix)"
+    ],
+    [
+     3605,
+     "Mondragon",
+     "Vertigo"
+    ],
+    [
+     3645,
+     "Jan Blomqvist",
+     "Carry On (Adana Twins Remix)"
+    ],
+    [
+     3685,
+     "Jan Blomqvist",
+     "Carry On (Adana Twins Remix)"
+    ],
+    [
+     3725,
+     "Namatjira",
+     "Abdominal"
+    ],
+    [
+     3765,
+     "Jan Blomqvist",
+     "Carry On (Adana Twins Remix)"
+    ],
+    [
+     3805,
+     "Gonza Poveda",
+     "God Select"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 48.8
+}

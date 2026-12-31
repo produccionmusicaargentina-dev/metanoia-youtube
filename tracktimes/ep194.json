@@ -1,0 +1,443 @@
+{
+ "ep": 194,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Nobilis",
+   "start": 0,
+   "times": [
+    0,
+    425,
+    945,
+    1145,
+    1385,
+    1745,
+    2105,
+    2425,
+    2665,
+    3145,
+    3376
+   ],
+   "ok": 10,
+   "n": 11,
+   "escuchado": [
+    [
+     5,
+     "Tibor Dragan",
+     "Peaceful Garden"
+    ],
+    [
+     45,
+     "CamelPhat & Elderbrook",
+     "Cola"
+    ],
+    [
+     85,
+     "Yota",
+     "Déjà Vu"
+    ],
+    [
+     125,
+     "Ias Ferndale & Aurel den Bossa",
+     "Calla Roja"
+    ],
+    [
+     165,
+     "Sabda Brahma",
+     "Last Step"
+    ],
+    [
+     205,
+     "Ias Ferndale & Aurel den Bossa",
+     "Calla Roja"
+    ],
+    [
+     245,
+     "Sabda Brahma",
+     "Last Step"
+    ],
+    [
+     285,
+     "Ias Ferndale & Aurel den Bossa",
+     "Calla Roja"
+    ],
+    [
+     325,
+     "Ias Ferndale & Aurel den Bossa",
+     "Calla Roja"
+    ],
+    [
+     365,
+     "The Weeknd",
+     "Take My Breath"
+    ],
+    [
+     405,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     445,
+     "RYAN & Lupe Republic",
+     "Our Wonders (VieL Remix)"
+    ],
+    [
+     485,
+     "Madonna & Sabrina Carpenter",
+     "Bring Your Love"
+    ],
+    [
+     525,
+     "RYAN & Lupe Republic",
+     "Our Wonders (VieL Remix)"
+    ],
+    [
+     565,
+     "RYAN & Lupe Republic",
+     "Our Wonders (VieL Remix)"
+    ],
+    [
+     605,
+     "RYAN & Lupe Republic",
+     "Our Wonders (VieL Remix)"
+    ],
+    [
+     645,
+     "Nikku Rajgor",
+     "Silky Hair"
+    ],
+    [
+     685,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     725,
+     "RYAN & Lupe Republic",
+     "Our Wonders (VieL Remix)"
+    ],
+    [
+     765,
+     "RYAN & Lupe Republic",
+     "Our Wonders (VieL Remix)"
+    ],
+    [
+     805,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     845,
+     "Claptone",
+     "No Eyes (feat. JAW)"
+    ],
+    [
+     885,
+     "Chosen SA & Solo Thato",
+     "Faith & Mercy"
+    ],
+    [
+     925,
+     "Ultra Naté & Roland Clark",
+     "The First Time Free (Claptone Remix)"
+    ],
+    [
+     965,
+     "Pedro Sanmartin",
+     "Dysania (Tuba Twooz Remix)"
+    ],
+    [
+     1005,
+     "The DangerFeel Newbies",
+     "What Am I Here for? (Ndatl Vocal)"
+    ],
+    [
+     1045,
+     "Zakes Bantwini, Kasango & Claptone",
+     "Osama (Claptone Remix Extended)"
+    ],
+    [
+     1085,
+     "Pedro Sanmartin",
+     "Dysania (Tuba Twooz Remix)"
+    ],
+    [
+     1125,
+     "Kudbeu & Kana",
+     "One By One"
+    ],
+    [
+     1165,
+     "Moss",
+     "Decompress"
+    ],
+    [
+     1205,
+     "Moss",
+     "Decompress"
+    ],
+    [
+     1245,
+     "Moss",
+     "Decompress"
+    ],
+    [
+     1285,
+     "Moss",
+     "Decompress"
+    ],
+    [
+     1325,
+     "Munfell Muzik",
+     "Eny"
+    ],
+    [
+     1365,
+     "Moss",
+     "Decompress"
+    ],
+    [
+     1405,
+     "Hermanez",
+     "Minus Seven"
+    ],
+    [
+     1445,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     1485,
+     "Hermanez",
+     "Minus Seven"
+    ],
+    [
+     1525,
+     "Hermanez",
+     "Minus Seven"
+    ],
+    [
+     1565,
+     "Hermanez",
+     "Minus Seven"
+    ],
+    [
+     1605,
+     "Hermanez",
+     "Minus Seven"
+    ],
+    [
+     1645,
+     "Hermanez",
+     "Minus Seven"
+    ],
+    [
+     1685,
+     "Lello B.",
+     "L.O.V.E (Lello B Remix)"
+    ],
+    [
+     1725,
+     "Avon Stringer & Jesse Rose",
+     "Pressure (Play It Down Edit)"
+    ],
+    [
+     1765,
+     "Atóm (IE)",
+     "Spectrum (Cream Remix)"
+    ],
+    [
+     1805,
+     "Joey Harmless",
+     "So Shady"
+    ],
+    [
+     1845,
+     "Atóm (IE)",
+     "Spectrum (Cream Remix)"
+    ],
+    [
+     1885,
+     "Atóm (IE)",
+     "Spectrum (Cream Remix)"
+    ],
+    [
+     1925,
+     "Atóm (IE)",
+     "Spectrum (Cream Remix)"
+    ],
+    [
+     1965,
+     "Atóm (IE)",
+     "Spectrum (Cream Remix)"
+    ],
+    [
+     2005,
+     "Atóm (IE)",
+     "Spectrum (Cream Remix)"
+    ],
+    [
+     2045,
+     "Igluu",
+     "Stutter"
+    ],
+    [
+     2085,
+     "Satoshi Tomiie",
+     "Resonant"
+    ],
+    [
+     2125,
+     "Serious Dancers",
+     "Sabase Pahale (Ilias Katelanos & Plecta Remix)"
+    ],
+    [
+     2165,
+     "Blackchild (ITA)",
+     "Te Conoci"
+    ],
+    [
+     2205,
+     "Serious Dancers",
+     "Sabase Pahale (Ilias Katelanos & Plecta Remix)"
+    ],
+    [
+     2245,
+     "Serious Dancers",
+     "Sabase Pahale (Ilias Katelanos & Plecta Remix)"
+    ],
+    [
+     2285,
+     "Sides",
+     "Cape Town"
+    ],
+    [
+     2325,
+     "Sides",
+     "Cape Town"
+    ],
+    [
+     2365,
+     "Sides",
+     "Cape Town"
+    ],
+    [
+     2405,
+     "Serious Dancers",
+     "Sabase Pahale (Ilias Katelanos & Plecta Remix)"
+    ],
+    [
+     2445,
+     "Andrea Cassino & Lio Q",
+     "Asante (Evegrem Remix)"
+    ],
+    [
+     2485,
+     "Andrea Cassino & Lio Q",
+     "Asante (Evegrem Remix)"
+    ],
+    [
+     2525,
+     "Andrea Cassino & Lio Q",
+     "Asante (Evegrem Remix)"
+    ],
+    [
+     2565,
+     "Andrea Cassino & Lio Q",
+     "Asante (Evegrem Remix)"
+    ],
+    [
+     2605,
+     "Andrea Cassino & Lio Q",
+     "Asante (Evegrem Remix)"
+    ],
+    [
+     2645,
+     "Andrea Cassino & Lio Q",
+     "Asante (Evegrem Remix)"
+    ],
+    [
+     2685,
+     "Lila Rose (UY)",
+     "Distant"
+    ],
+    [
+     2725,
+     "Eichenbaum",
+     "Embers in Bloom (ULF024)"
+    ],
+    [
+     2765,
+     "Lila Rose (UY)",
+     "Distant"
+    ],
+    [
+     2805,
+     "Lila Rose (UY)",
+     "Distant"
+    ],
+    [
+     2845,
+     "Lila Rose (UY)",
+     "Distant"
+    ],
+    [
+     2885,
+     "Dance Spirit & Adisyn",
+     "Portal From Mars"
+    ],
+    [
+     2925,
+     "Lila Rose (UY)",
+     "Distant"
+    ],
+    [
+     2965,
+     "Lila Rose (UY)",
+     "Distant"
+    ],
+    [
+     3005,
+     "Fairtone",
+     "Surrender (Peter Makto & Gregory S Remix)"
+    ],
+    [
+     3045,
+     "Bedouin, Luch & Karl Williams",
+     "The Only One (Radio Edit)"
+    ],
+    [
+     3085,
+     "Ameln",
+     "Grums"
+    ],
+    [
+     3125,
+     "Gianni Romano, Emanuele Esposito & &friends",
+     "It's Not Right (&friends Remake) [feat. Helen Tesfazghi] [Radio Edit]"
+    ],
+    [
+     3165,
+     "Federico Flores",
+     "Airflow"
+    ],
+    [
+     3205,
+     "Blagoj Rambabov",
+     "Right to Be Wrong"
+    ],
+    [
+     3245,
+     "Federico Flores",
+     "Airflow"
+    ],
+    [
+     3285,
+     "Blagoj Rambabov",
+     "Right to Be Wrong"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 40.2
+}
