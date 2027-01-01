@@ -1,0 +1,460 @@
+{
+ "ep": 192,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    345,
+    625,
+    865,
+    1145,
+    1505,
+    1625,
+    1945,
+    2145,
+    2465,
+    2705,
+    2945,
+    3185
+   ],
+   "ok": 13,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     45,
+     "Christian Bloch",
+     "Mars"
+    ],
+    [
+     85,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     125,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     165,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     205,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     245,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     285,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     325,
+     "Astroloop",
+     "Drape"
+    ],
+    [
+     365,
+     "Dmitry Molosh",
+     "Nordhavn Waves (Stan Kolev Remix)"
+    ],
+    [
+     405,
+     "Maarka",
+     "Rectal Molly"
+    ],
+    [
+     445,
+     "Dmitry Molosh",
+     "Nordhavn Waves (Stan Kolev Remix)"
+    ],
+    [
+     485,
+     "Dmitry Molosh",
+     "Nordhavn Waves (Stan Kolev Remix)"
+    ],
+    [
+     525,
+     "Solo Thato & Hypaphonik",
+     "Akuvumi (feat. Salaminah & C. Ya)"
+    ],
+    [
+     565,
+     "Dmitry Molosh",
+     "Nordhavn Waves (Stan Kolev Remix)"
+    ],
+    [
+     605,
+     "Maarka",
+     "Rectal Molly"
+    ],
+    [
+     645,
+     "Argia",
+     "Spirality"
+    ],
+    [
+     685,
+     "Metizone",
+     "Cosmic Drift"
+    ],
+    [
+     725,
+     "SweatyThaiFood",
+     "Who Are You"
+    ],
+    [
+     765,
+     "Argia",
+     "Spirality"
+    ],
+    [
+     805,
+     "Argia",
+     "Spirality"
+    ],
+    [
+     845,
+     "Argia",
+     "Spirality"
+    ],
+    [
+     885,
+     "Mosko (IL), Dor Reuveni, TAKIRU & 2030",
+     "Nadlan (feat. לא כוחות) [Made in TLV Version]"
+    ],
+    [
+     925,
+     "Mosko (IL), Dor Reuveni, TAKIRU & 2030",
+     "Nadlan (feat. לא כוחות) [Made in TLV Version]"
+    ],
+    [
+     965,
+     "Mosko (IL), Dor Reuveni, TAKIRU & 2030",
+     "Nadlan (feat. לא כוחות) [Made in TLV Version]"
+    ],
+    [
+     1005,
+     "Mosko (IL), Dor Reuveni, TAKIRU & 2030",
+     "Nadlan (feat. לא כוחות) [Made in TLV Version]"
+    ],
+    [
+     1045,
+     "Mosko (IL), Dor Reuveni, TAKIRU & 2030",
+     "Nadlan (feat. לא כוחות) [Made in TLV Version]"
+    ],
+    [
+     1085,
+     "Mosko (IL), Dor Reuveni, TAKIRU & 2030",
+     "Nadlan (feat. לא כוחות) [Made in TLV Version]"
+    ],
+    [
+     1125,
+     "Mosko (IL), Dor Reuveni, TAKIRU & 2030",
+     "Nadlan (feat. לא כוחות) [Made in TLV Version]"
+    ],
+    [
+     1165,
+     "Goom Gum & Gaidukova",
+     "Freedom"
+    ],
+    [
+     1205,
+     "Goom Gum & Gaidukova",
+     "Freedom"
+    ],
+    [
+     1245,
+     "Goom Gum & Gaidukova",
+     "Freedom"
+    ],
+    [
+     1285,
+     "Goom Gum & Gaidukova",
+     "Freedom"
+    ],
+    [
+     1325,
+     "Goom Gum & Gaidukova",
+     "Freedom"
+    ],
+    [
+     1365,
+     "Goom Gum & Gaidukova",
+     "Freedom"
+    ],
+    [
+     1405,
+     "Josef Lupo",
+     "Lumiere (Josef Lupo's \"Always 12\" Mix)"
+    ],
+    [
+     1445,
+     "Makhadzi",
+     "Mapholisa"
+    ],
+    [
+     1485,
+     "Afrika Bambaataa",
+     "Soul Makossa"
+    ],
+    [
+     1525,
+     "Elfenberg",
+     "Bambaataa"
+    ],
+    [
+     1565,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     1605,
+     "Elfenberg",
+     "Bambaataa"
+    ],
+    [
+     1645,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1685,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1725,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1765,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1805,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1845,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1885,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1925,
+     "Olivier Giacomotto",
+     "Daylight's Delight (Extended)"
+    ],
+    [
+     1965,
+     "Cease",
+     "Memories (Dizharmonia Remix)"
+    ],
+    [
+     2005,
+     "Cease",
+     "Memories (Dizharmonia Remix)"
+    ],
+    [
+     2085,
+     "Cease",
+     "Memories (Dizharmonia Remix)"
+    ],
+    [
+     2165,
+     "Stan Kolev",
+     "Emancipation"
+    ],
+    [
+     2205,
+     "Stan Kolev",
+     "Emancipation"
+    ],
+    [
+     2245,
+     "DJ-mrpoeta",
+     "Reviens vers moi"
+    ],
+    [
+     2285,
+     "Stan Kolev",
+     "Emancipation"
+    ],
+    [
+     2325,
+     "Monolink",
+     "Don't Hold Back (Yotto Remix)"
+    ],
+    [
+     2365,
+     "Stan Kolev",
+     "Emancipation"
+    ],
+    [
+     2405,
+     "Stan Kolev",
+     "Emancipation"
+    ],
+    [
+     2445,
+     "Zairi Torrez",
+     "Progressive World (2Qimic Remix)"
+    ],
+    [
+     2485,
+     "Damon Jee",
+     "Starfield"
+    ],
+    [
+     2525,
+     "Damon Jee",
+     "Starfield"
+    ],
+    [
+     2565,
+     "Damon Jee",
+     "Starfield"
+    ],
+    [
+     2605,
+     "Damon Jee",
+     "Starfield"
+    ],
+    [
+     2645,
+     "Damon Jee",
+     "Starfield"
+    ],
+    [
+     2685,
+     "Damon Jee",
+     "Starfield"
+    ],
+    [
+     2725,
+     "Anatolian Sessions, Danny Shamoun & Qualista",
+     "Amida (Sasha Carassi Remix)"
+    ],
+    [
+     2765,
+     "Anatolian Sessions, Danny Shamoun & Qualista",
+     "Amida (German Brigante Remix)"
+    ],
+    [
+     2805,
+     "Anatolian Sessions, Danny Shamoun & Qualista",
+     "Amida (Sasha Carassi Remix)"
+    ],
+    [
+     2845,
+     "Anatolian Sessions, Danny Shamoun & Qualista",
+     "Amida (Sasha Carassi Remix)"
+    ],
+    [
+     2885,
+     "Anatolian Sessions, Danny Shamoun & Qualista",
+     "Amida (German Brigante Remix)"
+    ],
+    [
+     2925,
+     "Anatolian Sessions, Danny Shamoun & Qualista",
+     "Amida (Sasha Carassi Remix)"
+    ],
+    [
+     2965,
+     "Tali Muss & Jon.K",
+     "Over Truth"
+    ],
+    [
+     3005,
+     "Bengtzon",
+     "This Is Sax"
+    ],
+    [
+     3045,
+     "Tali Muss & Jon.K",
+     "Over Truth"
+    ],
+    [
+     3085,
+     "Tali Muss & Jon.K",
+     "Over Truth"
+    ],
+    [
+     3125,
+     "tiru riru",
+     "Never Gonna Hide (Remix)"
+    ],
+    [
+     3165,
+     "Tali Muss & Jon.K",
+     "Over Truth"
+    ],
+    [
+     3205,
+     "Maryana",
+     "Halim"
+    ],
+    [
+     3245,
+     "CONT4MIN4TED",
+     "44"
+    ],
+    [
+     3285,
+     "Maryana",
+     "Halim"
+    ],
+    [
+     3325,
+     "CONT4MIN4TED",
+     "44"
+    ],
+    [
+     3365,
+     "Kaipanta",
+     "Gritando"
+    ],
+    [
+     3405,
+     "Maryana",
+     "Halim"
+    ],
+    [
+     3445,
+     "Maryana",
+     "Halim"
+    ],
+    [
+     3485,
+     "LuluDiSantos",
+     "Multichrome Thoughtpulse on Europa"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 43.9
+}

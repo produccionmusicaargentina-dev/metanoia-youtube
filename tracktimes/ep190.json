@@ -1,0 +1,443 @@
+{
+ "ep": 190,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Forty Cats",
+   "start": 0,
+   "times": [
+    0,
+    625,
+    825,
+    1145,
+    1385,
+    1865,
+    2025,
+    2345,
+    2785,
+    2945,
+    3425
+   ],
+   "ok": 11,
+   "n": 11,
+   "escuchado": [
+    [
+     45,
+     "Lebenszirkel",
+     "Mit Kraft durch den tag (radio)"
+    ],
+    [
+     85,
+     "Northern Project",
+     "Kashmir"
+    ],
+    [
+     165,
+     "Guy J",
+     "Fire"
+    ],
+    [
+     205,
+     "Guy J",
+     "Fire"
+    ],
+    [
+     245,
+     "Guy J",
+     "Fire"
+    ],
+    [
+     285,
+     "Starkato",
+     "Python"
+    ],
+    [
+     325,
+     "yssey",
+     "Forever Love"
+    ],
+    [
+     365,
+     "Kim Ngân Media",
+     "Holiday In Cambodia"
+    ],
+    [
+     405,
+     "Guy J",
+     "Fire"
+    ],
+    [
+     445,
+     "Vahagn",
+     "Uralove"
+    ],
+    [
+     485,
+     "Guy J",
+     "Fire"
+    ],
+    [
+     525,
+     "Guy J",
+     "Fire"
+    ],
+    [
+     565,
+     "Guy J",
+     "Fire"
+    ],
+    [
+     605,
+     "Mr. Shane",
+     "Something About You"
+    ],
+    [
+     645,
+     "George Alhabel",
+     "Plasser"
+    ],
+    [
+     685,
+     "Zimmer90",
+     "Yours & Mine"
+    ],
+    [
+     725,
+     "George Alhabel",
+     "Plasser"
+    ],
+    [
+     765,
+     "George Alhabel",
+     "Plasser"
+    ],
+    [
+     805,
+     "Mr. Shane",
+     "Something About You"
+    ],
+    [
+     845,
+     "Fran Garay",
+     "Deductions"
+    ],
+    [
+     885,
+     "Digital Department",
+     "Disconnection (Chillout Mix)"
+    ],
+    [
+     925,
+     "Fran Garay",
+     "Deductions"
+    ],
+    [
+     965,
+     "Fran Garay",
+     "Deductions"
+    ],
+    [
+     1005,
+     "Tys",
+     "Well Figure It Out"
+    ],
+    [
+     1045,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     1085,
+     "Logjiask",
+     "Starlight Voltage"
+    ],
+    [
+     1125,
+     "Night Queen vs Nick Buya",
+     "Forget Me"
+    ],
+    [
+     1165,
+     "Latteo",
+     "Just Friends (feat. D'aria)"
+    ],
+    [
+     1205,
+     "Latteo",
+     "Just Friends (feat. D'aria)"
+    ],
+    [
+     1245,
+     "Latteo",
+     "Just Friends (feat. D'aria)"
+    ],
+    [
+     1285,
+     "Latteo",
+     "Just Friends (feat. D'aria)"
+    ],
+    [
+     1325,
+     "Latteo",
+     "Just Friends (feat. D'aria)"
+    ],
+    [
+     1365,
+     "Latteo",
+     "Just Friends (feat. D'aria)"
+    ],
+    [
+     1405,
+     "Kabi & Polo",
+     "Cromo (Weird Sounding Dude Remix)"
+    ],
+    [
+     1445,
+     "Kabi & Polo",
+     "Cromo (Weird Sounding Dude Remix)"
+    ],
+    [
+     1485,
+     "Andrea Centrone",
+     "Bubble"
+    ],
+    [
+     1525,
+     "Kabi & Polo",
+     "Cromo (Weird Sounding Dude Remix)"
+    ],
+    [
+     1565,
+     "Kabi & Polo",
+     "Cromo (Weird Sounding Dude Remix)"
+    ],
+    [
+     1605,
+     "Kabi & Polo",
+     "Cromo (Weird Sounding Dude Remix)"
+    ],
+    [
+     1645,
+     "Kabi & Polo",
+     "Cromo (Weird Sounding Dude Remix)"
+    ],
+    [
+     1765,
+     "Jan Blomqvist & Beobe",
+     "Disappear Again"
+    ],
+    [
+     1805,
+     "colorsx",
+     "my love"
+    ],
+    [
+     1845,
+     "Secret Society of Tech",
+     "Trying"
+    ],
+    [
+     1885,
+     "Lio Q",
+     "Analog (Mixed)"
+    ],
+    [
+     1925,
+     "Marc Molina",
+     "More Than Physical (Manuel Palmitesta Remix)"
+    ],
+    [
+     1965,
+     "Jan Blomqvist & Beobe",
+     "Disappear Again"
+    ],
+    [
+     2005,
+     "Lio Q",
+     "Analog (Mixed)"
+    ],
+    [
+     2045,
+     "Meeting Molly",
+     "Blueprint"
+    ],
+    [
+     2085,
+     "Meeting Molly",
+     "Blueprint"
+    ],
+    [
+     2125,
+     "Meeting Molly",
+     "Blueprint"
+    ],
+    [
+     2165,
+     "Meeting Molly",
+     "Blueprint"
+    ],
+    [
+     2205,
+     "Meeting Molly",
+     "Blueprint"
+    ],
+    [
+     2245,
+     "Meeting Molly",
+     "Blueprint"
+    ],
+    [
+     2285,
+     "Art Safo",
+     "Children of the Universe, Pt. III: We Are Children of the Universe"
+    ],
+    [
+     2325,
+     "Solee",
+     "Shanti"
+    ],
+    [
+     2365,
+     "NOIYSE PROJECT & Bynomic",
+     "Hyperquantum"
+    ],
+    [
+     2405,
+     "Jack Back",
+     "Survivor (Extended Mix)"
+    ],
+    [
+     2445,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     2485,
+     "NOIYSE PROJECT & Bynomic",
+     "Hyperquantum"
+    ],
+    [
+     2525,
+     "Digital Department",
+     "Disconnection (Chillout Mix)"
+    ],
+    [
+     2565,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     2605,
+     "NOIYSE PROJECT & Bynomic",
+     "Hyperquantum"
+    ],
+    [
+     2645,
+     "Dantiez Saunderson",
+     "The Harp (feat. LaRae Starr) [Beckwith Extended Remix]"
+    ],
+    [
+     2685,
+     "Wehbba",
+     "Backlash"
+    ],
+    [
+     2725,
+     "Robin Schulz",
+     "OK (feat. James Blunt)"
+    ],
+    [
+     2765,
+     "Paul C & Paolo Martini",
+     "Klong (Max Chapman & Apollo 84 Remix)"
+    ],
+    [
+     2805,
+     "Forty Cats",
+     "A Spoon of Honey (Michael A Remix)"
+    ],
+    [
+     2845,
+     "South Bloom",
+     "Let Me in (Volen Sentir Secret Technique Radio Mix)"
+    ],
+    [
+     2885,
+     "Jero Nougues",
+     "Get Over It"
+    ],
+    [
+     2925,
+     "Davi & Definition",
+     "Désolé"
+    ],
+    [
+     2965,
+     "Forty Cats",
+     "W.D.Y.M. (Dowden Remix)"
+    ],
+    [
+     3005,
+     "Forty Cats",
+     "W.D.Y.M. (Dowden Remix)"
+    ],
+    [
+     3045,
+     "Forty Cats",
+     "W.D.Y.M. (Dowden Remix)"
+    ],
+    [
+     3085,
+     "Forty Cats",
+     "W.D.Y.M. (Dowden Remix)"
+    ],
+    [
+     3125,
+     "Forty Cats",
+     "W.D.Y.M. (Dowden Remix)"
+    ],
+    [
+     3165,
+     "Gusto",
+     "Disco's Revenge (Mole Hole Radio Edit)"
+    ],
+    [
+     3205,
+     "Terrik Mode",
+     "Mars People"
+    ],
+    [
+     3245,
+     "Forty Cats",
+     "W.D.Y.M. (Dowden Remix)"
+    ],
+    [
+     3285,
+     "Allen (Italy) & Filix",
+     "Dusty Palace"
+    ],
+    [
+     3325,
+     "Little Green Men",
+     "Spaced (Original Mix)"
+    ],
+    [
+     3445,
+     "Forty Cats",
+     "Custom"
+    ],
+    [
+     3485,
+     "Federico Monachesi",
+     "Emerald Lake (Forty Cats Remix)"
+    ],
+    [
+     3605,
+     "Federico Monachesi",
+     "Emerald Lake (Forty Cats Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 44.8
+}
