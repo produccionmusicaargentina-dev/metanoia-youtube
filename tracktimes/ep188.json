@@ -1,0 +1,490 @@
+{
+ "ep": 188,
+ "step": 40,
+ "sets": [
+  {
+   "artist": "Less is more",
+   "start": 0,
+   "times": [
+    0,
+    265,
+    585,
+    825,
+    1145,
+    1425,
+    1625,
+    1905,
+    2265,
+    2505,
+    2945,
+    3225,
+    3505
+   ],
+   "ok": 12,
+   "n": 13,
+   "escuchado": [
+    [
+     5,
+     "Syncom Data",
+     "Ekstasis"
+    ],
+    [
+     45,
+     "Spiller & Sophie Ellis-Bextor",
+     "Groovejet (If This Ain't Love) [Purple Disco Machine & Lorenz Rhode Remix]"
+    ],
+    [
+     85,
+     "苏泽",
+     "新鲜感过了啥也不是"
+    ],
+    [
+     125,
+     "Haidu",
+     "WhaWha"
+    ],
+    [
+     165,
+     "Haidu",
+     "WhaWha"
+    ],
+    [
+     205,
+     "Haidu",
+     "WhaWha"
+    ],
+    [
+     245,
+     "Haidu",
+     "WhaWha"
+    ],
+    [
+     285,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     325,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     365,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     405,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     445,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     485,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     525,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     565,
+     "Ivan Masa & La India",
+     "Limitless"
+    ],
+    [
+     605,
+     "Kapibara",
+     "Sable"
+    ],
+    [
+     645,
+     "Kapibara",
+     "Sable"
+    ],
+    [
+     685,
+     "Kapibara",
+     "Sable"
+    ],
+    [
+     725,
+     "Kapibara",
+     "Sable"
+    ],
+    [
+     765,
+     "Kapibara",
+     "Sable"
+    ],
+    [
+     805,
+     "Kapibara",
+     "Sable"
+    ],
+    [
+     845,
+     "Anyma & CamelPhat",
+     "The Sign"
+    ],
+    [
+     885,
+     "Anyma & CamelPhat",
+     "The Sign"
+    ],
+    [
+     925,
+     "Anyma & CamelPhat",
+     "The Sign"
+    ],
+    [
+     965,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1005,
+     "Anyma & CamelPhat",
+     "The Sign"
+    ],
+    [
+     1045,
+     "Anyma & CamelPhat",
+     "The Sign"
+    ],
+    [
+     1085,
+     "Anyma & CamelPhat",
+     "The Sign"
+    ],
+    [
+     1125,
+     "Starkato",
+     "Python"
+    ],
+    [
+     1165,
+     "Spada",
+     "Tantrum (Mixed)"
+    ],
+    [
+     1205,
+     "Caleb Zion",
+     "Renew Me"
+    ],
+    [
+     1245,
+     "Spada",
+     "Tantrum (Mixed)"
+    ],
+    [
+     1285,
+     "Piyush Awasthi",
+     "Worbbles"
+    ],
+    [
+     1325,
+     "Spada",
+     "Tantrum (Mixed)"
+    ],
+    [
+     1365,
+     "Alain Grasselli",
+     "Sonnenschiff"
+    ],
+    [
+     1405,
+     "Becky Hill & David Guetta",
+     "Remember (Benny Benassi Remix)"
+    ],
+    [
+     1445,
+     "Rafael Cerato",
+     "The Program"
+    ],
+    [
+     1485,
+     "Rafael Cerato",
+     "The Program"
+    ],
+    [
+     1525,
+     "Rafael Cerato",
+     "The Program"
+    ],
+    [
+     1565,
+     "Rafael Cerato",
+     "The Program"
+    ],
+    [
+     1605,
+     "Rafael Cerato",
+     "The Program"
+    ],
+    [
+     1645,
+     "Narah",
+     "Warrior"
+    ],
+    [
+     1685,
+     "Narah",
+     "Warrior"
+    ],
+    [
+     1725,
+     "Villablanca",
+     "One (More Time RMX)"
+    ],
+    [
+     1765,
+     "Jerome Isma-Ae",
+     "Baharat (Ruben Karapetyan Remix)"
+    ],
+    [
+     1805,
+     "Narah",
+     "Warrior"
+    ],
+    [
+     1845,
+     "Artbattle",
+     "Return to Oz"
+    ],
+    [
+     1885,
+     "Narah",
+     "Warrior"
+    ],
+    [
+     1925,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     1965,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     2005,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     2045,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     2085,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     2125,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     2165,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     2205,
+     "Mat Zo",
+     "Astatine"
+    ],
+    [
+     2245,
+     "Gil Berg",
+     "Marine 9 (DImitris Kalfas Remix)"
+    ],
+    [
+     2285,
+     "Matchy",
+     "Tardis"
+    ],
+    [
+     2325,
+     "Matchy",
+     "Tardis"
+    ],
+    [
+     2365,
+     "Jessie James",
+     "Wanted (Jason Phats Bootleg Vocal Mix)"
+    ],
+    [
+     2405,
+     "Matchy",
+     "Tardis"
+    ],
+    [
+     2445,
+     "Wehbba",
+     "Backlash"
+    ],
+    [
+     2485,
+     "Gil Berg",
+     "Marine 9 (DImitris Kalfas Remix)"
+    ],
+    [
+     2525,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2565,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2605,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2645,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2685,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2725,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2765,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2805,
+     "Rafael Cerato, ID ID & Sensitive (It)",
+     "Way to Freedom"
+    ],
+    [
+     2845,
+     "Angy Kore",
+     "My Case"
+    ],
+    [
+     2885,
+     "Masters At Work",
+     "To Be in Love (MAW '99 Mix) [feat. India]"
+    ],
+    [
+     2925,
+     "ArtGallaktica",
+     "Lunar Serenity"
+    ],
+    [
+     2965,
+     "21street, Sean & Dee & Burak KESKIN",
+     "Arya"
+    ],
+    [
+     3005,
+     "21street, Sean & Dee & Burak KESKIN",
+     "Arya"
+    ],
+    [
+     3045,
+     "Angy Kore",
+     "My Case"
+    ],
+    [
+     3085,
+     "İbrahim Çelik",
+     "Haligard"
+    ],
+    [
+     3125,
+     "Joe Mesmar",
+     "Feeling My Mind"
+    ],
+    [
+     3205,
+     "Maae",
+     "The Man"
+    ],
+    [
+     3245,
+     "VVDS",
+     "Only (feat. Bobby B)"
+    ],
+    [
+     3285,
+     "Dud",
+     "Inner Voices (Radio Edit)"
+    ],
+    [
+     3325,
+     "Skeler, SAGE & IVOXYGEN",
+     "Lifestyle (Skeler & SAGE Vision)"
+    ],
+    [
+     3365,
+     "Beatwalker",
+     "Mwaki (UMF Remix)"
+    ],
+    [
+     3405,
+     "Cristal Power",
+     "All Natural (2016)"
+    ],
+    [
+     3445,
+     "MelodiZenith",
+     "DIESEL BROTHERHOOD"
+    ],
+    [
+     3485,
+     "Kalletti Klub",
+     "Polarlicht (Drauf & Dran Remix)"
+    ],
+    [
+     3525,
+     "Agents Of Time",
+     "Pulses"
+    ],
+    [
+     3565,
+     "Agents Of Time",
+     "Pulses"
+    ],
+    [
+     3605,
+     "Agents Of Time",
+     "Pulses"
+    ],
+    [
+     3645,
+     "Agents Of Time",
+     "Friend Of Mine (feat. Ross Quinn)"
+    ],
+    [
+     3685,
+     "The Shapeshifters",
+     "Lola's Theme (Tripolism Remix)"
+    ]
+   ]
+  }
+ ],
+ "minutos_proceso": 43.9
+}
